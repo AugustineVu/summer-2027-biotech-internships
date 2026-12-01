@@ -15,7 +15,9 @@ concurrency:
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    # Every role that passes the title filter now gets a description request at
+    # a 3.5s delay, so a full pass over 16 companies runs well past 45 minutes.
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
 
