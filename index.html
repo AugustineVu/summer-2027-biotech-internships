@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Summer 2027 Biotech Internships</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧫</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: light;
+    --bench: #eef2f1;
+    --sheet: #ffffff;
+    --ink: #14212a;
+    --muted: #586770;
+    --rule: #d3dcdb;
+    --glove: #2f5bd3;
+    --glove-soft: #e3eafb;
+    --saved: #2f5bd3;
+    --applied: #b7791f;
+    --interviewing: #6b4fbb;
+    --offer: #1f8a4c;
+    --passed: #9aa6ab;
+    --warn: #a3520f;
+    --warn-soft: #fbeedd;
+    --fresh: #1f7a63;
+    --fresh-soft: #d9f0e8;
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      color-scheme: dark;
+      --bench: #10171c;
+      --sheet: #172128;
+      --ink: #e4ecef;
+      --muted: #9aabb3;
+      --rule: #2a3740;
+      --glove: #7b9cf2;
+      --glove-soft: #1f2b47;
+      --saved: #7b9cf2;
+      --applied: #e0a648;
+      --interviewing: #a48ff0;
+      --offer: #4fc282;
+      --passed: #5d6b72;
+      --warn: #f0a868;
+      --warn-soft: #3a2a1a;
+      --fresh: #5fcfae;
+      --fresh-soft: #16332c;
+    }
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+  body {
+    margin: 0;
+    background: var(--bench);
+    color: var(--ink);
+    font: 400 16px/1.5 "Schibsted Grotesk", "Segoe UI", system-ui, -apple-system, sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+  a { color: var(--glove); }
+  :focus-visible { outline: 2px solid var(--glove); outline-offset: 2px; border-radius: 4px; }
+
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 32px 20px 64px; }
+
+  header.top { display: grid; gap: 20px; margin-bottom: 28px; }
+  h1 {
+    margin: 0;
+    font-size: clamp(2rem, 5vw, 3.4rem);
+    line-height: 1.02;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    max-width: 16ch;
+  }
+  .sub { margin: 0; color: var(--muted); max-width: 62ch; }
+
+  /* Pipeline strip: the one memorable element */
+  .pipeline {
+    background: var(--sheet);
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    padding: 16px 18px;
+    display: grid;
+    gap: 12px;
+  }
+  .pipeline-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .pipeline-head strong { font-size: 1.05rem; }
+  .pipeline-head span { color: var(--muted); font-size: .9rem; }
+  .lane {
+    display: flex;
+    height: 14px;
+    border-radius: 7px;
+    overflow: hidden;
+    background: var(--bench);
+  }
+  .lane i { display: block; height: 100%; transition: width .35s ease; }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: .9rem; color: var(--muted); }
+  .legend b { color: var(--ink); font-weight: 700; margin-right: 4px; }
+  .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; }
+
+  .layout { display: grid; grid-template-columns: 260px 1fr; gap: 28px; align-items: start; }
+  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+
+  aside.filters {
+    position: sticky;
+    top: calc(env(safe-area-inset-top, 0px) + 16px);
+    display: grid;
+    gap: 22px;
+  }
+  @media (max-width: 860px) { aside.filters { position: static; } }
+  .field { display: grid; gap: 8px; }
+  .field > label, .field > .label { font-weight: 600; font-size: .92rem; }
+  input[type="search"], select {
+    font: inherit;
+    color: var(--ink);
+    background: var(--sheet);
+    border: 1px solid var(--rule);
+    border-radius: 9px;
+    padding: 9px 11px;
+    width: 100%;
+  }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip {
+    font: inherit;
+    font-size: .88rem;
+    padding: 6px 11px;
+    border-radius: 999px;
+    border: 1px solid var(--rule);
+    background: var(--sheet);
+    color: var(--ink);
+    cursor: pointer;
+    text-align: left;
+  }
+  .chip[aria-pressed="true"] { background: var(--glove); border-color: var(--glove); color: #fff; }
+  .check { display: flex; gap: 9px; align-items: center; font-size: .95rem; cursor: pointer; }
+  .check input { width: 17px; height: 17px; accent-color: var(--glove); }
+  .btn {
+    font: inherit;
+    font-weight: 600;
+    font-size: .92rem;
+    padding: 9px 12px;
+    border-radius: 9px;
+    border: 1px solid var(--rule);
+    background: var(--sheet);
+    color: var(--ink);
+    cursor: pointer;
+  }
+  .btn:hover { border-color: var(--glove); }
+  .meta { font-size: .85rem; color: var(--muted); }
+
+  main { min-width: 0; }
+  .count { margin: 0 0 14px; color: var(--muted); }
+  .group { margin-bottom: 30px; }
+  .group h2 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    margin: 0 0 10px;
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+  }
+  .group h2 small { font-weight: 500; color: var(--muted); font-size: .9rem; }
+  .sheet { background: var(--sheet); border: 1px solid var(--rule); border-radius: 14px; overflow: hidden; }
+
+  .row {
+    display: grid;
+    grid-template-columns: 1fr 170px;
+    gap: 14px 20px;
+    padding: 16px 18px;
+    border-top: 1px solid var(--rule);
+    border-left: 4px solid transparent;
+  }
+  .row:first-child { border-top: 0; }
+  .row[data-status="saved"] { border-left-color: var(--saved); }
+  .row[data-status="applied"] { border-left-color: var(--applied); }
+  .row[data-status="interviewing"] { border-left-color: var(--interviewing); }
+  .row[data-status="offer"] { border-left-color: var(--offer); }
+  .row[data-status="passed"] { border-left-color: var(--passed); }
+  .row[data-status="passed"] .info { opacity: .55; }
+  @media (max-width: 560px) { .row { grid-template-columns: 1fr; } }
+
+  .company { font-weight: 700; margin: 0; }
+  .role { margin: 2px 0 6px; font-size: 1.02rem; line-height: 1.35; }
+  .role a { color: var(--ink); text-decoration-color: var(--rule); text-underline-offset: 3px; }
+  .role a:hover { color: var(--glove); text-decoration-color: currentColor; }
+  .facts { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: .9rem; color: var(--muted); margin: 0; }
+  .notes { margin: 6px 0 0; font-size: .9rem; color: var(--muted); max-width: 70ch; }
+  .tag {
+    display: inline-block;
+    font-size: .8rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 6px;
+    background: var(--glove-soft);
+    color: var(--glove);
+  }
+  .tag.warn { background: var(--warn-soft); color: var(--warn); }
+  .tag.new { background: var(--fresh-soft); color: var(--fresh); }
+  .row[data-new="1"] { border-left-color: var(--fresh); }
+  .row[data-new="1"][data-status="saved"] { border-left-color: var(--saved); }
+  .row[data-new="1"][data-status="applied"] { border-left-color: var(--applied); }
+  .row[data-new="1"][data-status="interviewing"] { border-left-color: var(--interviewing); }
+  .row[data-new="1"][data-status="offer"] { border-left-color: var(--offer); }
+  .row[data-new="1"][data-status="passed"] { border-left-color: var(--passed); }
+  .status-col { display: grid; gap: 6px; align-content: start; }
+  .status-col label { font-size: .8rem; color: var(--muted); }
+
+  .empty, .error {
+    background: var(--sheet);
+    border: 1px dashed var(--rule);
+    border-radius: 14px;
+    padding: 28px;
+    text-align: center;
+    color: var(--muted);
+  }
+  .error code { background: var(--bench); padding: 2px 6px; border-radius: 5px; }
+
+  @media (prefers-reduced-motion: reduce) { .lane i { transition: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>Summer 2027 biotech internships</h1>
+    <p class="sub">Undergrad-friendly internships and research programs in biotech, med devices, biomechanics, and bioengineering. Mark each role as you go; your progress stays in this browser.</p>
+    <section class="pipeline" aria-label="Your application pipeline">
+      <div class="pipeline-head">
+        <strong id="pipelineTitle">Your pipeline</strong>
+        <span id="lastChecked"></span>
+      </div>
+      <div class="lane" id="lane" role="img" aria-label="Application status breakdown"></div>
+      <div class="legend" id="legend"></div>
+    </section>
+  </header>
+
+  <div class="layout">
+    <aside class="filters" aria-label="Filters">
+      <div class="field">
+        <label for="q">Search</label>
+        <input id="q" type="search" placeholder="Company, role, or keyword" autocomplete="off">
+      </div>
+      <div class="field">
+        <span class="label" id="catLabel">Category</span>
+        <div class="chips" id="cats" role="group" aria-labelledby="catLabel"></div>
+      </div>
+      <div class="field">
+        <label for="statusFilter">My status</label>
+        <select id="statusFilter">
+          <option value="all">All roles</option>
+          <option value="none">Not started</option>
+          <option value="tracking">Saved or in progress</option>
+          <option value="hidePassed">Hide passed</option>
+        </select>
+      </div>
+      <div class="field">
+        <label class="check"><input type="checkbox" id="maOnly"> Massachusetts only</label>
+        <label class="check"><input type="checkbox" id="openOnly"> Hide programs not open yet</label>
+        <label class="check"><input type="checkbox" id="newOnly"> New this week only</label>
+      </div>
+      <div class="field">
+        <button class="btn" id="exportBtn" type="button">Export my tracker as CSV</button>
+        <p class="meta">Confirm each posting on the company’s own site before applying. Some links go to an aggregator page.</p>
+      </div>
+    </aside>
+
+    <main>
+      <p class="count" id="count" aria-live="polite"></p>
+      <div id="list"></div>
+    </main>
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var STORE_KEY = "s27-tracker-v1";
+  var STATUSES = [
+    { v: "", label: "Not started" },
+    { v: "saved", label: "Saved" },
+    { v: "applied", label: "Applied" },
+    { v: "interviewing", label: "Interviewing" },
+    { v: "offer", label: "Offer" },
+    { v: "passed", label: "Passed" }
+  ];
+  var LANE = ["saved", "applied", "interviewing", "offer", "passed"];
+
+  var state = { data: null, mine: {}, cats: new Set(), q: "", statusFilter: "all", maOnly: false, openOnly: false, newOnly: false };
+
+  // A role counts as "new this week" for 7 days after the scraper first saw it.
+  // Entries with no first_seen (the original hand-curated list) are never new.
+  var NEW_DAYS = 7;
+  function daysSince(iso) {
+    if (!iso) return null;
+    var then = new Date(iso + "T12:00:00");
+    if (isNaN(then)) return null;
+    return Math.floor((Date.now() - then.getTime()) / 86400000);
+  }
+  function isNew(j) {
+    var d = daysSince(j.first_seen);
+    return d !== null && d >= 0 && d < NEW_DAYS;
+  }
+
+  function load() {
+    try { var raw = localStorage.getItem(STORE_KEY); state.mine = raw ? JSON.parse(raw) : {}; }
+    catch (e) { state.mine = {}; }
+  }
+  function save() {
+    try { localStorage.setItem(STORE_KEY, JSON.stringify(state.mine)); } catch (e) {}
+  }
+
+  function el(tag, attrs, text) {
+    var n = document.createElement(tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) { n.setAttribute(k, attrs[k]); });
+    if (text != null) n.textContent = text;
+    return n;
+  }
+
+  function fmtDate(iso) {
+    var d = new Date(iso + "T12:00:00");
+    return d.toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" });
+  }
+  function daysUntil(iso) {
+    var today = new Date(); today.setHours(0, 0, 0, 0);
+    return Math.round((new Date(iso + "T00:00:00") - today) / 86400000);
+  }
+
+  function matches(j) {
+    if (state.cats.size && !state.cats.has(j.category)) return false;
+    if (state.maOnly && j.state !== "MA") return false;
+    if (state.openOnly && j.status !== "open") return false;
+    if (state.newOnly && !isNew(j)) return false;
+    if (j.status === "closed") return false;
+    var s = state.mine[j.id] || "";
+    if (state.statusFilter === "none" && s) return false;
+    if (state.statusFilter === "tracking" && (!s || s === "passed")) return false;
+    if (state.statusFilter === "hidePassed" && s === "passed") return false;
+    if (state.q) {
+      var hay = (j.company + " " + j.role + " " + j.location + " " + j.notes).toLowerCase();
+      if (hay.indexOf(state.q) === -1) return false;
+    }
+    return true;
+  }
+
+  function renderPipeline() {
+    var jobs = state.data.internships;
+    var counts = {}; LANE.forEach(function (k) { counts[k] = 0; });
+    jobs.forEach(function (j) { var s = state.mine[j.id]; if (counts[s] != null) counts[s]++; });
+    var total = jobs.length;
+    var tracked = LANE.reduce(function (a, k) { return a + counts[k]; }, 0);
+    var lane = document.getElementById("lane"); lane.innerHTML = "";
+    LANE.forEach(function (k) {
+      var seg = el("i"); seg.style.width = (counts[k] / total * 100) + "%";
+      seg.style.background = "var(--" + k + ")"; lane.appendChild(seg);
+    });
+    lane.setAttribute("aria-label", tracked + " of " + total + " roles tracked");
+    var legend = document.getElementById("legend"); legend.innerHTML = "";
+    LANE.forEach(function (k) {
+      var item = el("span");
+      var dot = el("span", { "class": "dot" }); dot.style.background = "var(--" + k + ")";
+      item.appendChild(dot);
+      item.appendChild(el("b", null, String(counts[k])));
+      item.appendChild(document.createTextNode(STATUSES.filter(function (s) { return s.v === k; })[0].label));
+      legend.appendChild(item);
+    });
+    document.getElementById("pipelineTitle").textContent =
+      tracked ? "Your pipeline: " + tracked + " of " + total + " tracked" : "Your pipeline: mark a role to start tracking";
+  }
+
+  function renderRow(j) {
+    var s = state.mine[j.id] || "";
+    var fresh = isNew(j);
+    var row = el("article", { "class": "row", "data-status": s, "data-new": fresh ? "1" : "0" });
+    var info = el("div", { "class": "info" });
+    info.appendChild(el("p", { "class": "company" }, j.company));
+    var role = el("p", { "class": "role" });
+    var a = el("a", { href: j.url, target: "_blank", rel: "noopener" }, j.role);
+    role.appendChild(a); info.appendChild(role);
+
+    var facts = el("p", { "class": "facts" });
+    if (fresh) {
+      var d = daysSince(j.first_seen);
+      var when = d === 0 ? "today" : d === 1 ? "yesterday" : d + " days ago";
+      var badge = el("span", { "class": "tag new", title: "First seen " + when }, "New this week");
+      facts.appendChild(badge);
+    }
+    facts.appendChild(el("span", null, j.location));
+    if (j.pay) facts.appendChild(el("span", null, j.pay));
+    if (j.status === "upcoming") facts.appendChild(el("span", { "class": "tag" }, "Opens soon"));
+    if (j.deadline) {
+      var d = daysUntil(j.deadline);
+      var label = d < 0 ? "Deadline passed" : "Due " + fmtDate(j.deadline);
+      facts.appendChild(el("span", { "class": "tag" + (d <= 21 ? " warn" : "") }, label));
+    }
+    info.appendChild(facts);
+    if (j.notes) info.appendChild(el("p", { "class": "notes" }, j.notes));
+    row.appendChild(info);
+
+    var col = el("div", { "class": "status-col" });
+    var id = "st-" + j.id;
+    col.appendChild(el("label", { "for": id }, "My status"));
+    var sel = el("select", { id: id });
+    STATUSES.forEach(function (o) {
+      var opt = el("option", { value: o.v }, o.label);
+      if (o.v === s) opt.selected = true;
+      sel.appendChild(opt);
+    });
+    sel.addEventListener("change", function () {
+      if (sel.value) state.mine[j.id] = sel.value; else delete state.mine[j.id];
+      save(); row.setAttribute("data-status", sel.value); renderPipeline();
+      if (state.statusFilter !== "all") renderList();
+    });
+    col.appendChild(sel);
+    row.appendChild(col);
+    return row;
+  }
+
+  function renderList() {
+    var list = document.getElementById("list"); list.innerHTML = "";
+    var cats = state.data.categories;
+    var shown = 0;
+    Object.keys(cats).forEach(function (key) {
+      var group = state.data.internships.filter(function (j) { return j.category === key && matches(j); });
+      if (!group.length) return;
+      group.sort(function (a, b) {
+        if ((a.status === "open") !== (b.status === "open")) return a.status === "open" ? -1 : 1;
+        if (isNew(a) !== isNew(b)) return isNew(a) ? -1 : 1;
+        if (a.deadline && b.deadline) return a.deadline < b.deadline ? -1 : 1;
+        if (a.deadline || b.deadline) return a.deadline ? -1 : 1;
+        return a.company.localeCompare(b.company);
+      });
+      shown += group.length;
+      var sec = el("section", { "class": "group" });
+      var h = el("h2", null, cats[key]);
+      h.appendChild(el("small", null, String(group.length)));
+      sec.appendChild(h);
+      var sheet = el("div", { "class": "sheet" });
+      group.forEach(function (j) { sheet.appendChild(renderRow(j)); });
+      sec.appendChild(sheet);
+      list.appendChild(sec);
+    });
+    var live = state.data.internships.filter(function (j) { return j.status !== "closed"; });
+    var freshCount = live.filter(isNew).length;
+    document.getElementById("count").textContent =
+      "Showing " + shown + " of " + live.length + " roles" +
+      (freshCount ? "  ·  " + freshCount + " new this week" : "");
+    if (!shown) {
+      var empty = el("div", { "class": "empty" });
+      empty.appendChild(el("p", null, "No roles match these filters."));
+      var reset = el("button", { "class": "btn", type: "button" }, "Clear filters");
+      reset.addEventListener("click", clearFilters);
+      empty.appendChild(reset);
+      list.appendChild(empty);
+    }
+  }
+
+  function renderCats() {
+    var wrap = document.getElementById("cats"); wrap.innerHTML = "";
+    Object.keys(state.data.categories).forEach(function (key) {
+      var b = el("button", { "class": "chip", type: "button", "aria-pressed": state.cats.has(key) ? "true" : "false" },
+        state.data.categories[key]);
+      b.addEventListener("click", function () {
+        if (state.cats.has(key)) state.cats.delete(key); else state.cats.add(key);
+        b.setAttribute("aria-pressed", state.cats.has(key) ? "true" : "false");
+        renderList();
+      });
+      wrap.appendChild(b);
+    });
+  }
+
+  function clearFilters() {
+    state.cats.clear(); state.q = ""; state.statusFilter = "all"; state.maOnly = false; state.openOnly = false; state.newOnly = false;
+    document.getElementById("newOnly").checked = false;
+    document.getElementById("q").value = "";
+    document.getElementById("statusFilter").value = "all";
+    document.getElementById("maOnly").checked = false;
+    document.getElementById("openOnly").checked = false;
+    renderCats(); renderList();
+  }
+
+  function exportCsv() {
+    var esc = function (v) { return '"' + String(v == null ? "" : v).replace(/"/g, '""') + '"'; };
+    var lines = [["Company", "Role", "Location", "Category", "Pay", "Deadline", "My status", "Link"].map(esc).join(",")];
+    state.data.internships.forEach(function (j) {
+      var s = state.mine[j.id] || "";
+      var label = STATUSES.filter(function (o) { return o.v === s; })[0].label;
+      lines.push([j.company, j.role, j.location, state.data.categories[j.category], j.pay, j.deadline, label, j.url].map(esc).join(","));
+    });
+    var blob = new Blob([lines.join("\n")], { type: "text/csv" });
+    var a = el("a", { href: URL.createObjectURL(blob), download: "summer-2027-internship-tracker.csv" });
+    document.body.appendChild(a); a.click(); a.remove();
+  }
+
+  function bind() {
+    document.getElementById("q").addEventListener("input", function (e) { state.q = e.target.value.trim().toLowerCase(); renderList(); });
+    document.getElementById("statusFilter").addEventListener("change", function (e) { state.statusFilter = e.target.value; renderList(); });
+    document.getElementById("maOnly").addEventListener("change", function (e) { state.maOnly = e.target.checked; renderList(); });
+    document.getElementById("openOnly").addEventListener("change", function (e) { state.openOnly = e.target.checked; renderList(); });
+    document.getElementById("newOnly").addEventListener("change", function (e) { state.newOnly = e.target.checked; renderList(); });
+    document.getElementById("exportBtn").addEventListener("click", exportCsv);
+  }
+
+  load();
+  fetch("data/internships.json", { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (data) {
+      state.data = data;
+      document.getElementById("lastChecked").textContent = "List last checked " + fmtDate(data.last_checked);
+      bind(); renderCats(); renderPipeline(); renderList();
+    })
+    .catch(function () {
+      document.getElementById("list").innerHTML =
+        '<div class="error"><p>The role list couldn’t load. This page reads <code>data/internships.json</code>, which browsers block when the file is opened directly.</p>' +
+        '<p>Open it through GitHub Pages, or run <code>python -m http.server</code> in the repo folder and visit <code>localhost:8000</code>.</p></div>';
+    });
+})();
+</script>
+</body>
+</html>

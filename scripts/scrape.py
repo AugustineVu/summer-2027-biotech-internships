@@ -1,0 +1,645 @@
+"""Find new Summer 2027 internships open to undergraduates and merge them
+into data/internships.json.
+
+Usage
+-----
+    python scripts/scrape.py                     # scrape everything, write the file
+    python scripts/scrape.py --dry-run           # scrape, print a report, write nothing
+    python scripts/scrape.py --only Vertex Amgen # just these companies
+    python scripts/scrape.py --limit 2           # only the first N enabled companies
+
+Companies live in config/companies.json so the list can grow without touching
+this file. Standard library only, so the GitHub Action needs no dependencies.
+
+Politeness: honours robots.txt for every host, sleeps between requests, backs
+off on HTTP 429, and identifies itself in the User-Agent.
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import html
+import json
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import urllib.robotparser
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA_FILE = ROOT / "data" / "internships.json"
+CONFIG_FILE = ROOT / "config" / "companies.json"
+
+USER_AGENT = (
+    "Mozilla/5.0 (compatible; summer-2027-internship-tracker/1.0; "
+    "+https://github.com/topics/internship-tracker)"
+)
+TODAY = dt.date.today().isoformat()
+
+# A role has to miss this many consecutive successful scrapes of its company
+# before it is marked closed. Guards against a flaky page hiding a live role.
+MISSES_BEFORE_CLOSED = 2
+
+
+# --------------------------------------------------------------------------
+# HTTP helpers
+# --------------------------------------------------------------------------
+
+class Fetcher:
+    """Small polite HTTP client: robots.txt aware, rate limited, retries 429."""
+
+    def __init__(self, delay=2.0, verbose=True):
+        self.delay = delay
+        self.verbose = verbose
+        self._robots = {}
+        self._last_request_at = 0.0
+
+    def _log(self, msg):
+        if self.verbose:
+            print(msg, flush=True)
+
+    def _wait(self):
+        gap = time.monotonic() - self._last_request_at
+        if gap < self.delay:
+            time.sleep(self.delay - gap)
+        self._last_request_at = time.monotonic()
+
+    def allowed(self, url):
+        """True if robots.txt permits fetching url. Unreadable robots.txt = allowed."""
+        parts = urllib.parse.urlsplit(url)
+        origin = parts.scheme + "://" + parts.netloc
+        if origin not in self._robots:
+            rp = urllib.robotparser.RobotFileParser()
+            rp.set_url(origin + "/robots.txt")
+            try:
+                self._wait()
+                req = urllib.request.Request(
+                    origin + "/robots.txt", headers={"User-Agent": USER_AGENT}
+                )
+                with urllib.request.urlopen(req, timeout=30) as resp:
+                    rp.parse(resp.read().decode("utf-8", "replace").splitlines())
+                self._robots[origin] = rp
+            except Exception:
+                self._robots[origin] = None
+            # Respect a declared crawl-delay if it is slower than ours.
+            cached = self._robots[origin]
+            if cached is not None:
+                try:
+                    cd = cached.crawl_delay(USER_AGENT)
+                    if cd and float(cd) > self.delay:
+                        self.delay = float(cd)
+                        self._log("    robots.txt asks for a %ss crawl delay; honouring it" % cd)
+                except Exception:
+                    pass
+        rp = self._robots[origin]
+        return True if rp is None else rp.can_fetch(USER_AGENT, url)
+
+    def request(self, url, payload=None, attempts=4):
+        """GET, or POST when payload is given. Returns parsed JSON or None."""
+        if not self.allowed(url):
+            self._log("    robots.txt disallows %s - skipping" % url)
+            return None
+
+        data = json.dumps(payload).encode("utf-8") if payload is not None else None
+        headers = {"User-Agent": USER_AGENT, "Accept": "application/json"}
+        if data is not None:
+            headers["Content-Type"] = "application/json"
+
+        backoff = 5.0
+        for attempt in range(attempts):
+            self._wait()
+            req = urllib.request.Request(url, data=data, headers=headers)
+            try:
+                with urllib.request.urlopen(req, timeout=45) as resp:
+                    return json.loads(resp.read().decode("utf-8", "replace"))
+            except urllib.error.HTTPError as exc:
+                if exc.code in (429, 503) and attempt < attempts - 1:
+                    self._log("    HTTP %s, backing off %.0fs" % (exc.code, backoff))
+                    time.sleep(backoff)
+                    backoff *= 2
+                    continue
+                self._log("    HTTP %s for %s" % (exc.code, url))
+                return None
+            except Exception as exc:  # noqa: BLE001
+                if attempt < attempts - 1:
+                    time.sleep(backoff)
+                    backoff *= 2
+                    continue
+                self._log("    %s for %s" % (type(exc).__name__, url))
+                return None
+        return None
+
+
+# --------------------------------------------------------------------------
+# Filtering
+# --------------------------------------------------------------------------
+
+YEAR_RE = re.compile(r"\b2027\b")
+KIND_RE = re.compile(
+    r"\b(intern|interns|internship|internships|co-?op|co-?ops|summer)\b", re.I
+)
+
+# Checked against the TITLE only - a title is a deliberate label.
+TITLE_BLOCK = [
+    re.compile(r"\bph\.?\s?d\.?\b", re.I),
+    re.compile(r"\bmba\b", re.I),
+    re.compile(r"\bdoctoral\b", re.I),
+    re.compile(r"\bpost-?doc", re.I),
+    re.compile(r"\bgrad(uate)?\s+student\b", re.I),
+    re.compile(r"\bmasters?[-\s]only\b", re.I),
+]
+
+# Checked against the DESCRIPTION. Only explicit "nobody else" phrasing counts,
+# because plenty of undergrad postings mention PhDs in passing
+# ("pursuing a BS, MS or PhD" must NOT be excluded).
+DESC_BLOCK = [
+    re.compile(r"\bph\.?d\.?[-\s](student|candidate)s?\s+only\b", re.I),
+    re.compile(r"\bonly\s+ph\.?d\.?\b", re.I),
+    re.compile(r"\bopen\s+(only\s+)?to\s+ph\.?d\.?\s+(students|candidates)\b", re.I),
+    re.compile(r"\bmust\s+be\s+(currently\s+)?(enrolled\s+in|pursuing)\s+a\s+ph\.?d\.?\b", re.I),
+    re.compile(r"\brequires?\s+a\s+ph\.?d\.?\b", re.I),
+    re.compile(r"\bgraduate\s+students?\s+only\b", re.I),
+    re.compile(r"\bmba\s+(students|candidates)\s+only\b", re.I),
+    re.compile(r"\brestricted\s+to\s+(graduate|doctoral|ph\.?d)", re.I),
+    re.compile(r"\bthis\s+(role|position|internship)\s+is\s+for\s+ph\.?d\.?\b", re.I),
+]
+
+UNDERGRAD_HINT = re.compile(
+    r"\b(undergraduate|undergrad|bachelors?|bachelor's|b\.?s\.?\s+(degree|student)|"
+    r"rising\s+(junior|senior|sophomore))\b",
+    re.I,
+)
+
+SEASON_RE = {
+    "summer": re.compile(r"\bsummer\b", re.I),
+    "spring": re.compile(r"\bspring\b", re.I),
+    "fall": re.compile(r"\b(fall|autumn)\b", re.I),
+    "winter": re.compile(r"\bwinter\b", re.I),
+}
+
+
+def season_ok(title, description, wanted):
+    """Keep a role unless it names a season we did not ask for and none we did.
+
+    A posting that names no season at all ("2027 Intern, Bioanalytical") is kept:
+    plenty of summer roles never say "summer" in the title.
+    """
+    if not wanted:
+        return True, ""
+    wanted = [s.lower() for s in wanted]
+    # The title is the reliable signal; descriptions mention other seasons in passing.
+    hits = {name for name, pat in SEASON_RE.items() if pat.search(title)}
+    if not hits:
+        return True, ""
+    if hits & set(wanted):
+        return True, ""
+    return False, "%s role, wanted %s" % ("/".join(sorted(hits)), "/".join(wanted))
+
+
+def strip_html(raw):
+    if not raw:
+        return ""
+    text = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", raw, flags=re.S | re.I)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = html.unescape(text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def passes_filters(title, description, seasons=None):
+    """Return (keep?, reason-if-dropped)."""
+    blob = title + "\n" + description
+
+    if not YEAR_RE.search(blob):
+        return False, "no 2027"
+    if not KIND_RE.search(blob):
+        return False, "not an intern/co-op/summer role"
+
+    ok, why = season_ok(title, description, seasons)
+    if not ok:
+        return False, why
+
+    for pat in TITLE_BLOCK:
+        if pat.search(title):
+            return False, "title says " + pat.pattern
+
+    if description:
+        for pat in DESC_BLOCK:
+            m = pat.search(description)
+            if m:
+                # An explicit undergrad invitation elsewhere overrides a stray match.
+                if UNDERGRAD_HINT.search(description):
+                    continue
+                return False, "description restricts to grad: %r" % (m.group(0),)
+
+    return True, ""
+
+
+# --------------------------------------------------------------------------
+# Categorising
+# --------------------------------------------------------------------------
+
+# These are word STEMS, so they carry a leading \b but no trailing one:
+# "microfluid" has to match "microfluidics", "mechanobiolog" -> "mechanobiology".
+FIT_RE = re.compile(
+    r"\b(in[-\s]?vitro|microfluid|organ[-\s]?on[-\s]?(a[-\s]?)?chip|organ[-\s]?chip|organoid|"
+    r"spheroid|mechanobiolog|biomechanic|tissue[-\s]engineer|cell\s+culture|3d\s+culture|"
+    r"bioreactor|lab[-\s]on[-\s]a[-\s]chip|assay\s+development|microphysiolog)",
+    re.I,
+)
+DEVICE_RE = re.compile(
+    r"\b(medical\s+device|device\s+(r&d|engineer|development)|implant|catheter|stent|"
+    r"orthopaed?ic|orthopedic|prosthe|endoscop|surgical|instrumentation|biomedical\s+engineer|"
+    r"mechanical\s+engineer|design\s+assurance|verification\s+and\s+validation)",
+    re.I,
+)
+
+DEVICE_COMPANIES = {
+    "stryker", "medtronic", "boston scientific", "abbott", "danaher", "thermo fisher",
+}
+
+
+def categorise(company, title, description, state):
+    """Pick one of the existing category keys. Interests first, geography second."""
+    blob = title + " " + description[:4000]
+
+    if FIT_RE.search(blob):
+        return "fit"
+    if DEVICE_RE.search(blob) or company.strip().lower() in DEVICE_COMPANIES:
+        return "devices"
+    if state == "MA":
+        return "boston"
+    return "industry"
+
+
+# --------------------------------------------------------------------------
+# Location parsing
+# --------------------------------------------------------------------------
+
+STATE_ABBR = {
+    "alabama": "AL", "alaska": "AK", "arizona": "AZ", "arkansas": "AR", "california": "CA",
+    "colorado": "CO", "connecticut": "CT", "delaware": "DE", "florida": "FL", "georgia": "GA",
+    "hawaii": "HI", "idaho": "ID", "illinois": "IL", "indiana": "IN", "iowa": "IA",
+    "kansas": "KS", "kentucky": "KY", "louisiana": "LA", "maine": "ME", "maryland": "MD",
+    "massachusetts": "MA", "michigan": "MI", "minnesota": "MN", "mississippi": "MS",
+    "missouri": "MO", "montana": "MT", "nebraska": "NE", "nevada": "NV",
+    "new hampshire": "NH", "new jersey": "NJ", "new mexico": "NM", "new york": "NY",
+    "north carolina": "NC", "north dakota": "ND", "ohio": "OH", "oklahoma": "OK",
+    "oregon": "OR", "pennsylvania": "PA", "rhode island": "RI", "south carolina": "SC",
+    "south dakota": "SD", "tennessee": "TN", "texas": "TX", "utah": "UT", "vermont": "VT",
+    "virginia": "VA", "washington": "WA", "west virginia": "WV", "wisconsin": "WI",
+    "wyoming": "WY", "district of columbia": "DC",
+}
+VALID_ABBR = set(STATE_ABBR.values())
+MA_TOWNS = re.compile(
+    r"\b(boston|cambridge|waltham|lexington|woburn|andover|devens|framingham|worcester|"
+    r"bedford|billerica|canton|marlborough|norwood|watertown|somerville|beverly)\b",
+    re.I,
+)
+
+
+def parse_state(location):
+    """Pull a US state code out of a Workday location string."""
+    if not location:
+        return ""
+    # "Boston, MA"
+    m = re.search(r",\s*([A-Z]{2})\b", location)
+    if m and m.group(1) in VALID_ABBR:
+        return m.group(1)
+    # "US - Massachusetts - Cambridge" / "United States of America"
+    low = location.lower()
+    for name, abbr in STATE_ABBR.items():
+        if re.search(r"\b" + re.escape(name) + r"\b", low):
+            return abbr
+    # "USA-MA-Boston"
+    for token in re.findall(r"\b([A-Z]{2})\b", location):
+        if token in VALID_ABBR and token not in {"US", "UK"}:
+            return token
+    if MA_TOWNS.search(location):
+        return "MA"
+    return ""
+
+
+# --------------------------------------------------------------------------
+# Workday source
+# --------------------------------------------------------------------------
+
+def workday_search(fetcher, company, site, defaults):
+    """Return raw jobPosting dicts for one Workday site, deduped by externalPath."""
+    host, tenant = company["host"], company["tenant"]
+    endpoint = "https://%s/wday/cxs/%s/%s/jobs" % (host, tenant, site)
+    page_size = defaults.get("page_size", 20)
+    max_pages = defaults.get("max_pages_per_term", 5)
+
+    found = {}
+    for term in defaults.get("search_terms", ["intern 2027"]):
+        for page in range(max_pages):
+            payload = {
+                "appliedFacets": {},
+                "limit": page_size,
+                "offset": page * page_size,
+                "searchText": term,
+            }
+            body = fetcher.request(endpoint, payload=payload)
+            if not body:
+                break
+            postings = body.get("jobPostings") or []
+            for p in postings:
+                path = p.get("externalPath")
+                if path:
+                    found.setdefault(path, p)
+            total = body.get("total", 0)
+            if (page + 1) * page_size >= total or not postings:
+                break
+    return list(found.values())
+
+
+def workday_detail(fetcher, company, site, path):
+    url = "https://%s/wday/cxs/%s/%s%s" % (company["host"], company["tenant"], site, path)
+    body = fetcher.request(url)
+    if not body:
+        return {}
+    return body.get("jobPostingInfo") or {}
+
+
+def scrape_workday(fetcher, company, defaults, verbose=True):
+    """Return (roles, ok). ok=False means the scrape failed; nothing gets closed."""
+    sites = [company["site"]] + list(company.get("extra_sites", []))
+    roles = []
+    # Keyed on externalPath, not the public URL: the same requisition shows up on
+    # several of a tenant's sites under different URLs but one identical path.
+    seen_paths = set()
+    any_site_ok = False
+    want_desc = defaults.get("fetch_descriptions", True)
+    desc_budget = defaults.get("max_descriptions_per_company", 40)
+
+    for site in sites:
+        if verbose:
+            print("  site %s" % site, flush=True)
+        postings = workday_search(fetcher, company, site, defaults)
+        if postings:
+            any_site_ok = True
+        if verbose:
+            print("    %d postings matched the search terms" % len(postings), flush=True)
+
+        for p in postings:
+            title = (p.get("title") or "").strip()
+            path = p.get("externalPath") or ""
+            location = (p.get("locationsText") or "").strip()
+            public_url = "https://%s/%s%s" % (company["host"], site, path)
+            if path in seen_paths:
+                continue
+            seen_paths.add(path)
+
+            # Cheap pre-filter: skip fetching a description for obvious misses.
+            if not YEAR_RE.search(title) and not KIND_RE.search(title):
+                continue
+
+            description = ""
+            if want_desc and desc_budget > 0:
+                info = workday_detail(fetcher, company, site, path)
+                description = strip_html(info.get("jobDescription", ""))
+                desc_budget -= 1
+                if info.get("location"):
+                    location = info["location"]
+                if info.get("externalUrl"):
+                    public_url = info["externalUrl"]
+
+            keep, reason = passes_filters(title, description, defaults.get("seasons"))
+            if not keep:
+                if verbose:
+                    print("      skip: %s (%s)" % (title[:62], reason), flush=True)
+                continue
+
+            state = parse_state(location)
+            roles.append({
+                "company": company["name"],
+                "role": title,
+                "location": location,
+                "state": state,
+                "category": categorise(company["name"], title, description, state),
+                "pay": "",
+                "notes": "",
+                "url": public_url,
+                "status": "open",
+                "req_id": (p.get("bulletFields") or [""])[0] or "",
+            })
+            if verbose:
+                flag = " [MA]" if state == "MA" else ""
+                print("      keep: %s%s" % (title[:62], flag), flush=True)
+
+    return roles, any_site_ok
+
+
+SCRAPERS = {"workday": scrape_workday}
+
+
+# --------------------------------------------------------------------------
+# Merging into internships.json
+# --------------------------------------------------------------------------
+
+def slugify(text, maxlen=28):
+    s = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+    return s[:maxlen].strip("-")
+
+
+def norm_url(url):
+    """Normalise for comparison: drop scheme, query, trailing slash, case."""
+    if not url:
+        return ""
+    p = urllib.parse.urlsplit(url)
+    return (p.netloc + p.path.rstrip("/")).lower()
+
+
+def make_id(role, taken):
+    company = slugify(role["company"], 12)
+    req = slugify(role.get("req_id") or "", 14)
+    tail = req or slugify(role["role"], 22)
+    base = (company + "-" + tail).strip("-") or "role"
+    candidate, n = base, 2
+    while candidate in taken:
+        candidate = "%s-%d" % (base, n)
+        n += 1
+    return candidate
+
+
+def merge(data, scraped, scraped_ok, verbose=True):
+    """Merge scraped roles into data. Returns a summary dict."""
+    existing = data["internships"]
+    by_url = {norm_url(j["url"]): j for j in existing if j.get("url")}
+    by_key = {(j["company"].lower(), j["role"].lower().strip()): j for j in existing}
+    taken_ids = {j["id"] for j in existing}
+
+    added, updated, reopened = [], [], []
+    matched_ids = set()
+
+    for role in scraped:
+        found = by_url.get(norm_url(role["url"])) or by_key.get(
+            (role["company"].lower(), role["role"].lower().strip())
+        )
+        if found:
+            matched_ids.add(found["id"])
+            found["last_seen"] = TODAY
+            found["missed_runs"] = 0
+            # Refresh facts that can legitimately change, but never overwrite
+            # curation done by hand (notes, pay, deadline, category).
+            if found.get("status") == "closed":
+                found["status"] = "open"
+                found.pop("closed_on", None)
+                reopened.append(found)
+            elif found.get("status") != "upcoming":
+                found["status"] = "open"
+            if role["location"] and not found.get("location"):
+                found["location"] = role["location"]
+            if role["state"] and not found.get("state"):
+                found["state"] = role["state"]
+            if role["url"] and norm_url(found.get("url", "")) != norm_url(role["url"]):
+                found["url"] = role["url"]
+            found.setdefault("source", "manual")
+            updated.append(found)
+            continue
+
+        new_id = make_id(role, taken_ids)
+        taken_ids.add(new_id)
+        entry = {
+            "id": new_id,
+            "company": role["company"],
+            "role": role["role"],
+            "location": role["location"],
+            "state": role["state"],
+            "category": role["category"],
+            "pay": role["pay"],
+            "notes": role["notes"],
+            "url": role["url"],
+            "status": "open",
+            "deadline": "",
+            "source": "scraper",
+            "first_seen": TODAY,
+            "last_seen": TODAY,
+            "missed_runs": 0,
+        }
+        existing.append(entry)
+        by_url[norm_url(entry["url"])] = entry
+        by_key[(entry["company"].lower(), entry["role"].lower().strip())] = entry
+        matched_ids.add(new_id)
+        added.append(entry)
+
+    # Close scraper-sourced roles that vanished from a company we scraped cleanly.
+    # Manual entries are never auto-closed: the scraper may not cover their source.
+    closed = []
+    for job in existing:
+        if job["id"] in matched_ids:
+            continue
+        if job.get("source") != "scraper":
+            continue
+        if job["company"] not in scraped_ok:
+            continue
+        if job.get("status") == "closed":
+            continue
+        job["missed_runs"] = int(job.get("missed_runs", 0)) + 1
+        if job["missed_runs"] >= MISSES_BEFORE_CLOSED:
+            job["status"] = "closed"
+            job["closed_on"] = TODAY
+            closed.append(job)
+
+    data["last_checked"] = TODAY
+    return {"added": added, "updated": updated, "closed": closed, "reopened": reopened}
+
+
+# --------------------------------------------------------------------------
+# Entry point
+# --------------------------------------------------------------------------
+
+def main():
+    ap = argparse.ArgumentParser(description="Scrape Summer 2027 undergrad internships.")
+    ap.add_argument("--dry-run", action="store_true", help="scrape and report, write nothing")
+    ap.add_argument("--only", nargs="*", metavar="COMPANY", help="only these companies")
+    ap.add_argument("--limit", type=int, help="only the first N enabled companies")
+    ap.add_argument("--quiet", action="store_true")
+    args = ap.parse_args()
+    verbose = not args.quiet
+
+    config = json.loads(CONFIG_FILE.read_text(encoding="utf-8"))
+    defaults = config.get("defaults", {})
+    companies = [c for c in config["companies"] if c.get("enabled", True)]
+    if args.only:
+        wanted = {w.lower() for w in args.only}
+        companies = [c for c in companies if c["name"].lower() in wanted]
+    if args.limit:
+        companies = companies[: args.limit]
+    if not companies:
+        print("No companies selected.", file=sys.stderr)
+        return 1
+
+    fetcher = Fetcher(delay=float(defaults.get("request_delay_seconds", 2.0)), verbose=verbose)
+
+    scraped = []
+    scraped_ok = set()
+    failures = []
+    for company in companies:
+        kind = company.get("type", "workday")
+        scraper = SCRAPERS.get(kind)
+        if verbose:
+            print("\n%s (%s)" % (company["name"], kind), flush=True)
+        if not scraper:
+            print("  no scraper for type %r - skipping" % kind, flush=True)
+            failures.append(company["name"])
+            continue
+        try:
+            roles, ok = scraper(fetcher, company, defaults, verbose)
+        except Exception as exc:  # noqa: BLE001
+            print("  FAILED: %s: %s" % (type(exc).__name__, exc), flush=True)
+            failures.append(company["name"])
+            continue
+        if ok:
+            scraped_ok.add(company["name"])
+        else:
+            failures.append(company["name"])
+        scraped.extend(roles)
+        if verbose:
+            print("  -> %d role(s) kept" % len(roles), flush=True)
+
+    data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
+    before = len(data["internships"])
+    summary = merge(data, scraped, scraped_ok, verbose)
+
+    print("\n" + "=" * 68)
+    print("Scraped %d company site(s); %d role(s) passed the filters."
+          % (len(companies), len(scraped)))
+    if failures:
+        print("No usable results from: %s (nothing closed for these)" % ", ".join(failures))
+    print("New: %d   Still listed: %d   Newly closed: %d   Reopened: %d"
+          % (len(summary["added"]), len(summary["updated"]),
+             len(summary["closed"]), len(summary["reopened"])))
+    print("Total entries: %d -> %d" % (before, len(data["internships"])))
+
+    if summary["added"]:
+        print("\nNEW ROLES")
+        for j in summary["added"]:
+            ma = " [MA]" if j["state"] == "MA" else ""
+            print("  [%-8s] %s: %s" % (j["category"], j["company"], j["role"]))
+            print("             %s%s  %s" % (j["location"], ma, j["url"]))
+    if summary["closed"]:
+        print("\nMARKED CLOSED")
+        for j in summary["closed"]:
+            print("  %s: %s" % (j["company"], j["role"]))
+
+    if args.dry_run:
+        print("\n--dry-run: data/internships.json was not modified.")
+        return 0
+
+    DATA_FILE.write_text(
+        json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
+    )
+    print("\nWrote %s" % DATA_FILE.relative_to(ROOT))
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:
+        pass
+    raise SystemExit(main())

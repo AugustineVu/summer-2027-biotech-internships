@@ -1,0 +1,67 @@
+name: Scrape new internships
+
+on:
+  schedule:
+    - cron: "20 11 * * *"   # every day, 11:20 UTC (~6:20am ET)
+  workflow_dispatch:         # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Scrape company career sites
+        run: python scripts/scrape.py
+
+      - name: Rebuild README from the data file
+        run: python scripts/build_readme.py
+
+      - name: Commit only if something changed
+        run: |
+          if git diff --quiet -- data/internships.json README.md; then
+            echo "No new roles, no closures, nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/internships.json README.md
+          git commit -m "Update internships from daily scrape ($(date -u +%Y-%m-%d))"
+          git push
+          echo "Committed changes."
+
+      - name: Summarise the run
+        if: always()
+        run: |
+          {
+            echo "### Scrape summary"
+            echo ""
+            python - <<'PY'
+          import json
+          d = json.load(open("data/internships.json"))
+          jobs = d["internships"]
+          new = [j for j in jobs if j.get("first_seen") == d["last_checked"]]
+          closed = [j for j in jobs if j.get("closed_on") == d["last_checked"]]
+          print(f"- Checked: {d['last_checked']}")
+          print(f"- Total roles tracked: {len(jobs)}")
+          print(f"- Open: {sum(1 for j in jobs if j['status'] == 'open')}")
+          print(f"- Added today: {len(new)}")
+          print(f"- Closed today: {len(closed)}")
+          for j in new:
+              print(f"  - NEW {j['company']}: {j['role']} ({j['location']})")
+          for j in closed:
+              print(f"  - CLOSED {j['company']}: {j['role']}")
+          PY
+          } >> "$GITHUB_STEP_SUMMARY"

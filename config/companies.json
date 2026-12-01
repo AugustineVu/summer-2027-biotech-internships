@@ -1,0 +1,217 @@
+{
+  "_comment": [
+    "Company list for scripts/scrape.py. Add a company by copying a block below.",
+    "",
+    "type 'workday' needs host, tenant and site. To find them, open the company's",
+    "careers page and read the URL: https://<tenant>.<wdN>.myworkdayjobs.com/<site>",
+    "host is '<tenant>.<wdN>.myworkdayjobs.com'. Confirm the site name against",
+    "https://<host>/robots.txt, which lists every valid site for that tenant.",
+    "'extra_sites' are additional sites on the same tenant (university/intern portals).",
+    "",
+    "Set enabled=false to skip a company without deleting it.",
+    "",
+    "'seasons' drops roles whose TITLE names a season you did not ask for.",
+    "['summer'] keeps 'Summer Intern 2027' and plain '2027 Intern' but drops",
+    "'Spring 2027 Co-Op'. Set it to ['summer','spring','fall'] to track every",
+    "co-op cycle, or [] to turn season filtering off entirely.",
+    "type 'unsupported' is a placeholder: the company is not on Workday and needs its",
+    "own adapter. The scraper skips these and never marks their roles closed.",
+    "",
+    "Every host below marked verified=true answered on 2026-11-30. Entries with",
+    "verified=false were not confirmed and are disabled until you check them."
+  ],
+  "defaults": {
+    "request_delay_seconds": 3.5,
+    "search_terms": ["intern 2027", "summer 2027"],
+    "seasons": ["summer"],
+    "max_pages_per_term": 5,
+    "page_size": 20,
+    "fetch_descriptions": true,
+    "max_descriptions_per_company": 40
+  },
+  "companies": [
+    {
+      "name": "Vertex",
+      "enabled": true,
+      "verified": true,
+      "type": "workday",
+      "host": "vrtx.wd501.myworkdayjobs.com",
+      "tenant": "vrtx",
+      "site": "Vertex_Careers",
+      "extra_sites": ["Vertex_co-op", "vertex_intern"]
+    },
+    {
+      "name": "Moderna",
+      "enabled": true,
+      "verified": true,
+      "type": "workday",
+      "host": "modernatx.wd1.myworkdayjobs.com",
+      "tenant": "modernatx",
+      "site": "M_tx"
+    },
+    {
+      "name": "Sanofi",
+      "enabled": true,
+      "verified": true,
+      "type": "workday",
+      "host": "sanofi.wd3.myworkdayjobs.com",
+      "tenant": "sanofi",
+      "site": "SanofiCareers"
+    },
+    {
+      "name": "AstraZeneca",
+      "enabled": true,
+      "verified": true,
+      "type": "workday",
+      "host": "astrazeneca.wd3.myworkdayjobs.com",
+      "tenant": "astrazeneca",
+      "site": "Careers",
+      "extra_sites": ["Emerging-Talent"]
+    },
+    {
+      "name": "Bristol Myers Squibb",
+      "enabled": true,
+      "verified": true,
+      "type": "workday",
+      "host": "bristolmyerssquibb.wd5.myworkdayjobs.com",
+      "tenant": "bristolmyerssquibb",
+      "site": "BMS"
+    },
+    {
+      "name": "Merck",
+      "enabled": true,
+      "verified": true,
+      "type": "workday",
+      "host": "msd.wd5.myworkdayjobs.com",
+      "tenant": "msd",
+      "site": "SearchJobs"
+    },
+    {
+      "name": "Amgen",
+      "enabled": true,
+      "verified": true,
+      "type": "workday",
+      "host": "amgen.wd1.myworkdayjobs.com",
+      "tenant": "amgen",
+      "site": "Careers"
+    },
+    {
+      "name": "Genentech",
+      "enabled": true,
+      "verified": true,
+      "type": "workday",
+      "host": "roche.wd3.myworkdayjobs.com",
+      "tenant": "roche",
+      "site": "ROG-A2O-GENE"
+    },
+    {
+      "name": "Roche",
+      "enabled": true,
+      "verified": true,
+      "type": "workday",
+      "host": "roche.wd3.myworkdayjobs.com",
+      "tenant": "roche",
+      "site": "roche-ext"
+    },
+    {
+      "name": "Regeneron",
+      "enabled": true,
+      "verified": true,
+      "type": "workday",
+      "host": "regeneron.wd1.myworkdayjobs.com",
+      "tenant": "regeneron",
+      "site": "Careers",
+      "extra_sites": ["US_Only_University_Relations_Career"]
+    },
+    {
+      "name": "Stryker",
+      "enabled": true,
+      "verified": true,
+      "type": "workday",
+      "host": "stryker.wd1.myworkdayjobs.com",
+      "tenant": "stryker",
+      "site": "StrykerCareers"
+    },
+    {
+      "name": "Medtronic",
+      "enabled": true,
+      "verified": true,
+      "type": "workday",
+      "host": "medtronic.wd1.myworkdayjobs.com",
+      "tenant": "medtronic",
+      "site": "MedtronicCareers"
+    },
+    {
+      "name": "Abbott",
+      "enabled": true,
+      "verified": true,
+      "type": "workday",
+      "host": "abbott.wd5.myworkdayjobs.com",
+      "tenant": "abbott",
+      "site": "abbottcareers"
+    },
+    {
+      "name": "Danaher",
+      "enabled": true,
+      "verified": true,
+      "type": "workday",
+      "host": "danaher.wd1.myworkdayjobs.com",
+      "tenant": "danaher",
+      "site": "DanaherJobs"
+    },
+
+    {
+      "name": "Novartis",
+      "enabled": false,
+      "verified": false,
+      "type": "workday",
+      "host": "novartis.wd3.myworkdayjobs.com",
+      "tenant": "novartis",
+      "site": "Novartis_Careers",
+      "note": "Host answered but was rate-limiting during setup, so the site name is a guess. Open https://novartis.wd3.myworkdayjobs.com/robots.txt, copy the real site name, then set enabled=true."
+    },
+    {
+      "name": "AbbVie",
+      "enabled": false,
+      "verified": false,
+      "type": "workday",
+      "host": "abbvie.wd5.myworkdayjobs.com",
+      "tenant": "abbvie",
+      "site": "abbviecareers",
+      "note": "wd5 returned HTTP 401 and wd3 was rate-limiting during setup. Confirm host and site from the URL of https://careers.abbvie.com, then set enabled=true."
+    },
+
+    {
+      "name": "Thermo Fisher",
+      "enabled": false,
+      "verified": true,
+      "type": "unsupported",
+      "careers_url": "https://jobs.thermofisher.com",
+      "note": "DO NOT SCRAPE. https://thermofisher.wd5.myworkdayjobs.com/robots.txt disallows /ThermoFisherCareers/. Check this one by hand."
+    },
+    {
+      "name": "Biogen",
+      "enabled": false,
+      "verified": true,
+      "type": "unsupported",
+      "careers_url": "https://www.biogen.com/careers.html",
+      "note": "No Workday tenant found under biogen.wd1/wd3/wd5 (HTTP 422). Needs its own adapter."
+    },
+    {
+      "name": "Takeda",
+      "enabled": false,
+      "verified": true,
+      "type": "unsupported",
+      "careers_url": "https://www.takedajobs.com",
+      "note": "No Workday tenant found under takeda.wd1/wd3/wd5/wd103 (HTTP 422). Needs its own adapter."
+    },
+    {
+      "name": "Boston Scientific",
+      "enabled": false,
+      "verified": true,
+      "type": "unsupported",
+      "careers_url": "https://careers.bostonscientific.com",
+      "note": "No Workday tenant found under bostonscientific.wd1/wd3/wd5/wd12 or bsci.wd5 (HTTP 422). Needs its own adapter."
+    }
+  ]
+}
