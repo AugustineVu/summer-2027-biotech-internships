@@ -167,6 +167,10 @@ TITLE_BLOCK = [
     re.compile(r"\bdoctoral\b", re.I),
     re.compile(r"\bpost-?doc", re.I),
     re.compile(r"\bgrad(uate)?\s+student\b", re.I),
+    # "Grad Intern - Inflammation" is a graduate-only posting. The \b stops this
+    # matching "Undergrad Intern", which is exactly what we want to keep.
+    re.compile(r"\bgrad(uate)?\s+intern", re.I),
+    re.compile(r"\bpharm\.?\s?d\.?\b", re.I),
     re.compile(r"\bmasters?[-\s]only\b", re.I),
 ]
 
@@ -330,9 +334,49 @@ STATE_ABBR = {
     "wyoming": "WY", "district of columbia": "DC",
 }
 VALID_ABBR = set(STATE_ABBR.values())
-MA_TOWNS = re.compile(
-    r"\b(boston|cambridge|waltham|lexington|woburn|andover|devens|framingham|worcester|"
-    r"bedford|billerica|canton|marlborough|norwood|watertown|somerville|beverly)\b",
+
+# Workday often returns a bare city ("TARRYTOWN", "South San Francisco"). Without
+# this, a Cambridge role looks stateless and misses the Massachusetts filter.
+CITY_STATE = {
+    # Massachusetts
+    "boston": "MA", "cambridge": "MA", "waltham": "MA", "lexington": "MA",
+    "woburn": "MA", "andover": "MA", "devens": "MA", "framingham": "MA",
+    "worcester": "MA", "bedford": "MA", "billerica": "MA", "canton": "MA",
+    "marlborough": "MA", "norwood": "MA", "watertown": "MA", "somerville": "MA",
+    "beverly": "MA", "burlington": "MA", "westborough": "MA", "wilmington": "MA",
+    # New York (Regeneron)
+    "tarrytown": "NY", "rensselaer": "NY", "sleepy hollow": "NY", "armonk": "NY",
+    "new york": "NY", "pearl river": "NY",
+    # California
+    "south san francisco": "CA", "santa clara": "CA", "thousand oaks": "CA",
+    "san diego": "CA", "oceanside": "CA", "vacaville": "CA", "emeryville": "CA",
+    "foster city": "CA", "san francisco": "CA", "irvine": "CA", "carlsbad": "CA",
+    # New Jersey
+    "rahway": "NJ", "summit": "NJ", "princeton": "NJ", "madison": "NJ",
+    "bridgewater": "NJ", "raritan": "NJ", "branchburg": "NJ",
+    # Illinois / Indiana
+    "north chicago": "IL", "lake forest": "IL", "abbott park": "IL",
+    "deerfield": "IL", "chicago": "IL", "indianapolis": "IN", "warsaw": "IN",
+    # Minnesota / Michigan
+    "minneapolis": "MN", "minnetonka": "MN", "plymouth": "MN", "mounds view": "MN",
+    "kalamazoo": "MI", "portage": "MI",
+    # Mid-Atlantic / South / West
+    "gaithersburg": "MD", "rockville": "MD", "bethesda": "MD", "frederick": "MD",
+    "research triangle park": "NC", "durham": "NC", "raleigh": "NC",
+    "west greenwich": "RI", "salt lake city": "UT", "tucson": "AZ", "tempe": "AZ",
+    "seattle": "WA", "bothell": "WA", "philadelphia": "PA", "west point": "PA",
+    "horsham": "PA", "saint louis": "MO", "st. louis": "MO", "austin": "TX",
+}
+
+# If any of these appear, the role is not in the US and must not get a state.
+# "Cambridge" and "Wilmington" exist on both sides of the Atlantic.
+NON_US = re.compile(
+    r"\b(canada|ontario|quebec|toronto|laval|brampton|mississauga|"
+    r"united\s+kingdom|england|scotland|ireland|dublin|london|oxford|macclesfield|"
+    r"germany|munich|france|paris|switzerland|basel|netherlands|belgium|spain|"
+    r"italy|sweden|denmark|norway|finland|poland|czech|austria|hungary|"
+    r"japan|china|india|singapore|australia|brazil|mexico|israel|korea|taiwan|"
+    r"turkey|dubai|emirates|\bARE\b|\bGBR\b|\bDEU\b|\bCHE\b|\bIRL\b|\bCAN\b)",
     re.I,
 )
 
@@ -355,6 +399,8 @@ def parse_state(location):
     """Pull a US state code out of a Workday location string."""
     if not location:
         return ""
+    if NON_US.search(location):
+        return ""
     # "Boston, MA"
     m = re.search(r",\s*([A-Z]{2})\b", location)
     if m and m.group(1) in VALID_ABBR:
@@ -368,8 +414,11 @@ def parse_state(location):
     for token in re.findall(r"\b([A-Z]{2})\b", location):
         if token in VALID_ABBR and token not in {"US", "UK"}:
             return token
-    if MA_TOWNS.search(location):
-        return "MA"
+    # A bare city name, longest match first so "south san francisco" wins
+    # over "san francisco".
+    for city in sorted(CITY_STATE, key=len, reverse=True):
+        if re.search(r"\b" + re.escape(city) + r"\b", low):
+            return CITY_STATE[city]
     return ""
 
 

@@ -45,6 +45,11 @@ for title, desc, want in [
     # season
     ("Spring 2027 Co-Op, Cost Accounting", "", False),
     ("Fall 2027 Co-op, Supply Chain", "", False),
+    # "Grad Intern" is graduate-only; "Undergrad Intern" must survive it.
+    ("Grad Intern - Inflammation (Summer 2027)", "", False),
+    ("Graduate Intern - R&D Strategy (Summer 2027)", "", False),
+    ("Undergrad Intern - Global Patient Safety (Summer 2027)", "", True),
+    ("1-Year Post-PharmD Intern Program (Summer 2027)", "", False),
 ]:
     got, _ = passes_filters(title, desc, SUMMER)
     check("%-46s -> %s" % (title[:46], want), got, want)
@@ -71,6 +76,13 @@ for loc, want in [
     ("Boston, MA", "MA"), ("South San Francisco, CA", "CA"),
     ("US - Massachusetts - Cambridge", "MA"), ("USA-NJ-Rahway", "NJ"),
     ("Cambridge", "MA"), ("London, United Kingdom", ""), ("North Chicago, IL", "IL"),
+    # bare city names Workday returns without a state
+    ("TARRYTOWN", "NY"), ("RENSSELAER", "NY"), ("SLEEPY HOLLOW", "NY"),
+    ("South San Francisco", "CA"), ("Santa Clara", "CA"), ("Tucson", "AZ"),
+    # non-US must never be given a state, even for shared city names
+    ("Dublin", ""), ("Toronto - Canada", ""), ("Brampton, Ontario, Canada", ""),
+    ("Cambridge, United Kingdom", ""), ("ARE - Dubai - Falak Building", ""),
+    ("United States - Remote", ""),
 ]:
     check("%-34s" % loc, parse_state(loc), want)
 
