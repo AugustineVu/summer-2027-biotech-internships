@@ -149,6 +149,10 @@
     cursor: pointer;
   }
   .btn:hover { border-color: var(--glove); }
+  .btn[disabled] { opacity: .6; cursor: default; }
+  #excelBtn { background: var(--glove); border-color: var(--glove); color: #fff; width: 100%; }
+  #excelBtn:hover:not([disabled]) { filter: brightness(1.08); }
+  .btn-quiet { font-weight: 500; font-size: .86rem; padding: 6px 10px; margin-top: 6px; color: var(--muted); }
   .meta { font-size: .85rem; color: var(--muted); }
 
   main { min-width: 0; }
@@ -198,8 +202,21 @@
     background: var(--glove-soft);
     color: var(--glove);
   }
+  /* .tag sets display:inline-block, which outranks the UA rule for [hidden],
+     so an empty stamp would otherwise show as a small blank chip. */
+  .tag[hidden] { display: none; }
   .tag.warn { background: var(--warn-soft); color: var(--warn); }
   .tag.new { background: var(--fresh-soft); color: var(--fresh); }
+  .tag.stamp[data-s="saved"]        { background: var(--glove-soft); color: var(--saved); }
+  .tag.stamp[data-s="applied"]      { background: var(--warn-soft);  color: var(--applied); }
+  .tag.stamp[data-s="interviewing"] { background: var(--glove-soft); color: var(--interviewing); }
+  .tag.stamp[data-s="offer"]        { background: var(--fresh-soft); color: var(--offer); }
+  .tag.stamp[data-s="passed"]       { background: var(--bench);      color: var(--passed); }
+  /* An applied row gets a tinted body as well as the coloured edge, so it
+     stands out when scanning a long list. */
+  .row[data-status="applied"]      { background: color-mix(in srgb, var(--applied) 7%, transparent); }
+  .row[data-status="interviewing"] { background: color-mix(in srgb, var(--interviewing) 8%, transparent); }
+  .row[data-status="offer"]        { background: color-mix(in srgb, var(--offer) 9%, transparent); }
   .row[data-new="1"] { border-left-color: var(--fresh); }
   .row[data-new="1"][data-status="saved"] { border-left-color: var(--saved); }
   .row[data-new="1"][data-status="applied"] { border-left-color: var(--applied); }
@@ -262,7 +279,8 @@
         <label class="check"><input type="checkbox" id="newOnly"> New this week only</label>
       </div>
       <div class="field">
-        <button class="btn" id="exportBtn" type="button">Export my tracker as CSV</button>
+        <button class="btn" id="excelBtn" type="button">Download Excel (.xlsx)</button>
+        <button class="btn btn-quiet" id="exportBtn" type="button">Export as CSV</button>
         <p class="meta">Confirm each posting on the company’s own site before applying. Some links go to an aggregator page.</p>
       </div>
     </aside>
@@ -278,6 +296,8 @@
 (function () {
   "use strict";
   var STORE_KEY = "s27-tracker-v1";
+  // Dates live in their own key so the existing status store keeps its shape.
+  var DATE_KEY = "s27-tracker-dates-v1";
   var STATUSES = [
     { v: "", label: "Not started" },
     { v: "saved", label: "Saved" },
@@ -288,7 +308,7 @@
   ];
   var LANE = ["saved", "applied", "interviewing", "offer", "passed"];
 
-  var state = { data: null, mine: {}, cats: new Set(), q: "", statusFilter: "all", maOnly: false, openOnly: false, newOnly: false };
+  var state = { data: null, mine: {}, dates: {}, cats: new Set(), q: "", statusFilter: "all", maOnly: false, openOnly: false, newOnly: false };
 
   // A role counts as "new this week" for 7 days after the scraper first saw it.
   // Entries with no first_seen (the original hand-curated list) are never new.
@@ -307,9 +327,28 @@
   function load() {
     try { var raw = localStorage.getItem(STORE_KEY); state.mine = raw ? JSON.parse(raw) : {}; }
     catch (e) { state.mine = {}; }
+    try { var d = localStorage.getItem(DATE_KEY); state.dates = d ? JSON.parse(d) : {}; }
+    catch (e) { state.dates = {}; }
   }
   function save() {
     try { localStorage.setItem(STORE_KEY, JSON.stringify(state.mine)); } catch (e) {}
+    try { localStorage.setItem(DATE_KEY, JSON.stringify(state.dates)); } catch (e) {}
+  }
+
+  function today() {
+    var n = new Date();
+    return n.getFullYear() + "-" + String(n.getMonth() + 1).padStart(2, "0") +
+           "-" + String(n.getDate()).padStart(2, "0");
+  }
+  // Stamp the day a role first reached a status, so "applied on" survives
+  // later edits and is not overwritten if you re-pick the same status.
+  function stampDate(id, status) {
+    if (!status) return;
+    if (!state.dates[id]) state.dates[id] = {};
+    if (!state.dates[id][status]) state.dates[id][status] = today();
+  }
+  function dateFor(id, status) {
+    return (state.dates[id] && state.dates[id][status]) || "";
   }
 
   function el(tag, attrs, text) {
@@ -370,6 +409,17 @@
       tracked ? "Your pipeline: " + tracked + " of " + total + " tracked" : "Your pipeline: mark a role to start tracking";
   }
 
+  // Shows "Applied Dec 1" (or the matching label) once a status is set.
+  function paintStamp(node, id, status) {
+    var when = dateFor(id, status);
+    if (!status || !when) { node.textContent = ""; node.hidden = true; return; }
+    var label = STATUSES.filter(function (o) { return o.v === status; })[0].label;
+    node.hidden = false;
+    node.textContent = label + " " + new Date(when + "T12:00:00")
+      .toLocaleDateString(undefined, { month: "short", day: "numeric" });
+    node.setAttribute("data-s", status);
+  }
+
   function renderRow(j) {
     var s = state.mine[j.id] || "";
     var fresh = isNew(j);
@@ -395,6 +445,10 @@
       var label = d < 0 ? "Deadline passed" : "Due " + fmtDate(j.deadline);
       facts.appendChild(el("span", { "class": "tag" + (d <= 21 ? " warn" : "") }, label));
     }
+    var stamp = el("span", { "class": "tag stamp" });
+    paintStamp(stamp, j.id, s);
+    facts.appendChild(stamp);
+
     info.appendChild(facts);
     if (j.notes) info.appendChild(el("p", { "class": "notes" }, j.notes));
     row.appendChild(info);
@@ -409,8 +463,13 @@
       sel.appendChild(opt);
     });
     sel.addEventListener("change", function () {
-      if (sel.value) state.mine[j.id] = sel.value; else delete state.mine[j.id];
-      save(); row.setAttribute("data-status", sel.value); renderPipeline();
+      if (sel.value) { state.mine[j.id] = sel.value; stampDate(j.id, sel.value); }
+      else delete state.mine[j.id];
+      save(); row.setAttribute("data-status", sel.value);
+      // Update this row's stamp in place rather than re-rendering the whole
+      // list, which would throw away the scroll position.
+      paintStamp(stamp, j.id, sel.value);
+      renderPipeline();
       if (state.statusFilter !== "all") renderList();
     });
     col.appendChild(sel);
@@ -481,17 +540,82 @@
     renderCats(); renderList();
   }
 
+  var HEADERS = ["Company", "Role", "Location", "State", "Category", "Pay",
+                 "Posting status", "Deadline", "My status", "Applied on",
+                 "Interviewed on", "New this week", "Link"];
+
+  function rowFor(j) {
+    var s = state.mine[j.id] || "";
+    var label = STATUSES.filter(function (o) { return o.v === s; })[0].label;
+    return [j.company, j.role, j.location, j.state || "",
+            state.data.categories[j.category] || j.category, j.pay || "",
+            j.status, j.deadline || "", label,
+            dateFor(j.id, "applied"), dateFor(j.id, "interviewing"),
+            isNew(j) ? "Yes" : "", j.url];
+  }
+
+  function download(blob, name) {
+    var a = el("a", { href: URL.createObjectURL(blob), download: name });
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+  }
+
   function exportCsv() {
     var esc = function (v) { return '"' + String(v == null ? "" : v).replace(/"/g, '""') + '"'; };
-    var lines = [["Company", "Role", "Location", "Category", "Pay", "Deadline", "My status", "Link"].map(esc).join(",")];
-    state.data.internships.forEach(function (j) {
-      var s = state.mine[j.id] || "";
-      var label = STATUSES.filter(function (o) { return o.v === s; })[0].label;
-      lines.push([j.company, j.role, j.location, state.data.categories[j.category], j.pay, j.deadline, label, j.url].map(esc).join(","));
+    var lines = [HEADERS.map(esc).join(",")];
+    state.data.internships.forEach(function (j) { lines.push(rowFor(j).map(esc).join(",")); });
+    download(new Blob([lines.join("\n")], { type: "text/csv" }),
+             "summer-2027-internship-tracker.csv");
+  }
+
+  // SheetJS is loaded on demand so the page costs nothing until you export.
+  function withXlsx(cb, onFail) {
+    if (window.XLSX) return cb();
+    var s = document.createElement("script");
+    s.src = "https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js";
+    s.onload = function () { cb(); };
+    s.onerror = function () { onFail(); };
+    document.head.appendChild(s);
+  }
+
+  function exportExcel(btn) {
+    var original = btn.textContent;
+    btn.textContent = "Building…"; btn.disabled = true;
+    var done = function (msg) { btn.textContent = msg || original; btn.disabled = false; };
+
+    withXlsx(function () {
+      try {
+        var all = state.data.internships.slice().sort(function (a, b) {
+          return a.company.localeCompare(b.company) || a.role.localeCompare(b.role);
+        });
+        var applied = all.filter(function (j) { return state.mine[j.id]; });
+
+        var wb = XLSX.utils.book_new();
+        // Applications first: that is the sheet you actually keep.
+        [["My applications", applied], ["All roles", all]].forEach(function (pair) {
+          var rows = [HEADERS].concat(pair[1].map(rowFor));
+          var ws = XLSX.utils.aoa_to_sheet(rows);
+          ws["!cols"] = [{ wch: 20 }, { wch: 52 }, { wch: 24 }, { wch: 6 }, { wch: 28 },
+                         { wch: 14 }, { wch: 13 }, { wch: 11 }, { wch: 13 }, { wch: 12 },
+                         { wch: 13 }, { wch: 13 }, { wch: 60 }];
+          ws["!autofilter"] = { ref: XLSX.utils.encode_range({
+            s: { r: 0, c: 0 }, e: { r: Math.max(rows.length - 1, 0), c: HEADERS.length - 1 } }) };
+          ws["!freeze"] = { xSplit: 0, ySplit: 1 };
+          XLSX.utils.book_append_sheet(wb, ws, pair[0]);
+        });
+
+        XLSX.writeFile(wb, "summer-2027-applications.xlsx");
+        done(applied.length ? "Downloaded " + applied.length + " applications" : "Downloaded");
+        setTimeout(function () { done(); }, 3500);
+      } catch (e) {
+        done("Export failed — try CSV");
+        setTimeout(function () { done(); }, 3500);
+      }
+    }, function () {
+      // Offline or CDN blocked: CSV still works, so say so rather than failing silently.
+      done("No connection — use CSV");
+      setTimeout(function () { done(); }, 3500);
     });
-    var blob = new Blob([lines.join("\n")], { type: "text/csv" });
-    var a = el("a", { href: URL.createObjectURL(blob), download: "summer-2027-internship-tracker.csv" });
-    document.body.appendChild(a); a.click(); a.remove();
   }
 
   function bind() {
@@ -501,6 +625,9 @@
     document.getElementById("openOnly").addEventListener("change", function (e) { state.openOnly = e.target.checked; renderList(); });
     document.getElementById("newOnly").addEventListener("change", function (e) { state.newOnly = e.target.checked; renderList(); });
     document.getElementById("exportBtn").addEventListener("click", exportCsv);
+    document.getElementById("excelBtn").addEventListener("click", function (e) {
+      exportExcel(e.currentTarget);
+    });
   }
 
   load();
