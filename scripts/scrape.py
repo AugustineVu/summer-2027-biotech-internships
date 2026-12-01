@@ -74,16 +74,34 @@ class Fetcher:
         if origin not in self._robots:
             rp = urllib.robotparser.RobotFileParser()
             rp.set_url(origin + "/robots.txt")
-            try:
-                self._wait()
-                req = urllib.request.Request(
-                    origin + "/robots.txt", headers={"User-Agent": USER_AGENT}
-                )
-                with urllib.request.urlopen(req, timeout=30) as resp:
-                    rp.parse(resp.read().decode("utf-8", "replace").splitlines())
-                self._robots[origin] = rp
-            except Exception:
-                self._robots[origin] = None
+            # Retry a throttled robots.txt rather than treating it as absent:
+            # a transient 429 must not quietly turn into "crawl whatever".
+            backoff = 5.0
+            self._robots[origin] = None
+            for attempt in range(3):
+                try:
+                    self._wait()
+                    req = urllib.request.Request(
+                        origin + "/robots.txt", headers={"User-Agent": USER_AGENT}
+                    )
+                    with urllib.request.urlopen(req, timeout=30) as resp:
+                        rp.parse(resp.read().decode("utf-8", "replace").splitlines())
+                    self._robots[origin] = rp
+                    break
+                except urllib.error.HTTPError as exc:
+                    if exc.code in (429, 503) and attempt < 2:
+                        self._log("    robots.txt HTTP %s, retrying in %.0fs"
+                                  % (exc.code, backoff))
+                        time.sleep(backoff)
+                        backoff *= 2
+                        continue
+                    # 404 and friends mean there are no rules to honour.
+                    break
+                except Exception:
+                    break
+            if self._robots[origin] is None:
+                self._log("    could not read %s/robots.txt; proceeding with the "
+                          "normal delay" % origin)
             # Respect a declared crawl-delay if it is slower than ours.
             cached = self._robots[origin]
             if cached is not None:

@@ -161,57 +161,57 @@
     },
 
     {
+      "name": "Biogen",
+      "enabled": true,
+      "verified": true,
+      "type": "workday",
+      "host": "biibhr.wd3.myworkdayjobs.com",
+      "tenant": "biibhr",
+      "site": "external",
+      "note": "The tenant is 'biibhr', not 'biogen' - taken from the Workday link on https://www.biogen.com/careers.html. Verified against the live API on 2026-11-30."
+    },
+    {
       "name": "Novartis",
-      "enabled": false,
-      "verified": false,
+      "enabled": true,
+      "verified": true,
       "type": "workday",
       "host": "novartis.wd3.myworkdayjobs.com",
       "tenant": "novartis",
       "site": "Novartis_Careers",
-      "note": "Host answered but was rate-limiting during setup, so the site name is a guess. Open https://novartis.wd3.myworkdayjobs.com/robots.txt, copy the real site name, then set enabled=true."
+      "note": "Endpoint read from the Workday link on https://www.novartis.com/careers."
     },
+
     {
       "name": "AbbVie",
       "enabled": false,
       "verified": false,
-      "type": "workday",
-      "host": "abbvie.wd5.myworkdayjobs.com",
-      "tenant": "abbvie",
-      "site": "abbviecareers",
-      "note": "wd5 returned HTTP 401 and wd3 was rate-limiting during setup. Confirm host and site from the URL of https://careers.abbvie.com, then set enabled=true."
-    },
-
-    {
-      "name": "Thermo Fisher",
-      "enabled": false,
-      "verified": true,
       "type": "unsupported",
-      "careers_url": "https://jobs.thermofisher.com",
-      "note": "DO NOT SCRAPE. https://thermofisher.wd5.myworkdayjobs.com/robots.txt disallows /ThermoFisherCareers/. Check this one by hand."
-    },
-    {
-      "name": "Biogen",
-      "enabled": false,
-      "verified": true,
-      "type": "unsupported",
-      "careers_url": "https://www.biogen.com/careers.html",
-      "note": "No Workday tenant found under biogen.wd1/wd3/wd5 (HTTP 422). Needs its own adapter."
+      "careers_url": "https://careers.abbvie.com",
+      "note": "careers.abbvie.com exposes no recognisable ATS in its HTML (likely loaded by JavaScript). Open a job posting there and check which host the URL points at, then add the matching block."
     },
     {
       "name": "Takeda",
       "enabled": false,
       "verified": true,
       "type": "unsupported",
-      "careers_url": "https://www.takedajobs.com",
-      "note": "No Workday tenant found under takeda.wd1/wd3/wd5/wd103 (HTTP 422). Needs its own adapter."
+      "careers_url": "https://jobs.takeda.com",
+      "note": "Avature, not Workday (www.takedajobs.com redirects to jobs.takeda.com). Needs an Avature adapter."
     },
     {
       "name": "Boston Scientific",
       "enabled": false,
       "verified": true,
       "type": "unsupported",
-      "careers_url": "https://careers.bostonscientific.com",
-      "note": "No Workday tenant found under bostonscientific.wd1/wd3/wd5/wd12 or bsci.wd5 (HTTP 422). Needs its own adapter."
+      "careers_url": "https://www.bostonscientific.com/en-US/careers.html",
+      "note": "Eightfold AI, not Workday. Needs an Eightfold adapter."
+    },
+    {
+      "name": "Thermo Fisher",
+      "enabled": false,
+      "verified": true,
+      "type": "unsupported",
+      "careers_url": "https://jobs.thermofisher.com",
+      "note": "DO NOT SCRAPE without checking robots.txt first. Their Workday site disallows /ThermoFisherCareers/, and jobs.thermofisher.com is a separate Phenom site. Check this one by hand."
     }
   ]
 }
