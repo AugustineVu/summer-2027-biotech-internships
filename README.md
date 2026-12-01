@@ -2,7 +2,7 @@
 
 A curated, filterable list of Summer 2027 internships and research programs open to undergraduates in biotech, med devices, biomechanics, and bioengineering, with a focus on Boston.
 
-**Open the interactive tracker:** enable GitHub Pages for this repo (Settings > Pages > Deploy from branch > `main` / root), then visit `https://<your-username>.github.io/summer-2027-biotech-internships/`. It lets you filter, search, and mark each role as saved, applied, interviewing, and so on.
+**[Open the interactive tracker](https://augustinevu.github.io/summer-2027-biotech-internships/)** — filter, search, and mark each role as saved, applied, interviewing, and so on. Your statuses are stored in your own browser, not in this repo.
 
 **33 open roles**, 18 in Massachusetts. Last checked 2026-11-30.
 

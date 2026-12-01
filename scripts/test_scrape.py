@@ -1,0 +1,133 @@
+"""Offline tests for scripts/scrape.py. No network, no dependencies.
+
+Run from the repo root:  python scripts/test_scrape.py
+
+These guard the behaviour that matters most: never losing a role you have
+already marked in the tracker, and never letting a grad-only posting through.
+"""
+import copy
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from scrape import TODAY, categorise, merge, parse_state, passes_filters  # noqa: E402
+
+failures = []
+
+
+def check(label, got, want):
+    if got == want:
+        print("  pass  %s" % label)
+    else:
+        print("  FAIL  %s\n          got  %r\n          want %r" % (label, got, want))
+        failures.append(label)
+
+
+print("filters")
+SUMMER = ["summer"]
+for title, desc, want in [
+    ("Summer Intern 2027, Pathobiology", "Undergraduates welcome.", True),
+    ("2027 Intern, Bioanalytical", "", True),
+    ("Summer 2027 Co-op, Device R&D", "Rising junior preferred.", True),
+    # year / kind
+    ("Summer Intern 2026, Bioanalytical", "", False),
+    ("Senior Scientist", "Full time", False),
+    # grad-only
+    ("Summer Intern 2027, Process Chemistry - PhD", "", False),
+    ("2027 Summer MBA Internship", "", False),
+    ("2027 Graduate Student Intern", "", False),
+    ("2027 Summer Intern, Assays", "This role is open to PhD students only.", False),
+    # a passing mention of PhD must NOT exclude an undergrad posting
+    ("2027 Summer Intern, Assays", "Pursuing a BS, MS or PhD.", True),
+    # season
+    ("Spring 2027 Co-Op, Cost Accounting", "", False),
+    ("Fall 2027 Co-op, Supply Chain", "", False),
+]:
+    got, _ = passes_filters(title, desc, SUMMER)
+    check("%-46s -> %s" % (title[:46], want), got, want)
+
+check("spring kept when seasons includes spring",
+      passes_filters("Spring 2027 Co-Op, Protein Sciences", "", ["summer", "spring"])[0], True)
+check("season filter off keeps everything",
+      passes_filters("Spring 2027 Co-Op, Protein Sciences", "", [])[0], True)
+
+print("categories")
+for company, title, state, want in [
+    ("Genentech", "2027 Summer Intern, Complex In Vitro Systems", "CA", "fit"),
+    ("Vertex", "Summer Intern 2027, Microfluidics", "MA", "fit"),
+    ("Moderna", "2027 Intern, Mechanobiology", "MA", "fit"),
+    ("Medtronic", "Summer 2027 Intern, Catheter Prototyping", "MN", "devices"),
+    ("Stryker", "Summer 2027 Intern, Manufacturing", "MI", "devices"),
+    ("Vertex", "Summer Intern 2027, Bioanalytical", "MA", "boston"),
+    ("Merck", "Summer 2027 Intern, Biostatistics", "NJ", "industry"),
+]:
+    check("%-10s %-44s" % (company, title[:44]), categorise(company, title, "", state), want)
+
+print("locations")
+for loc, want in [
+    ("Boston, MA", "MA"), ("South San Francisco, CA", "CA"),
+    ("US - Massachusetts - Cambridge", "MA"), ("USA-NJ-Rahway", "NJ"),
+    ("Cambridge", "MA"), ("London, United Kingdom", ""), ("North Chicago, IL", "IL"),
+]:
+    check("%-34s" % loc, parse_state(loc), want)
+
+print("merge")
+BASE = {"last_checked": "2026-11-01", "categories": {}, "internships": [
+    {"id": "manual-1", "company": "Vertex", "role": "Summer Intern 2027, Bioanalytical",
+     "location": "Boston, MA", "state": "MA", "category": "boston", "pay": "", "notes": "my note",
+     "url": "https://vrtx.example/job/X_REQ-1", "status": "open", "deadline": "2027-01-15"},
+    {"id": "scraped-gone", "company": "Vertex", "role": "Summer Intern 2027, Vanished",
+     "location": "Boston, MA", "state": "MA", "category": "boston", "pay": "", "notes": "",
+     "url": "https://vrtx.example/job/gone", "status": "open", "deadline": "",
+     "source": "scraper", "first_seen": "2026-11-10", "missed_runs": 0},
+    {"id": "manual-gone", "company": "Boston University", "role": "REU Program",
+     "location": "Boston, MA", "state": "MA", "category": "research", "pay": "", "notes": "",
+     "url": "https://bu.example/reu", "status": "open", "deadline": ""},
+]}
+# Same role as manual-1 but with a trailing slash, plus one genuinely new role.
+SCRAPED = [
+    {"company": "Vertex", "role": "Summer Intern 2027, Bioanalytical", "location": "Boston, MA",
+     "state": "MA", "category": "fit", "pay": "", "notes": "",
+     "url": "https://vrtx.example/job/X_REQ-1/", "status": "open", "req_id": "REQ-1"},
+    {"company": "Vertex", "role": "Summer Intern 2027, Microfluidics", "location": "Boston, MA",
+     "state": "MA", "category": "fit", "pay": "", "notes": "",
+     "url": "https://vrtx.example/job/new", "status": "open", "req_id": "REQ-99"},
+]
+
+data = copy.deepcopy(BASE)
+summary = merge(data, SCRAPED, {"Vertex"})
+by_id = {j["id"]: j for j in data["internships"]}
+check("new role added", [j["id"] for j in summary["added"]], ["vertex-req-99"])
+check("new role carries first_seen", by_id["vertex-req-99"]["first_seen"], TODAY)
+check("existing role keeps its id (tracker statuses key on it)", "manual-1" in by_id, True)
+check("hand-written notes survive", by_id["manual-1"]["notes"], "my note")
+check("hand-set deadline survives", by_id["manual-1"]["deadline"], "2027-01-15")
+check("hand-set category survives", by_id["manual-1"]["category"], "boston")
+check("first miss does not close", by_id["scraped-gone"]["status"], "open")
+check("manual entry never auto-closed", by_id["manual-gone"]["status"], "open")
+
+summary = merge(data, SCRAPED, {"Vertex"})
+by_id = {j["id"]: j for j in data["internships"]}
+check("second miss closes", by_id["scraped-gone"]["status"], "closed")
+check("closed role is kept, not deleted", len(data["internships"]), 4)
+check("manual entry still open", by_id["manual-gone"]["status"], "open")
+
+summary = merge(data, SCRAPED + [
+    {"company": "Vertex", "role": "Summer Intern 2027, Vanished", "location": "Boston, MA",
+     "state": "MA", "category": "boston", "pay": "", "notes": "",
+     "url": "https://vrtx.example/job/gone", "status": "open", "req_id": "R2"}], {"Vertex"})
+by_id = {j["id"]: j for j in data["internships"]}
+check("role reopens if it comes back", by_id["scraped-gone"]["status"], "open")
+check("closed_on cleared on reopen", "closed_on" in by_id["scraped-gone"], False)
+
+failed = copy.deepcopy(BASE)
+merge(failed, [], set())
+check("a failed scrape closes nothing",
+      [j["status"] for j in failed["internships"]], ["open", "open", "open"])
+
+print()
+if failures:
+    print("%d FAILURE(S)" % len(failures))
+    raise SystemExit(1)
+print("all tests passed")

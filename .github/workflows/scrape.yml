@@ -23,6 +23,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Test the filter and merge logic first
+        run: python scripts/test_scrape.py
+
       - name: Scrape company career sites
         run: python scripts/scrape.py
 

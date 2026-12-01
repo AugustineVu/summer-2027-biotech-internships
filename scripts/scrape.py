@@ -208,6 +208,25 @@ def strip_html(raw):
     return re.sub(r"\s+", " ", text).strip()
 
 
+def title_only_reject(title, seasons=None):
+    """Decide from the title alone, before spending a request on the description.
+
+    Returns a reason string to skip, or "" to keep looking. Only rejects on
+    signals a description could not overturn: a title saying PhD/MBA, or a
+    season we are not tracking. A title with neither 2027 nor an intern word
+    is dropped too - the description is not worth a request.
+    """
+    if not YEAR_RE.search(title) and not KIND_RE.search(title):
+        return "title has neither 2027 nor an intern/co-op/summer word"
+    for pat in TITLE_BLOCK:
+        if pat.search(title):
+            return "title says " + pat.pattern
+    ok, why = season_ok(title, "", seasons)
+    if not ok:
+        return why
+    return ""
+
+
 def passes_filters(title, description, seasons=None):
     """Return (keep?, reason-if-dropped)."""
     blob = title + "\n" + description
@@ -368,9 +387,11 @@ def scrape_workday(fetcher, company, defaults, verbose=True):
     """Return (roles, ok). ok=False means the scrape failed; nothing gets closed."""
     sites = [company["site"]] + list(company.get("extra_sites", []))
     roles = []
-    # Keyed on externalPath, not the public URL: the same requisition shows up on
-    # several of a tenant's sites under different URLs but one identical path.
-    seen_paths = set()
+    # The same requisition appears on several of a tenant's sites. Its externalPath
+    # differs per site (".._REQ-31303-1" vs "..-2"), so dedupe on the requisition id
+    # where Workday gives us one and fall back to the path. Doing this before the
+    # detail fetch saves a request per duplicate.
+    seen = set()
     any_site_ok = False
     want_desc = defaults.get("fetch_descriptions", True)
     desc_budget = defaults.get("max_descriptions_per_company", 40)
@@ -389,12 +410,18 @@ def scrape_workday(fetcher, company, defaults, verbose=True):
             path = p.get("externalPath") or ""
             location = (p.get("locationsText") or "").strip()
             public_url = "https://%s/%s%s" % (company["host"], site, path)
-            if path in seen_paths:
+            req_id = (p.get("bulletFields") or [""])[0] or ""
+            key = req_id or path
+            if key in seen:
                 continue
-            seen_paths.add(path)
+            seen.add(key)
 
-            # Cheap pre-filter: skip fetching a description for obvious misses.
-            if not YEAR_RE.search(title) and not KIND_RE.search(title):
+            # Decide from the title where we can, so a posting we are going to
+            # drop anyway never costs a description request.
+            early = title_only_reject(title, defaults.get("seasons"))
+            if early:
+                if verbose:
+                    print("      skip: %s (%s)" % (title[:62], early), flush=True)
                 continue
 
             description = ""
@@ -424,7 +451,7 @@ def scrape_workday(fetcher, company, defaults, verbose=True):
                 "notes": "",
                 "url": public_url,
                 "status": "open",
-                "req_id": (p.get("bulletFields") or [""])[0] or "",
+                "req_id": req_id,
             })
             if verbose:
                 flag = " [MA]" if state == "MA" else ""
