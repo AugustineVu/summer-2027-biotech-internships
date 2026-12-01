@@ -13,6 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from scrape import (  # noqa: E402
     TODAY, categorise, location_from_path, merge, parse_state, passes_filters,
+    undergrad_status,
 )
 
 failures = []
@@ -58,6 +59,36 @@ check("spring kept when seasons includes spring",
       passes_filters("Spring 2027 Co-Op, Protein Sciences", "", ["summer", "spring"])[0], True)
 check("season filter off keeps everything",
       passes_filters("Spring 2027 Co-Op, Protein Sciences", "", [])[0], True)
+
+print("graduate-only wording in the description")
+for desc, want, why in [
+    ("Pursuing a BS, MS, or PhD in a life science.", True, "inclusive degree list"),
+    # The undergrad override is scoped to the sentence, so a pointer to another
+    # programme cannot cancel an explicit restriction.
+    ("This internship is for PhD students only. Undergraduate applicants "
+     "should see our other programs.", False, "override must not cross sentences"),
+    ("Candidates must be enrolled in a Master's program.", False, "masters required"),
+    ("A graduate degree is required.", False, "graduate degree required"),
+    ("Open only to graduate students.", False, "graduate only"),
+    ("Must be currently pursuing a doctorate.", False, "doctorate required"),
+    ("Open to undergraduate students pursuing a BS.", True, "explicitly undergrad"),
+    ("Rising juniors and seniors encouraged to apply.", True, "rising junior"),
+    ("You will work on assay development.", True, "silent: keep, but flagged"),
+]:
+    check("%-44s" % why, passes_filters("2027 Summer Intern, Assays", desc, SUMMER)[0], want)
+
+print("undergrad confidence")
+for title, desc, checked, want in [
+    ("Undergrad Intern - Safety (Summer 2027)", "", False, "stated"),
+    ("2027 Summer Intern", "Open to undergraduate students.", True, "stated"),
+    ("2027 Summer Intern", "Pursuing a bachelor's degree.", True, "stated"),
+    ("2027 Summer Intern", "You will work on assays.", True, "not stated"),
+    # A rate-limited detail request must not look like "read it, says nothing".
+    ("2027 Summer Intern", "", True, "unchecked"),
+    ("2027 Summer Intern", "", False, "unchecked"),
+]:
+    check("%-30s checked=%s" % (desc[:30] or "(no description)", checked),
+          undergrad_status(title, desc, checked), want)
 
 print("categories")
 for company, title, state, want in [

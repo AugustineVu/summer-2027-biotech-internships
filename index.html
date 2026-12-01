@@ -277,6 +277,7 @@
         <label class="check"><input type="checkbox" id="maOnly"> Massachusetts only</label>
         <label class="check"><input type="checkbox" id="openOnly"> Hide programs not open yet</label>
         <label class="check"><input type="checkbox" id="newOnly"> New this week only</label>
+        <label class="check"><input type="checkbox" id="ugOnly"> Undergrad confirmed only</label>
       </div>
       <div class="field">
         <button class="btn" id="excelBtn" type="button">Download Excel (.xlsx)</button>
@@ -308,7 +309,7 @@
   ];
   var LANE = ["saved", "applied", "interviewing", "offer", "passed"];
 
-  var state = { data: null, mine: {}, dates: {}, cats: new Set(), q: "", statusFilter: "all", maOnly: false, openOnly: false, newOnly: false };
+  var state = { data: null, mine: {}, dates: {}, cats: new Set(), q: "", statusFilter: "all", maOnly: false, openOnly: false, newOnly: false, ugOnly: false };
 
   // A role counts as "new this week" for 7 days after the scraper first saw it.
   // Entries with no first_seen (the original hand-curated list) are never new.
@@ -372,6 +373,9 @@
     if (state.maOnly && j.state !== "MA") return false;
     if (state.openOnly && j.status !== "open") return false;
     if (state.newOnly && !isNew(j)) return false;
+    // Hand-curated entries have no "undergrad" field; they were vetted by you,
+    // so treat them as confirmed rather than hiding them.
+    if (state.ugOnly && j.undergrad && j.undergrad !== "stated") return false;
     if (j.status === "closed") return false;
     var s = state.mine[j.id] || "";
     if (state.statusFilter === "none" && s) return false;
@@ -440,6 +444,16 @@
     facts.appendChild(el("span", null, j.location));
     if (j.pay) facts.appendChild(el("span", null, j.pay));
     if (j.status === "upcoming") facts.appendChild(el("span", { "class": "tag" }, "Opens soon"));
+    // Only warn when the posting never says undergrads can apply, or we could
+    // not read it. Confirmed roles stay unmarked so the page is not all chips.
+    if (j.undergrad === "not stated" || j.undergrad === "unchecked") {
+      facts.appendChild(el("span", {
+        "class": "tag warn",
+        title: j.undergrad === "unchecked"
+          ? "The job description could not be read, so undergraduate eligibility is unconfirmed. Check the posting."
+          : "The description never mentions undergraduates or a bachelor's degree. Check the posting before applying."
+      }, "Check undergrad"));
+    }
     if (j.deadline) {
       var d = daysUntil(j.deadline);
       var label = d < 0 ? "Deadline passed" : "Due " + fmtDate(j.deadline);
@@ -531,8 +545,9 @@
   }
 
   function clearFilters() {
-    state.cats.clear(); state.q = ""; state.statusFilter = "all"; state.maOnly = false; state.openOnly = false; state.newOnly = false;
+    state.cats.clear(); state.q = ""; state.statusFilter = "all"; state.maOnly = false; state.openOnly = false; state.newOnly = false; state.ugOnly = false;
     document.getElementById("newOnly").checked = false;
+    document.getElementById("ugOnly").checked = false;
     document.getElementById("q").value = "";
     document.getElementById("statusFilter").value = "all";
     document.getElementById("maOnly").checked = false;
@@ -541,7 +556,7 @@
   }
 
   var HEADERS = ["Company", "Role", "Location", "State", "Category", "Pay",
-                 "Posting status", "Deadline", "My status", "Applied on",
+                 "Posting status", "Undergrad", "Deadline", "My status", "Applied on",
                  "Interviewed on", "New this week", "Link"];
 
   function rowFor(j) {
@@ -549,7 +564,7 @@
     var label = STATUSES.filter(function (o) { return o.v === s; })[0].label;
     return [j.company, j.role, j.location, j.state || "",
             state.data.categories[j.category] || j.category, j.pay || "",
-            j.status, j.deadline || "", label,
+            j.status, j.undergrad || "hand-checked", j.deadline || "", label,
             dateFor(j.id, "applied"), dateFor(j.id, "interviewing"),
             isNew(j) ? "Yes" : "", j.url];
   }
@@ -596,8 +611,8 @@
           var rows = [HEADERS].concat(pair[1].map(rowFor));
           var ws = XLSX.utils.aoa_to_sheet(rows);
           ws["!cols"] = [{ wch: 20 }, { wch: 52 }, { wch: 24 }, { wch: 6 }, { wch: 28 },
-                         { wch: 14 }, { wch: 13 }, { wch: 11 }, { wch: 13 }, { wch: 12 },
-                         { wch: 13 }, { wch: 13 }, { wch: 60 }];
+                         { wch: 14 }, { wch: 13 }, { wch: 12 }, { wch: 11 }, { wch: 13 },
+                         { wch: 12 }, { wch: 13 }, { wch: 13 }, { wch: 60 }];
           ws["!autofilter"] = { ref: XLSX.utils.encode_range({
             s: { r: 0, c: 0 }, e: { r: Math.max(rows.length - 1, 0), c: HEADERS.length - 1 } }) };
           ws["!freeze"] = { xSplit: 0, ySplit: 1 };
@@ -624,6 +639,7 @@
     document.getElementById("maOnly").addEventListener("change", function (e) { state.maOnly = e.target.checked; renderList(); });
     document.getElementById("openOnly").addEventListener("change", function (e) { state.openOnly = e.target.checked; renderList(); });
     document.getElementById("newOnly").addEventListener("change", function (e) { state.newOnly = e.target.checked; renderList(); });
+    document.getElementById("ugOnly").addEventListener("change", function (e) { state.ugOnly = e.target.checked; renderList(); });
     document.getElementById("exportBtn").addEventListener("click", exportCsv);
     document.getElementById("excelBtn").addEventListener("click", function (e) {
       exportExcel(e.currentTarget);

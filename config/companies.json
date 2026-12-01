@@ -10,6 +10,10 @@
     "",
     "Set enabled=false to skip a company without deleting it.",
     "",
+    "'max_descriptions_per_company' must stay high enough to cover every role",
+    "that passes the title filter. A role whose description is never read cannot",
+    "be checked for grad-only wording, and is recorded as undergrad 'unchecked'.",
+    "",
     "'seasons' drops roles whose TITLE names a season you did not ask for.",
     "['summer'] keeps 'Summer Intern 2027' and plain '2027 Intern' but drops",
     "'Spring 2027 Co-Op'. Set it to ['summer','spring','fall'] to track every",
@@ -27,7 +31,7 @@
     "max_pages_per_term": 5,
     "page_size": 20,
     "fetch_descriptions": true,
-    "max_descriptions_per_company": 40
+    "max_descriptions_per_company": 300
   },
   "companies": [
     {

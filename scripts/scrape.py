@@ -187,6 +187,15 @@ DESC_BLOCK = [
     re.compile(r"\bmba\s+(students|candidates)\s+only\b", re.I),
     re.compile(r"\brestricted\s+to\s+(graduate|doctoral|ph\.?d)", re.I),
     re.compile(r"\bthis\s+(role|position|internship)\s+is\s+for\s+ph\.?d\.?\b", re.I),
+    # Master's / graduate-degree requirements, which the PhD patterns miss.
+    re.compile(r"\bmust\s+be\s+(currently\s+)?(enrolled\s+in|pursuing)\s+an?\s+"
+               r"(master'?s?|m\.?s\.?|graduate)\b", re.I),
+    re.compile(r"\bmaster'?s?\s+(degree\s+)?(students?|candidates?)\s+only\b", re.I),
+    re.compile(r"\b(master'?s?|graduate)\s+degree\s+(is\s+)?required\b", re.I),
+    re.compile(r"\benrolled\s+in\s+a\s+graduate\s+(degree\s+)?program\b", re.I),
+    re.compile(r"\bgraduate[-\s]level\s+(students?|coursework\s+required)\b", re.I),
+    re.compile(r"\bopen\s+(only\s+)?to\s+(master'?s?|graduate)\s+(students|candidates)\b", re.I),
+    re.compile(r"\bcurrently\s+pursuing\s+a\s+(ph\.?d\.?|doctorate|doctoral)\b", re.I),
 ]
 
 UNDERGRAD_HINT = re.compile(
@@ -270,12 +279,39 @@ def passes_filters(title, description, seasons=None):
         for pat in DESC_BLOCK:
             m = pat.search(description)
             if m:
-                # An explicit undergrad invitation elsewhere overrides a stray match.
-                if UNDERGRAD_HINT.search(description):
+                # "Pursuing a BS, MS or PhD" is an inclusive list, not a bar. Only
+                # treat an undergrad mention as cancelling the restriction when it
+                # sits in the SAME sentence - otherwise "PhD students only.
+                # Undergraduates should see our other programs" would slip through.
+                if UNDERGRAD_HINT.search(sentence_around(description, m.start())):
                     continue
                 return False, "description restricts to grad: %r" % (m.group(0),)
 
     return True, ""
+
+
+def sentence_around(text, index):
+    """The sentence containing text[index], used to scope an override."""
+    start = max(text.rfind(".", 0, index), text.rfind(";", 0, index),
+                text.rfind("\n", 0, index)) + 1
+    end_candidates = [p for p in (text.find(".", index), text.find(";", index),
+                                  text.find("\n", index)) if p != -1]
+    end = min(end_candidates) if end_candidates else len(text)
+    return text[start:end + 1]
+
+
+def undergrad_status(title, description, description_checked):
+    """How confident are we that an undergraduate can apply?
+
+    "stated"      - the posting explicitly mentions undergrads/bachelor's
+    "not stated"  - we read the description and it never says
+    "unchecked"   - we could not read the description (rate limited or skipped)
+    """
+    if UNDERGRAD_HINT.search(title):
+        return "stated"
+    if not description_checked or not description:
+        return "unchecked"
+    return "stated" if UNDERGRAD_HINT.search(description) else "not stated"
 
 
 # --------------------------------------------------------------------------
@@ -506,10 +542,14 @@ def scrape_workday(fetcher, company, defaults, verbose=True):
                 continue
 
             description = ""
+            description_checked = False
             if want_desc and desc_budget > 0:
                 info = workday_detail(fetcher, company, site, path)
                 description = strip_html(info.get("jobDescription", ""))
                 desc_budget -= 1
+                # A rate-limited detail request returns {}, which must not be
+                # mistaken for "read it, says nothing about undergrads".
+                description_checked = bool(description)
                 if info.get("location"):
                     location = info["location"]
                 if info.get("externalUrl"):
@@ -539,10 +579,13 @@ def scrape_workday(fetcher, company, defaults, verbose=True):
                 "url": public_url,
                 "status": "open",
                 "req_id": req_id,
+                "undergrad": undergrad_status(title, description, description_checked),
             })
             if verbose:
                 flag = " [MA]" if state == "MA" else ""
-                print("      keep: %s%s" % (title[:62], flag), flush=True)
+                ug = roles[-1]["undergrad"]
+                mark = "" if ug == "stated" else "  (undergrad %s)" % ug
+                print("      keep: %s%s%s" % (title[:62], flag, mark), flush=True)
 
     return roles, any_site_ok
 
@@ -611,6 +654,9 @@ def merge(data, scraped, scraped_ok, verbose=True):
                 found["state"] = role["state"]
             if role["url"] and norm_url(found.get("url", "")) != norm_url(role["url"]):
                 found["url"] = role["url"]
+            # Upgrade an earlier "unchecked" once we manage to read the description.
+            if role.get("undergrad") and role["undergrad"] != "unchecked":
+                found["undergrad"] = role["undergrad"]
             found.setdefault("source", "manual")
             updated.append(found)
             continue
@@ -630,6 +676,7 @@ def merge(data, scraped, scraped_ok, verbose=True):
             "status": "open",
             "deadline": "",
             "source": "scraper",
+            "undergrad": role.get("undergrad", "unchecked"),
             "first_seen": TODAY,
             "last_seen": TODAY,
             "missed_runs": 0,
