@@ -314,15 +314,23 @@
   // A role counts as "new this week" for 7 days after the scraper first saw it.
   // Entries with no first_seen (the original hand-curated list) are never new.
   var NEW_DAYS = 7;
+  // Compare calendar days, not timestamps. Anchoring first_seen to a time of
+  // day made a role stamped today look like -1 days old until that time
+  // passed, which hid the badge on everything the morning scrape had added.
+  // The scraper stamps the date in UTC, so a role can also be dated "tomorrow"
+  // from where you are sitting; clamping at 0 keeps those marked new.
   function daysSince(iso) {
-    if (!iso) return null;
-    var then = new Date(iso + "T12:00:00");
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || "");
+    if (!m) return null;
+    var then = new Date(+m[1], +m[2] - 1, +m[3]);
     if (isNaN(then)) return null;
-    return Math.floor((Date.now() - then.getTime()) / 86400000);
+    var now = new Date();
+    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    return Math.max(0, Math.round((today - then) / 86400000));
   }
   function isNew(j) {
     var d = daysSince(j.first_seen);
-    return d !== null && d >= 0 && d < NEW_DAYS;
+    return d !== null && d < NEW_DAYS;
   }
 
   function load() {
