@@ -11,7 +11,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from scrape import TODAY, categorise, merge, parse_state, passes_filters  # noqa: E402
+from scrape import (  # noqa: E402
+    TODAY, categorise, location_from_path, merge, parse_state, passes_filters,
+)
 
 failures = []
 
@@ -71,6 +73,18 @@ for loc, want in [
     ("Cambridge", "MA"), ("London, United Kingdom", ""), ("North Chicago, IL", "IL"),
 ]:
     check("%-34s" % loc, parse_state(loc), want)
+
+print("location recovered from the posting URL")
+# Workday sometimes returns an empty locationsText; the path still carries it,
+# which keeps a Cambridge role from being filed as out of state.
+for path, want_state in [
+    ("/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--Data-Management_R20100", "MA"),
+    ("/job/Bethesda-Maryland/XMLNAME-2027-Co-Op--Safety-Epidemiology_R20143", "MD"),
+    ("/job/Boston-MA/Summer-Intern-2027--Pathobiology_REQ-1", "MA"),
+    ("/job/Toronto---Canada/Intern--Operational-Excellence_R20124", ""),
+    ("", ""),
+]:
+    check("%-46s" % path[:46], parse_state(location_from_path(path)), want_state)
 
 print("merge")
 BASE = {"last_checked": "2026-11-01", "categories": {}, "internships": [

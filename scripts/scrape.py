@@ -319,6 +319,20 @@ MA_TOWNS = re.compile(
 )
 
 
+def location_from_path(path):
+    """Recover a location from a Workday externalPath.
+
+    Paths look like "/job/Cambridge-Massachusetts/XMLNAME-2027-Intern_R20100".
+    Worth having: locationsText is sometimes empty, and if the detail request
+    is rate-limited we would otherwise file a Cambridge role as out of state.
+    """
+    m = re.match(r"^/job/([^/]+)/", path or "")
+    if not m:
+        return ""
+    slug = m.group(1).replace("--", ", ").replace("-", " ").strip()
+    return re.sub(r"\s+", " ", slug)
+
+
 def parse_state(location):
     """Pull a US state code out of a Workday location string."""
     if not location:
@@ -441,6 +455,12 @@ def scrape_workday(fetcher, company, defaults, verbose=True):
                 continue
 
             state = parse_state(location)
+            if not state:
+                # Fall back to the location baked into the posting URL.
+                from_path = location_from_path(path)
+                if parse_state(from_path):
+                    state = parse_state(from_path)
+                    location = location or from_path
             roles.append({
                 "company": company["name"],
                 "role": title,
