@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-01",
+  "last_checked": "2026-12-02",
   "categories": {
     "fit": "Strongest fit (in vitro and microfluidics)",
     "boston": "Boston area wet lab and R&D",
@@ -46,7 +46,7 @@
       "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Translational-Sciences-undergrad-intern--Summer-2027-_R-260532",
       "status": "open",
       "deadline": "",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0,
       "undergrad": "stated",
       "source": "manual"
@@ -245,7 +245,7 @@
       "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/Intern--CMC-Development--Summer-2027-_R19683",
       "status": "open",
       "deadline": "",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0,
       "undergrad": "stated",
       "source": "manual"
@@ -392,7 +392,7 @@
       "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Undergraduate-Intern-R-D--Oncology-Research--Summer-2027-_R-260523",
       "status": "open",
       "deadline": "",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0,
       "undergrad": "stated",
       "source": "manual"
@@ -508,7 +508,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "vertex-req-31422",
@@ -525,7 +525,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -543,7 +543,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -562,7 +562,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "moderna-cambridge-mass",
@@ -580,7 +580,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "moderna-bethesda-maryl",
@@ -597,7 +597,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -616,7 +616,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "moderna-princeton-new",
@@ -634,7 +634,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "moderna-laval-canada",
@@ -652,7 +652,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "sanofi-r2876443",
@@ -1120,7 +1120,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-264650",
@@ -1138,7 +1138,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-264647",
@@ -1156,7 +1156,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-264635",
@@ -1174,7 +1174,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-264633",
@@ -1192,7 +1192,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-264423",
@@ -1210,7 +1210,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-264551",
@@ -1228,7 +1228,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-264547",
@@ -1246,7 +1246,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-264542",
@@ -1264,7 +1264,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-264457",
@@ -1282,7 +1282,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-264455",
@@ -1300,7 +1300,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-264451",
@@ -1318,7 +1318,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-264440",
@@ -1336,7 +1336,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-263847",
@@ -1354,7 +1354,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-264458",
@@ -1372,7 +1372,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-264335",
@@ -1390,7 +1390,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-264330",
@@ -1408,7 +1408,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-264173",
@@ -1426,7 +1426,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-264093",
@@ -1444,7 +1444,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-264042",
@@ -1462,7 +1462,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-263845",
@@ -1480,7 +1480,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-263647",
@@ -1498,7 +1498,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-252667",
@@ -1516,7 +1516,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "bristol-myer-r1608752",
@@ -1533,7 +1533,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -1551,7 +1551,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -1570,7 +1570,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "bristol-myer-r1608938",
@@ -1588,7 +1588,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "bristol-myer-r1608941",
@@ -1605,7 +1605,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -1623,7 +1623,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -1642,7 +1642,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "bristol-myer-r1608940",
@@ -1660,7 +1660,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "bristol-myer-r1608935",
@@ -1678,7 +1678,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "merck-r427119",
@@ -1695,7 +1695,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -1714,7 +1714,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "merck-r424008",
@@ -1731,7 +1731,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -1749,7 +1749,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -1768,7 +1768,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "merck-r416917",
@@ -1786,7 +1786,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "merck-r421490",
@@ -1804,7 +1804,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "amgen-r-259640",
@@ -1821,7 +1821,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -1839,7 +1839,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -1857,7 +1857,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -1875,7 +1875,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -1893,7 +1893,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -1911,7 +1911,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -1929,7 +1929,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -1947,7 +1947,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -1965,7 +1965,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -1983,7 +1983,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -2001,7 +2001,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -3711,7 +3711,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     },
     {
@@ -3730,7 +3730,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "medtronic-r80087",
@@ -3748,7 +3748,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "medtronic-r82563",
@@ -3766,7 +3766,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "medtronic-r82565",
@@ -3784,7 +3784,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "medtronic-r82759",
@@ -3802,7 +3802,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "medtronic-r82344",
@@ -3820,7 +3820,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "medtronic-r70695",
@@ -3838,7 +3838,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "medtronic-r82438",
@@ -3856,7 +3856,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "medtronic-r71339",
@@ -3874,7 +3874,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "abbott-31160750",
@@ -4143,7 +4143,25 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
+      "missed_runs": 0
+    },
+    {
+      "id": "moderna-cambridge-mass-2",
+      "company": "Moderna",
+      "role": "2027 Intern, TMF Systems & Operations",
+      "location": "Cambridge Massachusetts",
+      "state": "MA",
+      "category": "boston",
+      "pay": "",
+      "notes": "",
+      "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--TMF-Systems---Operations_R20220",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
       "missed_runs": 0
     }
   ]

@@ -4,7 +4,7 @@ A curated, filterable list of Summer 2027 internships and research programs open
 
 **[Open the interactive tracker](https://augustinevu.github.io/summer-2027-biotech-internships/)** — filter, search, and mark each role as saved, applied, interviewing, and so on. Your statuses are stored in your own browser, not in this repo.
 
-**236 open roles**, 39 in Massachusetts, **203 new this week**. Last checked 2026-12-01.
+**237 open roles**, 40 in Massachusetts, **204 new this week**. Last checked 2026-12-02.
 
 > Postings close quickly. Always confirm a role is still live on the company's own careers page before applying. Some links point to an aggregator or guide page where a direct posting link wasn't available.
 
@@ -64,6 +64,7 @@ A curated, filterable list of Summer 2027 internships and research programs open
 | **Biogen** | 🆕 [2027 IMPACT Intern](https://biibhr.wd3.myworkdayjobs.com/external/job/Cambridge-MA/XMLNAME-2027-IMPACT-Intern_REQ24427) | Cambridge, MA |   | Open |   |   |
 | **Merck** | 🆕 [2027 Future Talent Program - Patient Data Learning - Co-op](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/XMLNAME-2027-Future-Talent-Program---Patient-Data-Learning---Co-op_R424526) | USA - Massachusetts - Cambridge (320 Bent Street) |   | Open |   |   |
 | **Moderna** | 🆕 [2027 Intern, Data Management](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--Data-Management_R20100) | Cambridge, Massachusetts |   | Open |   |   |
+| **Moderna** | 🆕 [2027 Intern, TMF Systems & Operations](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--TMF-Systems---Operations_R20220) | Cambridge Massachusetts |   | Open |   |   |
 | **Sanofi** | 🆕 [2027 Summer Intern Analytical Development Framingham MA](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Intern-Analytical-Development-Framingham-MA_R2866388) | Framingham, MA |   | Open |   |   |
 | **Sanofi** | 🆕 [2027 Summer Intern NCES statistician expert in AI Cambridge MA](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Intern-NCES-statistician-expert-in-AI-Cambridge-MA_R2865668) | Cambridge, MA |   | Open |   |   |
 | **Sanofi** | 🆕 [2027 Summer Co Op HSE Process Excellence Framingham MA](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-Op-HSE-Process-Excellence-Framingham-MA_R2865360) | Framingham, MA |   | Open |   |   |
