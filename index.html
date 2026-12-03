@@ -193,6 +193,12 @@
   .role a:hover { color: var(--glove); text-decoration-color: currentColor; }
   .facts { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: .9rem; color: var(--muted); margin: 0; }
   .notes { margin: 6px 0 0; font-size: .9rem; color: var(--muted); max-width: 70ch; }
+  .req {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .8rem;
+    color: var(--muted);
+    user-select: all;
+  }
   .tag {
     display: inline-block;
     font-size: .8rem;
@@ -467,6 +473,13 @@
       var label = d < 0 ? "Deadline passed" : "Due " + fmtDate(j.deadline);
       facts.appendChild(el("span", { "class": "tag" + (d <= 21 ? " warn" : "") }, label));
     }
+    // Postings get pulled and Workday URLs drift, so show the requisition id:
+    // pasting it into the company's own job search finds the role again.
+    if (j.req_id) {
+      var req = el("span", { "class": "req", title: "Requisition ID — search this on the company's careers site if the link is dead" }, j.req_id);
+      facts.appendChild(req);
+    }
+
     var stamp = el("span", { "class": "tag stamp" });
     paintStamp(stamp, j.id, s);
     facts.appendChild(stamp);
@@ -563,14 +576,14 @@
     renderCats(); renderList();
   }
 
-  var HEADERS = ["Company", "Role", "Location", "State", "Category", "Pay",
+  var HEADERS = ["Company", "Role", "Req ID", "Location", "State", "Category", "Pay",
                  "Posting status", "Undergrad", "Deadline", "My status", "Applied on",
                  "Interviewed on", "New this week", "Link"];
 
   function rowFor(j) {
     var s = state.mine[j.id] || "";
     var label = STATUSES.filter(function (o) { return o.v === s; })[0].label;
-    return [j.company, j.role, j.location, j.state || "",
+    return [j.company, j.role, j.req_id || "", j.location, j.state || "",
             state.data.categories[j.category] || j.category, j.pay || "",
             j.status, j.undergrad || "hand-checked", j.deadline || "", label,
             dateFor(j.id, "applied"), dateFor(j.id, "interviewing"),
@@ -618,9 +631,9 @@
         [["My applications", applied], ["All roles", all]].forEach(function (pair) {
           var rows = [HEADERS].concat(pair[1].map(rowFor));
           var ws = XLSX.utils.aoa_to_sheet(rows);
-          ws["!cols"] = [{ wch: 20 }, { wch: 52 }, { wch: 24 }, { wch: 6 }, { wch: 28 },
-                         { wch: 14 }, { wch: 13 }, { wch: 12 }, { wch: 11 }, { wch: 13 },
-                         { wch: 12 }, { wch: 13 }, { wch: 13 }, { wch: 60 }];
+          ws["!cols"] = [{ wch: 20 }, { wch: 52 }, { wch: 12 }, { wch: 24 }, { wch: 6 },
+                         { wch: 28 }, { wch: 14 }, { wch: 13 }, { wch: 12 }, { wch: 11 },
+                         { wch: 13 }, { wch: 12 }, { wch: 13 }, { wch: 13 }, { wch: 60 }];
           ws["!autofilter"] = { ref: XLSX.utils.encode_range({
             s: { r: 0, c: 0 }, e: { r: Math.max(rows.length - 1, 0), c: HEADERS.length - 1 } }) };
           ws["!freeze"] = { xSplit: 0, ySplit: 1 };

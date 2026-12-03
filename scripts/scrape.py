@@ -670,6 +670,8 @@ def merge(data, scraped, scraped_ok, verbose=True):
             # Upgrade an earlier "unchecked" once we manage to read the description.
             if role.get("undergrad") and role["undergrad"] != "unchecked":
                 found["undergrad"] = role["undergrad"]
+            if role.get("req_id") and not found.get("req_id"):
+                found["req_id"] = role["req_id"]
             found.setdefault("source", "manual")
             updated.append(found)
             continue
@@ -689,6 +691,9 @@ def merge(data, scraped, scraped_ok, verbose=True):
             "status": "open",
             "deadline": "",
             "source": "scraper",
+            # Kept so a dead link is recoverable: the requisition id is what the
+            # company's own job search accepts, and it outlives URL changes.
+            "req_id": role.get("req_id", ""),
             "undergrad": role.get("undergrad", "unchecked"),
             "first_seen": TODAY,
             "last_seen": TODAY,
