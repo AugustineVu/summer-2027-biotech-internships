@@ -20,6 +20,7 @@ import argparse
 import datetime as dt
 import html
 import json
+import random
 import re
 import sys
 import time
@@ -62,9 +63,12 @@ class Fetcher:
             print(msg, flush=True)
 
     def _wait(self):
+        # Jitter stops the request pattern looking metronomic, which is part of
+        # what trips Workday's throttle on shared CI addresses.
+        target = self.delay * random.uniform(0.85, 1.3)
         gap = time.monotonic() - self._last_request_at
-        if gap < self.delay:
-            time.sleep(self.delay - gap)
+        if gap < target:
+            time.sleep(target - gap)
         self._last_request_at = time.monotonic()
 
     def allowed(self, url):
@@ -115,7 +119,7 @@ class Fetcher:
         rp = self._robots[origin]
         return True if rp is None else rp.can_fetch(USER_AGENT, url)
 
-    def request(self, url, payload=None, attempts=4):
+    def request(self, url, payload=None, attempts=6):
         """GET, or POST when payload is given. Returns parsed JSON or None."""
         if not self.allowed(url):
             self._log("    robots.txt disallows %s - skipping" % url)
@@ -126,7 +130,9 @@ class Fetcher:
         if data is not None:
             headers["Content-Type"] = "application/json"
 
-        backoff = 5.0
+        # Workday's throttle window is far longer than a few seconds, so start
+        # the backoff high: 5/10/20s simply ran out the attempts and gave up.
+        backoff = 15.0
         for attempt in range(attempts):
             self._wait()
             req = urllib.request.Request(url, data=data, headers=headers)
@@ -135,8 +141,15 @@ class Fetcher:
                     return json.loads(resp.read().decode("utf-8", "replace"))
             except urllib.error.HTTPError as exc:
                 if exc.code in (429, 503) and attempt < attempts - 1:
-                    self._log("    HTTP %s, backing off %.0fs" % (exc.code, backoff))
-                    time.sleep(backoff)
+                    wait = min(backoff, 240.0) * random.uniform(0.9, 1.2)
+                    retry_after = exc.headers.get("Retry-After") if exc.headers else None
+                    if retry_after:
+                        try:
+                            wait = max(wait, min(float(retry_after), 300.0))
+                        except ValueError:
+                            pass
+                    self._log("    HTTP %s, backing off %.0fs" % (exc.code, wait))
+                    time.sleep(wait)
                     backoff *= 2
                     continue
                 self._log("    HTTP %s for %s" % (exc.code, url))
@@ -736,31 +749,55 @@ def main():
 
     fetcher = Fetcher(delay=float(defaults.get("request_delay_seconds", 2.0)), verbose=verbose)
 
-    scraped = []
-    scraped_ok = set()
-    failures = []
-    for company in companies:
+    def run_one(company):
+        """Scrape one company. Returns (roles, ok)."""
         kind = company.get("type", "workday")
         scraper = SCRAPERS.get(kind)
         if verbose:
             print("\n%s (%s)" % (company["name"], kind), flush=True)
         if not scraper:
             print("  no scraper for type %r - skipping" % kind, flush=True)
-            failures.append(company["name"])
-            continue
+            return [], False
         try:
             roles, ok = scraper(fetcher, company, defaults, verbose)
         except Exception as exc:  # noqa: BLE001
             print("  FAILED: %s: %s" % (type(exc).__name__, exc), flush=True)
-            failures.append(company["name"])
-            continue
-        if ok:
-            scraped_ok.add(company["name"])
-        else:
-            failures.append(company["name"])
-        scraped.extend(roles)
+            return [], False
         if verbose:
             print("  -> %d role(s) kept" % len(roles), flush=True)
+        return roles, ok
+
+    scraped = []
+    scraped_ok = set()
+    failed = []
+    for company in companies:
+        roles, ok = run_one(company)
+        scraped.extend(roles)
+        (scraped_ok.add(company["name"]) if ok else failed.append(company))
+
+    # A company that returned nothing was almost always throttled, not empty.
+    # Leaving it there means half the list goes unchecked, so wait out the
+    # throttle window and give those companies one more pass.
+    retryable = [c for c in failed if SCRAPERS.get(c.get("type", "workday"))]
+    if retryable:
+        cooldown = float(defaults.get("retry_cooldown_seconds", 120))
+        print("\n%d company(ies) returned nothing: %s"
+              % (len(retryable), ", ".join(c["name"] for c in retryable)), flush=True)
+        print("Waiting %.0fs for the rate limit to clear, then retrying them."
+              % cooldown, flush=True)
+        time.sleep(cooldown)
+        fetcher.delay = max(fetcher.delay, float(defaults.get("retry_delay_seconds", 10)))
+        still_failed = []
+        for company in retryable:
+            roles, ok = run_one(company)
+            scraped.extend(roles)
+            if ok:
+                scraped_ok.add(company["name"])
+            else:
+                still_failed.append(company)
+        failed = still_failed + [c for c in failed if c not in retryable]
+
+    failures = [c["name"] for c in failed if c["name"] not in scraped_ok]
 
     data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     before = len(data["internships"])

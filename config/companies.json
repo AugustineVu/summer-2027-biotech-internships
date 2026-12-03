@@ -10,6 +10,12 @@
     "",
     "Set enabled=false to skip a company without deleting it.",
     "",
+    "'request_delay_seconds' is the pause between requests. Workday throttles",
+    "GitHub's shared runner addresses harder than a home connection: at 3.5s a",
+    "scheduled run lost 8 of 16 companies to HTTP 429. Any company that returns",
+    "nothing is retried once after 'retry_cooldown_seconds' at the slower",
+    "'retry_delay_seconds'. Do not lower these to speed the job up.",
+    "",
     "'max_descriptions_per_company' must stay high enough to cover every role",
     "that passes the title filter. A role whose description is never read cannot",
     "be checked for grad-only wording, and is recorded as undergrad 'unchecked'.",
@@ -25,7 +31,9 @@
     "verified=false were not confirmed and are disabled until you check them."
   ],
   "defaults": {
-    "request_delay_seconds": 3.5,
+    "request_delay_seconds": 7.0,
+    "retry_cooldown_seconds": 180,
+    "retry_delay_seconds": 12.0,
     "search_terms": ["intern 2027", "summer 2027"],
     "seasons": ["summer"],
     "max_pages_per_term": 5,
