@@ -52,11 +52,31 @@ MISSES_BEFORE_CLOSED = 2
 class Fetcher:
     """Small polite HTTP client: robots.txt aware, rate limited, retries 429."""
 
-    def __init__(self, delay=2.0, verbose=True):
+    def __init__(self, delay=2.0, verbose=True, budget_seconds=None):
         self.delay = delay
         self.verbose = verbose
         self._robots = {}
         self._last_request_at = 0.0
+        # A wall-clock budget. Three runs in a row were killed by the job
+        # timeout part-way through the company list, and a killed process
+        # writes nothing at all - a whole day's scrape lost. Past the
+        # deadline the fetcher stops making requests, so main() still reaches
+        # the merge and commits whatever it did collect.
+        self._deadline = (
+            time.monotonic() + budget_seconds if budget_seconds else None
+        )
+        self.ran_out_of_time = False
+
+    def out_of_time(self):
+        if self._deadline is None:
+            return False
+        if time.monotonic() >= self._deadline:
+            if not self.ran_out_of_time:
+                self._log("    time budget spent - stopping fetches, "
+                          "keeping what we have")
+                self.ran_out_of_time = True
+            return True
+        return False
 
     def _log(self, msg):
         if self.verbose:
@@ -121,6 +141,8 @@ class Fetcher:
 
     def request(self, url, payload=None, attempts=6):
         """GET, or POST when payload is given. Returns parsed JSON or None."""
+        if self.out_of_time():
+            return None
         if not self.allowed(url):
             self._log("    robots.txt disallows %s - skipping" % url)
             return None
@@ -513,8 +535,15 @@ def workday_detail(fetcher, company, site, path):
     return body.get("jobPostingInfo") or {}
 
 
-def scrape_workday(fetcher, company, defaults, verbose=True):
-    """Return (roles, ok). ok=False means the scrape failed; nothing gets closed."""
+def scrape_workday(fetcher, company, defaults, verbose=True, known=None):
+    """Return (roles, ok). ok=False means the scrape failed; nothing gets closed.
+
+    'known' maps a requisition id or normalised URL to a role already in the
+    data file whose description we read on an earlier run. Those cost no
+    detail request: the stored entry is in the file because it already passed
+    the grad-only filter, and a posting's requirements do not change under it.
+    """
+    known = known or {}
     sites = [company["site"]] + list(company.get("extra_sites", []))
     roles = []
     # The same requisition appears on several of a tenant's sites. Its externalPath
@@ -526,7 +555,11 @@ def scrape_workday(fetcher, company, defaults, verbose=True):
     want_desc = defaults.get("fetch_descriptions", True)
     desc_budget = defaults.get("max_descriptions_per_company", 40)
 
+    was_out_of_time = fetcher.ran_out_of_time
+
     for site in sites:
+        if fetcher.out_of_time():
+            break
         if verbose:
             print("  site %s" % site, flush=True)
         postings = workday_search(fetcher, company, site, defaults)
@@ -554,9 +587,32 @@ def scrape_workday(fetcher, company, defaults, verbose=True):
                     print("      skip: %s (%s)" % (title[:62], early), flush=True)
                 continue
 
+            # Already vetted on an earlier run? Reuse it. Re-reading a few
+            # hundred unchanged descriptions every morning is what pushed the
+            # job past its timeout, and it is the request Workday throttles.
+            prior = known.get(req_id) or known.get(norm_url(public_url))
+            if prior and prior.get("undergrad") in ("stated", "not stated"):
+                roles.append({
+                    "company": company["name"],
+                    "role": title,
+                    "location": prior.get("location") or location,
+                    "state": prior.get("state") or parse_state(location),
+                    "category": prior.get("category")
+                    or categorise(company["name"], title, "", parse_state(location)),
+                    "pay": "",
+                    "notes": "",
+                    "url": prior.get("url") or public_url,
+                    "status": "open",
+                    "req_id": req_id or prior.get("req_id", ""),
+                    "undergrad": prior["undergrad"],
+                })
+                if verbose:
+                    print("      known: %s" % title[:62], flush=True)
+                continue
+
             description = ""
             description_checked = False
-            if want_desc and desc_budget > 0:
+            if want_desc and desc_budget > 0 and not fetcher.out_of_time():
                 info = workday_detail(fetcher, company, site, path)
                 description = strip_html(info.get("jobDescription", ""))
                 desc_budget -= 1
@@ -599,6 +655,15 @@ def scrape_workday(fetcher, company, defaults, verbose=True):
                 ug = roles[-1]["undergrad"]
                 mark = "" if ug == "stated" else "  (undergrad %s)" % ug
                 print("      keep: %s%s%s" % (title[:62], flag, mark), flush=True)
+
+    # Cut short by the budget? Then this company's list is incomplete, and a
+    # role we simply never reached must not be mistaken for one that was
+    # taken down. ok=False keeps it out of the closing pass.
+    if fetcher.ran_out_of_time and not was_out_of_time:
+        if verbose:
+            print("  incomplete (out of time) - nothing will be closed for "
+                  "this company", flush=True)
+        return roles, False
 
     return roles, any_site_ok
 
@@ -752,7 +817,24 @@ def main():
         print("No companies selected.", file=sys.stderr)
         return 1
 
-    fetcher = Fetcher(delay=float(defaults.get("request_delay_seconds", 2.0)), verbose=verbose)
+    budget_minutes = float(defaults.get("time_budget_minutes", 0) or 0)
+    fetcher = Fetcher(
+        delay=float(defaults.get("request_delay_seconds", 2.0)),
+        verbose=verbose,
+        budget_seconds=budget_minutes * 60 if budget_minutes else None,
+    )
+    if budget_minutes:
+        print("Time budget: %.0f minutes. Whatever is collected by then is "
+              "merged and saved." % budget_minutes, flush=True)
+
+    # Descriptions we have already read, keyed by requisition id and by URL.
+    existing = json.loads(DATA_FILE.read_text(encoding="utf-8"))
+    known = {}
+    for role in existing.get("internships", []):
+        if role.get("req_id"):
+            known[role["req_id"]] = role
+        if role.get("url"):
+            known[norm_url(role["url"])] = role
 
     def run_one(company):
         """Scrape one company. Returns (roles, ok)."""
@@ -764,7 +846,7 @@ def main():
             print("  no scraper for type %r - skipping" % kind, flush=True)
             return [], False
         try:
-            roles, ok = scraper(fetcher, company, defaults, verbose)
+            roles, ok = scraper(fetcher, company, defaults, verbose, known)
         except Exception as exc:  # noqa: BLE001
             print("  FAILED: %s: %s" % (type(exc).__name__, exc), flush=True)
             return [], False
@@ -784,7 +866,10 @@ def main():
     # Leaving it there means half the list goes unchecked, so wait out the
     # throttle window and give those companies one more pass.
     retryable = [c for c in failed if SCRAPERS.get(c.get("type", "workday"))]
-    if retryable:
+    if retryable and fetcher.out_of_time():
+        print("\nOut of time - skipping the retry pass for: %s"
+              % ", ".join(c["name"] for c in retryable), flush=True)
+    elif retryable:
         cooldown = float(defaults.get("retry_cooldown_seconds", 120))
         print("\n%d company(ies) returned nothing: %s"
               % (len(retryable), ", ".join(c["name"] for c in retryable)), flush=True)

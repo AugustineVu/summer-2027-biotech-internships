@@ -12,8 +12,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from scrape import (  # noqa: E402
-    TODAY, categorise, location_from_path, merge, parse_state, passes_filters,
-    undergrad_status,
+    TODAY, Fetcher, categorise, location_from_path, merge, parse_state,
+    passes_filters, undergrad_status,
 )
 
 failures = []
@@ -182,6 +182,27 @@ failed = copy.deepcopy(BASE)
 merge(failed, [], set())
 check("a failed scrape closes nothing",
       [j["status"] for j in failed["internships"]], ["open", "open", "open"])
+
+print("time budget")
+# A run killed by the job timeout writes nothing, so the scraper has to stop
+# itself with time to spare and still reach the merge.
+roomy = Fetcher(delay=0, budget_seconds=600, verbose=False)
+check("budget not yet spent", roomy.out_of_time(), False)
+check("no budget means no deadline",
+      Fetcher(delay=0, verbose=False).out_of_time(), False)
+
+spent = Fetcher(delay=0, budget_seconds=-1, verbose=False)
+check("spent budget stops fetching", spent.out_of_time(), True)
+check("spent budget is remembered", spent.ran_out_of_time, True)
+check("request() refuses once the budget is spent",
+      spent.request("https://example.invalid/jobs"), None)
+
+# The company the clock ran out on has an incomplete role list, so it must not
+# be allowed to close anything.
+cut_short = copy.deepcopy(BASE)
+merge(cut_short, [], set())  # scraped_ok empty: nothing was fully checked
+check("a company cut short by the budget closes nothing",
+      [j["status"] for j in cut_short["internships"]], ["open", "open", "open"])
 
 print()
 if failures:
