@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from scrape import (  # noqa: E402
     TODAY, Fetcher, categorise, location_from_path, merge, parse_state,
-    passes_filters, undergrad_status,
+    passes_filters, req_token, undergrad_status,
 )
 
 failures = []
@@ -182,6 +182,27 @@ failed = copy.deepcopy(BASE)
 merge(failed, [], set())
 check("a failed scrape closes nothing",
       [j["status"] for j in failed["internships"]], ["open", "open", "open"])
+
+print("requisition token from a posting URL")
+# The per-site suffix moves between runs; the token must not.
+for url, want in [
+    ("https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/"
+     "Summer-Intern-2027--DMPK_REQ-31426-1", "REQ-31426"),
+    ("https://vrtx.wd501.myworkdayjobs.com/Vertex_co-op/job/Boston-MA/"
+     "Summer-Intern-2027--DMPK_REQ-31426-2", "REQ-31426"),
+    ("/job/Boston-MA/Summer-Intern-2027--Bioanalytical_REQ-31425", "REQ-31425"),
+    ("/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--Data-Management_R20100",
+     "R20100"),
+    ("/job/SLEEPY-HOLLOW/XMLNAME-2027-Summer-Intern-Data-Privacy_R53313", "R53313"),
+    # A long numeric id must survive intact: only a 1-2 digit tail is a suffix.
+    ("/job/US---California/Translational-Sciences-undergrad-intern_R-260532",
+     "R-260532"),
+    ("https://www.indeed.com/q-moderna-internship-summer-jobs.html", ""),
+    ("", ""),
+]:
+    check("%-44s" % url[-44:], req_token(url), want)
+check("the same job on two sites gives one token",
+      req_token("/a/X_REQ-31426-1") == req_token("/b/X_REQ-31426-2"), True)
 
 print("time budget")
 # A run killed by the job timeout writes nothing, so the scraper has to stop

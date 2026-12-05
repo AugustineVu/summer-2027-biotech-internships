@@ -590,7 +590,12 @@ def scrape_workday(fetcher, company, defaults, verbose=True, known=None):
             # Already vetted on an earlier run? Reuse it. Re-reading a few
             # hundred unchanged descriptions every morning is what pushed the
             # job past its timeout, and it is the request Workday throttles.
-            prior = known.get(req_id) or known.get(norm_url(public_url))
+            name = company["name"]
+            prior = (
+                (known.get("%s|%s" % (name, req_id.upper())) if req_id else None)
+                or known.get("%s|%s" % (name, req_token(path)))
+                or known.get(norm_url(public_url))
+            )
             if prior and prior.get("undergrad") in ("stated", "not stated"):
                 roles.append({
                     "company": company["name"],
@@ -686,6 +691,25 @@ def norm_url(url):
         return ""
     p = urllib.parse.urlsplit(url)
     return (p.netloc + p.path.rstrip("/")).lower()
+
+
+def req_token(url_or_path):
+    """The requisition id buried in a Workday posting URL, or "".
+
+    A posting listed on two of a tenant's sites gets a per-site suffix, and
+    which suffix it carries changes between runs: the same job is
+    '..._REQ-31426-1' one morning and '..._REQ-31426-2' the next. Trimming a
+    one or two digit tail gives a key that survives that, which is what lets
+    a role already in the data file be recognised without a detail request.
+    Six-digit ids like 'R-260532' are left alone.
+    """
+    if not url_or_path:
+        return ""
+    tail = url_or_path.rstrip("/").rsplit("/", 1)[-1]
+    if "_" not in tail:
+        return ""
+    token = tail.rsplit("_", 1)[-1]
+    return re.sub(r"-\d{1,2}$", "", token).upper()
 
 
 def make_id(role, taken):
@@ -831,10 +855,14 @@ def main():
     existing = json.loads(DATA_FILE.read_text(encoding="utf-8"))
     known = {}
     for role in existing.get("internships", []):
+        company = role.get("company", "")
         if role.get("req_id"):
-            known[role["req_id"]] = role
+            known["%s|%s" % (company, role["req_id"].upper())] = role
+        token = req_token(role.get("url", ""))
+        if token:
+            known.setdefault("%s|%s" % (company, token), role)
         if role.get("url"):
-            known[norm_url(role["url"])] = role
+            known.setdefault(norm_url(role["url"]), role)
 
     def run_one(company):
         """Scrape one company. Returns (roles, ok)."""
