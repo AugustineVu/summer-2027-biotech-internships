@@ -17,6 +17,7 @@ off on HTTP 429, and identifies itself in the User-Agent.
 from __future__ import annotations
 
 import argparse
+import collections
 import datetime as dt
 import html
 import json
@@ -44,6 +45,10 @@ TODAY = dt.date.today().isoformat()
 # before it is marked closed. Guards against a flaky page hiding a live role.
 MISSES_BEFORE_CLOSED = 2
 
+# How many requests to a host may exhaust their retries on 429 before the
+# scraper stops asking that host anything for the rest of the run.
+HOST_STRIKE_LIMIT = 3
+
 
 # --------------------------------------------------------------------------
 # HTTP helpers
@@ -66,6 +71,24 @@ class Fetcher:
             time.monotonic() + budget_seconds if budget_seconds else None
         )
         self.ran_out_of_time = False
+        # Consecutive requests to a host that exhausted their retries on 429.
+        # Past the limit we stop asking that host anything for the rest of the
+        # run: a host throttling this hard is telling us to go away, and each
+        # exhausted chain costs about eight minutes for nothing.
+        self._strikes = collections.Counter()
+        self._given_up = set()
+
+    @staticmethod
+    def _host_of(url):
+        return urllib.parse.urlsplit(url).netloc.lower()
+
+    def host_blocked(self, url):
+        return self._host_of(url) in self._given_up
+
+    def forgive_hosts(self):
+        """Clear the strikes, so the retry pass can try a host again."""
+        self._given_up.clear()
+        self._strikes.clear()
 
     def out_of_time(self):
         if self._deadline is None:
@@ -139,9 +162,11 @@ class Fetcher:
         rp = self._robots[origin]
         return True if rp is None else rp.can_fetch(USER_AGENT, url)
 
-    def request(self, url, payload=None, attempts=6):
+    def request(self, url, payload=None, attempts=4):
         """GET, or POST when payload is given. Returns parsed JSON or None."""
         if self.out_of_time():
+            return None
+        if self.host_blocked(url):
             return None
         if not self.allowed(url):
             self._log("    robots.txt disallows %s - skipping" % url)
@@ -154,20 +179,23 @@ class Fetcher:
 
         # Workday's throttle window is far longer than a few seconds, so start
         # the backoff high: 5/10/20s simply ran out the attempts and gave up.
+        host = self._host_of(url)
         backoff = 15.0
         for attempt in range(attempts):
             self._wait()
             req = urllib.request.Request(url, data=data, headers=headers)
             try:
                 with urllib.request.urlopen(req, timeout=45) as resp:
-                    return json.loads(resp.read().decode("utf-8", "replace"))
+                    body = json.loads(resp.read().decode("utf-8", "replace"))
+                    self._strikes[host] = 0
+                    return body
             except urllib.error.HTTPError as exc:
                 if exc.code in (429, 503) and attempt < attempts - 1:
-                    wait = min(backoff, 240.0) * random.uniform(0.9, 1.2)
+                    wait = min(backoff, 120.0) * random.uniform(0.9, 1.2)
                     retry_after = exc.headers.get("Retry-After") if exc.headers else None
                     if retry_after:
                         try:
-                            wait = max(wait, min(float(retry_after), 300.0))
+                            wait = max(wait, min(float(retry_after), 120.0))
                         except ValueError:
                             pass
                     self._log("    HTTP %s, backing off %.0fs" % (exc.code, wait))
@@ -175,6 +203,12 @@ class Fetcher:
                     backoff *= 2
                     continue
                 self._log("    HTTP %s for %s" % (exc.code, url))
+                if exc.code in (429, 503):
+                    self._strikes[host] += 1
+                    if self._strikes[host] >= HOST_STRIKE_LIMIT:
+                        self._given_up.add(host)
+                        self._log("    %s is throttling hard - leaving it alone "
+                                  "for the rest of this run" % host)
                 return None
             except Exception as exc:  # noqa: BLE001
                 if attempt < attempts - 1:
@@ -557,8 +591,9 @@ def scrape_workday(fetcher, company, defaults, verbose=True, known=None):
 
     was_out_of_time = fetcher.ran_out_of_time
 
+    base = "https://%s/" % company["host"]
     for site in sites:
-        if fetcher.out_of_time():
+        if fetcher.out_of_time() or fetcher.host_blocked(base):
             break
         if verbose:
             print("  site %s" % site, flush=True)
@@ -668,6 +703,14 @@ def scrape_workday(fetcher, company, defaults, verbose=True, known=None):
         if verbose:
             print("  incomplete (out of time) - nothing will be closed for "
                   "this company", flush=True)
+        return roles, False
+
+    # Same reasoning for a host we walked away from: the list we got is
+    # partial, so it must not be used to decide what has been taken down.
+    if fetcher.host_blocked(base):
+        if verbose:
+            print("  incomplete (host throttled) - nothing will be closed "
+                  "for this company", flush=True)
         return roles, False
 
     return roles, any_site_ok
@@ -905,6 +948,9 @@ def main():
               % cooldown, flush=True)
         time.sleep(cooldown)
         fetcher.delay = max(fetcher.delay, float(defaults.get("retry_delay_seconds", 10)))
+        # The cooldown is the point of the retry pass, so a host we walked
+        # away from earlier gets a clean slate here.
+        fetcher.forgive_hosts()
         still_failed = []
         for company in retryable:
             roles, ok = run_one(company)

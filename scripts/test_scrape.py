@@ -11,6 +11,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import scrape as scrape_mod  # noqa: E402
+
 from scrape import (  # noqa: E402
     TODAY, Fetcher, categorise, location_from_path, merge, parse_state,
     passes_filters, req_token, undergrad_status,
@@ -203,6 +205,21 @@ for url, want in [
     check("%-44s" % url[-44:], req_token(url), want)
 check("the same job on two sites gives one token",
       req_token("/a/X_REQ-31426-1") == req_token("/b/X_REQ-31426-2"), True)
+
+print("giving up on a host that is throttling hard")
+# Eight minutes of retries for one request is what stalled the 5 Dec runs.
+f = Fetcher(delay=0, verbose=False)
+URL = "https://sanofi.wd3.myworkdayjobs.com/wday/cxs/sanofi/SanofiCareers/jobs"
+check("a fresh host is not blocked", f.host_blocked(URL), False)
+for _ in range(scrape_mod.HOST_STRIKE_LIMIT):
+    f._strikes[f._host_of(URL)] += 1
+f._given_up.add(f._host_of(URL))
+check("blocked after the strike limit", f.host_blocked(URL), True)
+check("blocked host short-circuits request()", f.request(URL), None)
+check("another host is unaffected",
+      f.host_blocked("https://vrtx.wd501.myworkdayjobs.com/x"), False)
+f.forgive_hosts()
+check("the retry pass forgives it", f.host_blocked(URL), False)
 
 print("time budget")
 # A run killed by the job timeout writes nothing, so the scraper has to stop
