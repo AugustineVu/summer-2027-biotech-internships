@@ -310,6 +310,18 @@ A GitHub Action (`.github/workflows/scrape.yml`) runs `scripts/scrape.py` every 
 
 Roles the scraper first saw in the last 7 days are marked 🆕 here and carry a **New this week** badge in the tracker.
 
+### Running a thorough sweep yourself
+
+Workday rate-limits GitHub's shared runner addresses much harder than a home connection: a single Action run often reaches only a few companies before being throttled, where the same code run locally gets through nearly all of them. Nothing is lost when that happens — a throttled company is excluded from the closing pass, so coverage simply builds up over several days.
+
+When you want everything checked at once — the week a company posts its summer roles, say — run it from your own machine:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\refresh.ps1
+```
+
+It pulls the latest data, runs the tests, scrapes every company, and pushes the result. Takes about an hour; leave it in the background. The daily Action keeps running either way.
+
 To add a company, edit `config/companies.json` — no code changes needed:
 
 ```json
