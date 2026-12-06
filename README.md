@@ -4,7 +4,7 @@ A curated, filterable list of Summer 2027 internships and research programs open
 
 **[Open the interactive tracker](https://augustinevu.github.io/summer-2027-biotech-internships/)** — filter, search, and mark each role as saved, applied, interviewing, and so on. Your statuses are stored in your own browser, not in this repo.
 
-**243 open roles**, 44 in Massachusetts, **210 new this week**. Last checked 2026-12-05.
+**252 open roles**, 45 in Massachusetts, **219 new this week**. Last checked 2026-12-05.
 
 > Postings close quickly. Always confirm a role is still live on the company's own careers page before applying. Some links point to an aggregator or guide page where a direct posting link wasn't available.
 
@@ -49,11 +49,11 @@ A curated, filterable list of Summer 2027 internships and research programs open
 | **Sanofi** | 🆕 [2027 Summer Co-Op Opportunities, Swiftwater,  PA](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Co-Op-Opportunities--Swiftwater---PA_R2871172-1) | Swiftwater, PA |   | Open |   |   |
 | **Sanofi** | 🆕 [2027 Summer Co op Opportunities Cambridge MA](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Co-op-Opportunities-Cambridge-MA_R2871306) | Cambridge, MA |   | Open |   |   |
 | **Sanofi** | 🆕 [2027 Summer Internship Opportunities Cambridge MA](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Internship-Opportunities-Cambridge-MA_R2871289) | Cambridge, MA |   | Open |   |   |
+| **Vertex** | 🆕 [Summer Intern 2027, Drug Metabolism & Pharmacokinetics](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/San-Diego-CA/Summer-Intern-2027--Drug-Metabolism---Pharmacokinetics_REQ-31305-1) | San Diego, CA |   | Open |   |   |
 | **Amgen** | [Translational Sciences Undergrad Intern (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Translational-Sciences-undergrad-intern--Summer-2027-_R-260532) | South San Francisco, CA |   | Open |   | Human-relevant in vitro assays for drug safety; bioengineering listed |
 | **Genentech** | [2027 Summer Intern, Translational Safety (Complex In Vitro Systems)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Safety--Complex-In-Vitro-Systems-_202611-129214) | South San Francisco, CA |   | Open |   | In vitro safety models; close match to organ-chip work |
 | **Genentech** | [2027 Summer Intern, In Vitro Safety & Neurotoxicology](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---In-Vitro-Safety---Neurotoxicology_202611-128541) | South San Francisco, CA |   | Open |   | In vitro safety and neurotoxicology |
 | **Roche** | [2027 Summer Intern, Microfluidic Systems Integration Research](https://www.internships.com/browse/biotech) | Santa Clara, CA | $45 to $52/hr | Open |   | 12 weeks; lab techniques and biology background |
-| **Vertex** | 🆕 [Summer Intern 2027, Drug Metabolism & Pharmacokinetics](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/San-Diego-CA/Summer-Intern-2027--Drug-Metabolism---Pharmacokinetics_REQ-31305-1) | San Diego, CA |   | Closed |   |   |
 
 ## Boston area wet lab and R&D
 
@@ -64,6 +64,7 @@ A curated, filterable list of Summer 2027 internships and research programs open
 | **AstraZeneca** | 🆕 [Summer 2027 SHE Intern](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-SHE-Intern_R-265629) | US - Cambridge Kendall SQ - MA |   | Open |   |   |
 | **Biogen** | 🆕 [2027 IMPACT Intern](https://biibhr.wd3.myworkdayjobs.com/external/job/Cambridge-MA/XMLNAME-2027-IMPACT-Intern_REQ24427) | Cambridge, MA |   | Open |   |   |
 | **Merck** | 🆕 [2027 Future Talent Program - Patient Data Learning - Co-op](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/XMLNAME-2027-Future-Talent-Program---Patient-Data-Learning---Co-op_R424526) | USA - Massachusetts - Cambridge (320 Bent Street) |   | Open |   |   |
+| **Moderna** | 🆕 [2027 Intern, Data Management](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--Data-Management_R20100) | Cambridge, Massachusetts |   | Open |   |   |
 | **Moderna** | 🆕 [2027 Intern, TMF Systems & Operations](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--TMF-Systems---Operations_R20220) | Cambridge Massachusetts |   | Open |   |   |
 | **Sanofi** | 🆕 [2027 Summer Intern Analytical Development Framingham MA](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Intern-Analytical-Development-Framingham-MA_R2866388) | Framingham, MA |   | Open |   |   |
 | **Sanofi** | 🆕 [2027 Summer Intern NCES statistician expert in AI Cambridge MA](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Intern-NCES-statistician-expert-in-AI-Cambridge-MA_R2865668) | Cambridge, MA |   | Open |   |   |
@@ -91,7 +92,6 @@ A curated, filterable list of Summer 2027 internships and research programs open
 | **Vertex** | [Summer Intern 2027, Pathobiology](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Summer-Intern-2027--Pathobiology_REQ-31423-1) | Boston, MA |   | Open |   | Work-authorization restriction listed |
 | **Vertex** | [Summer Intern 2027, Comparative Medicine](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Summer-Intern-2027--Comparative-Medicine_REQ-31424-1) | Boston, MA |   | Open |   | Work-authorization restriction listed |
 | **Vertex** | [Summer Intern 2027, Process Chemistry](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Summer-Intern-2027--Process-Chemistry_REQ-31306-1) | Boston, MA |   | Open |   | Work-authorization restriction listed |
-| **Moderna** | 🆕 [2027 Intern, Data Management](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--Data-Management_R20100) | Cambridge, Massachusetts |   | Closed |   |   |
 | **Biogen** | [Undergraduate summer internships](https://www.extern.com/post/biogen-internship-guide) | Cambridge, MA |   | Opens soon |   | Expected to post Dec 2026 to early Feb 2027 |
 
 ## Medical devices and biomechanics
@@ -198,8 +198,15 @@ A curated, filterable list of Summer 2027 internships and research programs open
 | **Genentech** | 🆕 [Summer 2027 - Genentech Community College Internship Program - Operations](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Summer-2027---Genentech-Community-College-Internship-Program---Operations_202611-129554) | South San Francisco |   | Open |   |   |
 | **Genentech** | 🆕 [2027 Summer Intern - Global Pharma Strategy](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Global-Pharma-Strategy-_202611-128885) | South San Francisco |   | Open |   |   |
 | **Merck** | 🆕 [2027 Future Talent Program - Data, AI, and Genome Sciences, Precision Genetics - Co-op](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---California---South-San-Francisco-Grand-Ave/XMLNAME-2027-Future-Talent-Program---Data--AI--and-Genome-Sciences--Precision-Genetics---Co-op_R427119) | USA - California - South San Francisco (Grand Ave) |   | Open |   |   |
+| **Merck** | 🆕 [2027 Future Talent Program - Global Site Agreements - Intern](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Pennsylvania---North-Wales-Upper-Gwynedd/XMLNAME-2027-Future-Talent-Program---Global-Site-Agreements---Intern_R426232) | USA - Pennsylvania - North Wales (Upper Gwynedd) |   | Open |   |   |
 | **Merck** | 🆕 [2027 Future Talent Program - Translational Genome Analytics - Co-op](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---California---San-Diego-Science-Park-Road/XMLNAME-2027-Future-Talent-Program---Translational-Genome-Analytics---Co-op_R424008) | USA - California - San Diego (Science Park Road) |   | Open |   |   |
+| **Merck** | 🆕 [2027 Future Talent Program - Discovery Chemistry & Process Research - Intern](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Discovery-Chemistry---Process-Research---Intern_R414395) | USA - New Jersey - Rahway |   | Open |   |   |
+| **Merck** | 🆕 [Regulatory Affairs Intern](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/ARE---Dubai---Falak-Building/Regulatory-Affairs-Intern_R416917) | ARE - Dubai - Falak Building |   | Open |   |   |
+| **Merck** | 🆕 [Intern- Distribution, Logistics & Warehousing Quality Data Analyst](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/SGP---Singapore---Singapore-Boulevard-Towers/Intern--Distribution--Logistics---Warehousing-Quality-Data-Analyst_R421490) | SGP - Singapore - Singapore (Boulevard Towers) |   | Open |   |   |
 | **Moderna** | 🆕 [2027 Co-Op, Safety Epidemiology](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Bethesda-Maryland/XMLNAME-2027-Co-Op--Safety-Epidemiology_R20143) | Bethesda, Maryland |   | Open |   |   |
+| **Moderna** | 🆕 [Intern, Operational Excellence](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Toronto---Canada/Intern--Operational-Excellence_R20124) | Toronto - Canada |   | Open |   |   |
+| **Moderna** | 🆕 [Intern, Biospecimen Logistics](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Princeton-New-Jersey/Intern--Biospecimen-Logistics_R19854) | Princeton, New Jersey |   | Open |   |   |
+| **Moderna** | 🆕 [Intern, Quality Assurance](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Laval---Canada/Intern--Quality-Assurance_R19944) | Laval - Canada |   | Open |   |   |
 | **Regeneron** | 🆕 [2027 Summer Intern Transactions Law Group](https://regeneron.wd1.myworkdayjobs.com/Careers/job/SLEEPY-HOLLOW/XMLNAME-2027-Summer-Intern-Transactions-Law-Group_R53314-1) | SLEEPY HOLLOW |   | Open |   |   |
 | **Regeneron** | 🆕 [2027 Summer Intern Data Privacy](https://regeneron.wd1.myworkdayjobs.com/Careers/job/SLEEPY-HOLLOW/XMLNAME-2027-Summer-Intern-Data-Privacy_R53313) | SLEEPY HOLLOW |   | Open |   |   |
 | **Regeneron** | 🆕 [2027 Summer Intern R&D, Regulatory & Commercial Law](https://regeneron.wd1.myworkdayjobs.com/Careers/job/SLEEPY-HOLLOW/XMLNAME-2027-Summer-Intern-R-D--Regulatory---Commercial-Law_R53312-1) | SLEEPY HOLLOW |   | Open |   |   |
@@ -271,13 +278,6 @@ A curated, filterable list of Summer 2027 internships and research programs open
 | **Amgen** | [Undergraduate Intern, R&D Oncology Research (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Undergraduate-Intern-R-D--Oncology-Research--Summer-2027-_R-260523) | South San Francisco, CA |   | Open |   |   |
 | **Bristol Myers Squibb** | [Undergraduate Summer Intern, Discovery Biotherapeutics (Phage Display)](https://www.internships.com/browse/biotech) | Brisbane, CA | $24 to $30/hr | Open | 2026-12-31 |   |
 | **Legend Biotech** | [Summer Intern (Undergraduate & Master's)](https://careers.usf.edu/jobs/legend-biotech-usa-inc-legend-biotech-2027-summer-internship-program/) | NJ and Philadelphia, PA | $25 to $30/hr | Open |   | Juniors and seniors; R&D, tech dev, manufacturing tracks |
-| **Merck** | 🆕 [2027 Future Talent Program - Global Site Agreements - Intern](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Pennsylvania---North-Wales-Upper-Gwynedd/XMLNAME-2027-Future-Talent-Program---Global-Site-Agreements---Intern_R426232) | USA - Pennsylvania - North Wales (Upper Gwynedd) |   | Closed |   |   |
-| **Merck** | 🆕 [2027 Future Talent Program - Discovery Chemistry & Process Research - Intern](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Discovery-Chemistry---Process-Research---Intern_R414395) | USA - New Jersey - Rahway |   | Closed |   |   |
-| **Merck** | 🆕 [Regulatory Affairs Intern](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/ARE---Dubai---Falak-Building/Regulatory-Affairs-Intern_R416917) | ARE - Dubai - Falak Building |   | Closed |   |   |
-| **Merck** | 🆕 [Intern- Distribution, Logistics & Warehousing Quality Data Analyst](https://msd.wd5.myworkdayjobs.com/SearchJobs/job/SGP---Singapore---Singapore-Boulevard-Towers/Intern--Distribution--Logistics---Warehousing-Quality-Data-Analyst_R421490) | SGP - Singapore - Singapore (Boulevard Towers) |   | Closed |   |   |
-| **Moderna** | 🆕 [Intern, Operational Excellence](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Toronto---Canada/Intern--Operational-Excellence_R20124) | Toronto - Canada |   | Closed |   |   |
-| **Moderna** | 🆕 [Intern, Biospecimen Logistics](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Princeton-New-Jersey/Intern--Biospecimen-Logistics_R19854) | Princeton, New Jersey |   | Closed |   |   |
-| **Moderna** | 🆕 [Intern, Quality Assurance](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Laval---Canada/Intern--Quality-Assurance_R19944) | Laval - Canada |   | Closed |   |   |
 
 ## Academic research programs (REUs)
 

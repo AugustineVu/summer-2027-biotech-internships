@@ -532,13 +532,19 @@ def parse_state(location):
 # --------------------------------------------------------------------------
 
 def workday_search(fetcher, company, site, defaults):
-    """Return raw jobPosting dicts for one Workday site, deduped by externalPath."""
+    """Return (postings, complete) for one Workday site, deduped by externalPath.
+
+    complete is False when any page request failed. A throttled page returns
+    nothing, which looks exactly like the end of the results - and a short
+    list read as a full one is how a live role gets marked closed.
+    """
     host, tenant = company["host"], company["tenant"]
     endpoint = "https://%s/wday/cxs/%s/%s/jobs" % (host, tenant, site)
     page_size = defaults.get("page_size", 20)
     max_pages = defaults.get("max_pages_per_term", 5)
 
     found = {}
+    complete = True
     for term in defaults.get("search_terms", ["intern 2027"]):
         for page in range(max_pages):
             payload = {
@@ -549,6 +555,7 @@ def workday_search(fetcher, company, site, defaults):
             }
             body = fetcher.request(endpoint, payload=payload)
             if not body:
+                complete = False
                 break
             postings = body.get("jobPostings") or []
             for p in postings:
@@ -558,7 +565,7 @@ def workday_search(fetcher, company, site, defaults):
             total = body.get("total", 0)
             if (page + 1) * page_size >= total or not postings:
                 break
-    return list(found.values())
+    return list(found.values()), complete
 
 
 def workday_detail(fetcher, company, site, path):
@@ -590,6 +597,7 @@ def scrape_workday(fetcher, company, defaults, verbose=True, known=None):
     desc_budget = defaults.get("max_descriptions_per_company", 40)
 
     was_out_of_time = fetcher.ran_out_of_time
+    all_complete = True
 
     base = "https://%s/" % company["host"]
     for site in sites:
@@ -597,9 +605,14 @@ def scrape_workday(fetcher, company, defaults, verbose=True, known=None):
             break
         if verbose:
             print("  site %s" % site, flush=True)
-        postings = workday_search(fetcher, company, site, defaults)
+        postings, complete = workday_search(fetcher, company, site, defaults)
         if postings:
             any_site_ok = True
+        if not complete:
+            all_complete = False
+            if verbose:
+                print("    search was cut short - this site's list is partial",
+                      flush=True)
         if verbose:
             print("    %d postings matched the search terms" % len(postings), flush=True)
 
@@ -710,6 +723,16 @@ def scrape_workday(fetcher, company, defaults, verbose=True, known=None):
     if fetcher.host_blocked(base):
         if verbose:
             print("  incomplete (host throttled) - nothing will be closed "
+                  "for this company", flush=True)
+        return roles, False
+
+    # A truncated search is the dangerous case: the roles we did get look like
+    # the whole list, so everything missing looks taken down. Moderna's
+    # '2027 Intern, Data Management' was closed this way on 5 December while
+    # still live on their site.
+    if not all_complete:
+        if verbose:
+            print("  incomplete (search truncated) - nothing will be closed "
                   "for this company", flush=True)
         return roles, False
 

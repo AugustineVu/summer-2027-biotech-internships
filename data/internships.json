@@ -505,14 +505,13 @@
       "pay": "",
       "notes": "",
       "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/San-Diego-CA/Summer-Intern-2027--Drug-Metabolism---Pharmacokinetics_REQ-31305-1",
-      "status": "closed",
+      "status": "open",
       "deadline": "",
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 2,
-      "closed_on": "2026-12-05"
+      "missed_runs": 0
     },
     {
       "id": "vertex-req-31422",
@@ -579,14 +578,13 @@
       "pay": "",
       "notes": "",
       "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--Data-Management_R20100",
-      "status": "closed",
+      "status": "open",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 2,
-      "closed_on": "2026-12-05"
+      "missed_runs": 0
     },
     {
       "id": "moderna-bethesda-maryl",
@@ -617,14 +615,13 @@
       "pay": "",
       "notes": "",
       "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Toronto---Canada/Intern--Operational-Excellence_R20124",
-      "status": "closed",
+      "status": "open",
       "deadline": "",
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 2,
-      "closed_on": "2026-12-05"
+      "missed_runs": 0
     },
     {
       "id": "moderna-princeton-new",
@@ -636,14 +633,13 @@
       "pay": "",
       "notes": "",
       "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Princeton-New-Jersey/Intern--Biospecimen-Logistics_R19854",
-      "status": "closed",
+      "status": "open",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 2,
-      "closed_on": "2026-12-05"
+      "missed_runs": 0
     },
     {
       "id": "moderna-laval-canada",
@@ -655,14 +651,13 @@
       "pay": "",
       "notes": "",
       "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Laval---Canada/Intern--Quality-Assurance_R19944",
-      "status": "closed",
+      "status": "open",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 2,
-      "closed_on": "2026-12-05"
+      "missed_runs": 0
     },
     {
       "id": "sanofi-r2876443",
@@ -1729,14 +1724,13 @@
       "pay": "",
       "notes": "",
       "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Pennsylvania---North-Wales-Upper-Gwynedd/XMLNAME-2027-Future-Talent-Program---Global-Site-Agreements---Intern_R426232",
-      "status": "closed",
+      "status": "open",
       "deadline": "",
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 2,
-      "closed_on": "2026-12-05"
+      "missed_runs": 0
     },
     {
       "id": "merck-r424008",
@@ -1784,14 +1778,13 @@
       "pay": "",
       "notes": "",
       "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Discovery-Chemistry---Process-Research---Intern_R414395",
-      "status": "closed",
+      "status": "open",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 2,
-      "closed_on": "2026-12-05"
+      "missed_runs": 0
     },
     {
       "id": "merck-r416917",
@@ -1803,14 +1796,13 @@
       "pay": "",
       "notes": "",
       "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/ARE---Dubai---Falak-Building/Regulatory-Affairs-Intern_R416917",
-      "status": "closed",
+      "status": "open",
       "deadline": "",
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 2,
-      "closed_on": "2026-12-05"
+      "missed_runs": 0
     },
     {
       "id": "merck-r421490",
@@ -1822,14 +1814,13 @@
       "pay": "",
       "notes": "",
       "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/SGP---Singapore---Singapore-Boulevard-Towers/Intern--Distribution--Logistics---Warehousing-Quality-Data-Analyst_R421490",
-      "status": "closed",
+      "status": "open",
       "deadline": "",
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 2,
-      "closed_on": "2026-12-05"
+      "missed_runs": 0
     },
     {
       "id": "amgen-r-259640",

@@ -206,6 +206,34 @@ for url, want in [
 check("the same job on two sites gives one token",
       req_token("/a/X_REQ-31426-1") == req_token("/b/X_REQ-31426-2"), True)
 
+print("a truncated search must not close anything")
+# workday_search reports completeness separately from emptiness: a throttled
+# page returns nothing, which otherwise looks like the end of the results.
+class _StubFetcher:
+    """Serves one good page, then fails - exactly what throttling looks like."""
+    def __init__(self, pages):
+        self.pages = list(pages)
+    def request(self, url, payload=None, attempts=4):
+        return self.pages.pop(0) if self.pages else None
+    def out_of_time(self):
+        return False
+    def host_blocked(self, url):
+        return False
+
+COMPANY = {"name": "Moderna", "host": "modernatx.wd1.myworkdayjobs.com",
+           "tenant": "modernatx", "site": "M_tx"}
+DEFAULTS = {"search_terms": ["intern 2027"], "page_size": 2, "max_pages_per_term": 5}
+full = {"total": 2, "jobPostings": [{"externalPath": "/job/a_R1", "title": "A"},
+                                    {"externalPath": "/job/b_R2", "title": "B"}]}
+part = {"total": 99, "jobPostings": [{"externalPath": "/job/a_R1", "title": "A"}]}
+
+posts, complete = scrape_mod.workday_search(_StubFetcher([full]), COMPANY, "M_tx", DEFAULTS)
+check("a full search reports complete", (len(posts), complete), (2, True))
+posts, complete = scrape_mod.workday_search(_StubFetcher([part]), COMPANY, "M_tx", DEFAULTS)
+check("a cut-short search reports incomplete", (len(posts), complete), (1, False))
+posts, complete = scrape_mod.workday_search(_StubFetcher([]), COMPANY, "M_tx", DEFAULTS)
+check("a wholly failed search reports incomplete", (len(posts), complete), (0, False))
+
 print("giving up on a host that is throttling hard")
 # Eight minutes of retries for one request is what stalled the 5 Dec runs.
 f = Fetcher(delay=0, verbose=False)
