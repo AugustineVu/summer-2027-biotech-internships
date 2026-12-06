@@ -907,6 +907,14 @@ def main():
         print("No companies selected.", file=sys.stderr)
         return 1
 
+    # Workday throttles GitHub's shared runners hard enough that a run rarely
+    # reaches the end of the list. In a fixed order that always starves the
+    # same tail - Biogen and Novartis never got a fair look. Shuffling gives
+    # every company the front of the queue across a week. --only keeps its
+    # order so a targeted run stays predictable.
+    if not args.only:
+        random.shuffle(companies)
+
     budget_minutes = float(defaults.get("time_budget_minutes", 0) or 0)
     fetcher = Fetcher(
         delay=float(defaults.get("request_delay_seconds", 2.0)),
