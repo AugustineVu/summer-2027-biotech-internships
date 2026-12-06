@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-05",
+  "last_checked": "2026-12-06",
   "categories": {
     "fit": "Strongest fit (in vitro and microfluidics)",
     "boston": "Boston area wet lab and R&D",
@@ -246,7 +246,7 @@
       "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/Intern--CMC-Development--Summer-2027-_R19683",
       "status": "open",
       "deadline": "",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "missed_runs": 0,
       "undergrad": "stated",
       "source": "manual",
@@ -511,7 +511,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "vertex-req-31422",
@@ -523,13 +523,14 @@
       "pay": "",
       "notes": "",
       "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Summer-Intern-2027--Pathobiology--Preclinical-Safety-Assessment_REQ-31422-1",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-02",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-06"
     },
     {
       "id": "vertex-req-31421",
@@ -541,13 +542,14 @@
       "pay": "",
       "notes": "",
       "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Summer-Intern-2027--Digital-Pathology-and-AI-Validation_REQ-31421-1",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-02",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-06"
     },
     {
       "id": "vertex-req-30725",
@@ -564,7 +566,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "missed_runs": 0,
       "req_id": "REQ-30725"
     },
@@ -601,7 +603,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "missed_runs": 0,
       "req_id": "Bethesda, Maryland"
     },
@@ -1549,8 +1551,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02",
-      "missed_runs": 0
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "R1608752"
     },
     {
       "id": "bristol-myer-r1608267",
@@ -1568,7 +1571,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-02",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "bristol-myer-r1608948",
@@ -1585,8 +1588,9 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "R1608948"
     },
     {
       "id": "bristol-myer-r1608938",
@@ -1603,8 +1607,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "R1608938"
     },
     {
       "id": "bristol-myer-r1608941",
@@ -1621,8 +1626,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02",
-      "missed_runs": 0
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "R1608941"
     },
     {
       "id": "bristol-myer-r1608939",
@@ -1639,8 +1645,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02",
-      "missed_runs": 0
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "R1608939"
     },
     {
       "id": "bristol-myer-r1608131",
@@ -1652,13 +1659,14 @@
       "pay": "",
       "notes": "",
       "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Summit-West---NJ---US/Manufacturing-Science-and-Technology-Process-Engineering-Co-Op_R1608131",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-06"
     },
     {
       "id": "bristol-myer-r1608940",
@@ -1675,8 +1683,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "R1608940"
     },
     {
       "id": "bristol-myer-r1608935",
@@ -1693,8 +1702,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "R1608935"
     },
     {
       "id": "merck-r427119",
@@ -1711,8 +1721,9 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02",
-      "missed_runs": 1
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "R427119"
     },
     {
       "id": "merck-r426232",
@@ -2038,8 +2049,9 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "202611-129678"
     },
     {
       "id": "genentech-202611-129908",
@@ -2056,8 +2068,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "202611-129908"
     },
     {
       "id": "genentech-202611-129559",
@@ -2182,8 +2195,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "202611-128885"
     },
     {
       "id": "roche-202611-130283",
@@ -3754,8 +3768,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02",
-      "missed_runs": 0
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "R78501"
     },
     {
       "id": "medtronic-r77958",
@@ -3772,8 +3787,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "R77958"
     },
     {
       "id": "medtronic-r80087",
@@ -3790,8 +3806,9 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "R80087"
     },
     {
       "id": "medtronic-r82563",
@@ -3808,8 +3825,9 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "R82563"
     },
     {
       "id": "medtronic-r82565",
@@ -3826,8 +3844,9 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "R82565"
     },
     {
       "id": "medtronic-r82759",
@@ -3844,8 +3863,9 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "R82759"
     },
     {
       "id": "medtronic-r82344",
@@ -3862,8 +3882,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "R82344"
     },
     {
       "id": "medtronic-r70695",
@@ -3880,8 +3901,9 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "R70695"
     },
     {
       "id": "medtronic-r82438",
@@ -3898,8 +3920,9 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "R82438"
     },
     {
       "id": "medtronic-r71339",
@@ -3916,8 +3939,9 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "R71339"
     },
     {
       "id": "abbott-31160750",
@@ -3934,8 +3958,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "31160750"
     },
     {
       "id": "abbott-31159432",
@@ -3952,8 +3977,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "31159432"
     },
     {
       "id": "abbott-31159714",
@@ -4060,7 +4086,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "missed_runs": 0,
       "req_id": "R1317692"
     },
@@ -4079,8 +4105,9 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "R1322655"
     },
     {
       "id": "danaher-r1318977",
@@ -4097,7 +4124,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "missed_runs": 0,
       "req_id": "R1318977"
     },
@@ -4116,7 +4143,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "missed_runs": 0,
       "req_id": "R1319127"
     },
@@ -4135,7 +4162,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "missed_runs": 0,
       "req_id": "R1319197"
     },
@@ -4154,7 +4181,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "missed_runs": 0,
       "req_id": "R1317525"
     },
@@ -4173,8 +4200,9 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-06",
+      "missed_runs": 0,
+      "req_id": "R1316413"
     },
     {
       "id": "biogen-req24427",
@@ -4210,7 +4238,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "missed_runs": 0,
       "req_id": "Cambridge, Massachusetts"
     },
@@ -4230,7 +4258,7 @@
       "req_id": "REQ-31400",
       "undergrad": "stated",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "missed_runs": 0
     },
     {
@@ -4249,7 +4277,7 @@
       "req_id": "REQ-31402",
       "undergrad": "stated",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "missed_runs": 0
     },
     {
@@ -4497,6 +4525,310 @@
       "undergrad": "unchecked",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
+      "missed_runs": 0
+    },
+    {
+      "id": "genentech-202611-130711",
+      "company": "Genentech",
+      "role": "2027 Summer Intern - Clinical Pharmacology - Modeling Combination Therapies for Obesity",
+      "location": "South San Francisco",
+      "state": "CA",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Pharmacology---Modeling-Combination-Therapies-for-Obesity_202611-130711",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202611-130711",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "missed_runs": 0
+    },
+    {
+      "id": "genentech-202611-130703",
+      "company": "Genentech",
+      "role": "2027 Summer Intern - AI for Drug Discovery (AIDD)",
+      "location": "New York City",
+      "state": "NY",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202611-130703",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "missed_runs": 0
+    },
+    {
+      "id": "genentech-202611-130707",
+      "company": "Genentech",
+      "role": "2027 Summer Intern - Bioanalytical Sciences",
+      "location": "South San Francisco",
+      "state": "CA",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Bioanalytical-Sciences_202611-130707",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202611-130707",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "missed_runs": 0
+    },
+    {
+      "id": "genentech-202611-130716",
+      "company": "Genentech",
+      "role": "2027 Summer Intern - Synthetic Molecule Discovery Pharmaceutics",
+      "location": "South San Francisco",
+      "state": "CA",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Synthetic-Molecule-Discovery-Pharmaceutics_202611-130716",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202611-130716",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "missed_runs": 0
+    },
+    {
+      "id": "genentech-202611-130280",
+      "company": "Genentech",
+      "role": "2027 Summer Intern - Translational Medicine",
+      "location": "South San Francisco",
+      "state": "CA",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Medicine_202611-130280",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202611-130280",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "missed_runs": 0
+    },
+    {
+      "id": "genentech-202611-129137",
+      "company": "Genentech",
+      "role": "2027 Summer Intern - Translational Safety (Digital Pathology)",
+      "location": "South San Francisco",
+      "state": "CA",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Safety--Digital-Pathology-_202611-129223-1",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202611-129137",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "missed_runs": 0
+    },
+    {
+      "id": "genentech-202611-130065",
+      "company": "Genentech",
+      "role": "2027 Summer Intern - Business Operations / Translational Medicine",
+      "location": "South San Francisco",
+      "state": "CA",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Business-Operations---Translational-Medicine_202611-130065",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202611-130065",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "missed_runs": 0
+    },
+    {
+      "id": "genentech-202611-129811",
+      "company": "Genentech",
+      "role": "2027 Summer Intern - Translational Pharmacokinetics & Pharmacodynamics (tPKPD)",
+      "location": "South San Francisco",
+      "state": "CA",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD-_202611-129811",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202611-129811",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "missed_runs": 0
+    },
+    {
+      "id": "genentech-202611-129832",
+      "company": "Genentech",
+      "role": "2027 Summer Intern - Software Engineer (Robotics) - Lab Automation",
+      "location": "South San Francisco",
+      "state": "CA",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Software-Engineer--Robotics----Lab-Automation_202611-129832",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202611-129832",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "missed_runs": 0
+    },
+    {
+      "id": "genentech-202611-129928",
+      "company": "Genentech",
+      "role": "2027 Summer Intern - Translational Medicine - Ophthalmology",
+      "location": "South San Francisco",
+      "state": "CA",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Medicine---Ophthalmology_202611-129928",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202611-129928",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "missed_runs": 0
+    },
+    {
+      "id": "merck-r429301",
+      "company": "Merck",
+      "role": "2027 Future Talent Program - Data, AI, and Genome Sciences Single cell sequencing, Wet lab-based - Co-op",
+      "location": "USA - Massachusetts - Cambridge (320 Bent Street)",
+      "state": "MA",
+      "category": "boston",
+      "pay": "",
+      "notes": "",
+      "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/XMLNAME-2027-Future-Talent-Program---Data--AI--and-Genome-Sciences-Single-cell-sequencing--Wet-lab-based---Co-op_R429301",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R429301",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "missed_runs": 0
+    },
+    {
+      "id": "merck-r428918",
+      "company": "Merck",
+      "role": "2027 Future Talent Program - Data, AI, and Genome Sciences, Cellular model systems, Wet lab-based - Co-op",
+      "location": "USA - Massachusetts - Cambridge (320 Bent Street)",
+      "state": "MA",
+      "category": "boston",
+      "pay": "",
+      "notes": "",
+      "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/XMLNAME-2027-Future-Talent-Program---Data--AI--and-Genome-Sciences--Cellular-model-systems--Wet-lab-based---Co-op_R428918",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R428918",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "missed_runs": 0
+    },
+    {
+      "id": "genentech-202611-130688",
+      "company": "Genentech",
+      "role": "2027 Summer Intern - Systems Biology | AI for Biology Translation (AIBT)",
+      "location": "South San Francisco",
+      "state": "CA",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Systems-Biology---AI-for-Biology-Translation--AIBT-_202611-130688",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202611-130688",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "missed_runs": 0
+    },
+    {
+      "id": "abbott-31169176",
+      "company": "Abbott",
+      "role": "Marketing Internship  (ANI)",
+      "location": "United Kingdom - Maidenhead",
+      "state": "",
+      "category": "devices",
+      "pay": "",
+      "notes": "",
+      "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Maidenhead/Marketing-Internship---ANI-_31169176",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "31169176",
+      "undergrad": "stated",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "missed_runs": 0
+    },
+    {
+      "id": "abbott-31169173",
+      "company": "Abbott",
+      "role": "Strategic Solutions and Marketing Internship (Neuromodulation)",
+      "location": "United Kingdom - Remote",
+      "state": "",
+      "category": "devices",
+      "pay": "",
+      "notes": "",
+      "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Remote/Strategic-Solutions-and-Marketing-Internship--Neuromodulation-_31169173",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "31169173",
+      "undergrad": "not stated",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "missed_runs": 0
+    },
+    {
+      "id": "abbott-31169163",
+      "company": "Abbott",
+      "role": "Salesforce Excellence Internship (ADC Commercial)",
+      "location": "United Kingdom - Maidenhead",
+      "state": "",
+      "category": "devices",
+      "pay": "",
+      "notes": "",
+      "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Maidenhead/Salesforce-Excellence-Internship--ADC-Commercial-_31169163",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "31169163",
+      "undergrad": "stated",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
       "missed_runs": 0
     }
   ]
