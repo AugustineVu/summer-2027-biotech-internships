@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-06",
+  "last_checked": "2026-12-08",
   "categories": {
     "fit": "Strongest fit (in vitro and microfluidics)",
     "boston": "Boston area wet lab and R&D",
@@ -246,7 +246,7 @@
       "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/Intern--CMC-Development--Summer-2027-_R19683",
       "status": "open",
       "deadline": "",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "undergrad": "stated",
       "source": "manual",
@@ -425,10 +425,11 @@
       "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---La-Jolla/XMLNAME-2027-R-D-Cancer-Diagnostic-Intern_31162891",
       "status": "open",
       "deadline": "",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "undergrad": "stated",
-      "source": "manual"
+      "source": "manual",
+      "req_id": "31162891"
     },
     {
       "id": "legend",
@@ -505,13 +506,14 @@
       "pay": "",
       "notes": "",
       "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/San-Diego-CA/Summer-Intern-2027--Drug-Metabolism---Pharmacokinetics_REQ-31305-1",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-08"
     },
     {
       "id": "vertex-req-31422",
@@ -566,7 +568,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "REQ-30725"
     },
@@ -586,7 +588,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "moderna-bethesda-maryl",
@@ -603,7 +605,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "Bethesda, Maryland"
     },
@@ -622,8 +624,9 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "Toronto - Canada"
     },
     {
       "id": "moderna-princeton-new",
@@ -641,7 +644,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "moderna-laval-canada",
@@ -658,8 +661,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "Laval - Canada"
     },
     {
       "id": "sanofi-r2876443",
@@ -1551,7 +1555,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R1608752"
     },
@@ -1565,13 +1569,14 @@
       "pay": "",
       "notes": "",
       "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Princeton---NJ---US/XMLNAME-2027-Summer-Internship--Law---Leadership-Program_R1608267",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-02",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-08"
     },
     {
       "id": "bristol-myer-r1608948",
@@ -1588,7 +1593,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R1608948"
     },
@@ -1608,7 +1613,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-06",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "req_id": "R1608938"
     },
     {
@@ -1626,7 +1631,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R1608941"
     },
@@ -1645,7 +1650,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R1608939"
     },
@@ -1683,7 +1688,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R1608940"
     },
@@ -1702,7 +1707,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R1608935"
     },
@@ -2214,8 +2219,9 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "202611-130283"
     },
     {
       "id": "roche-202611-129867",
@@ -2250,8 +2256,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "202611-130082"
     },
     {
       "id": "roche-202611-129233",
@@ -2394,7 +2401,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R53314"
     },
@@ -2413,7 +2420,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R53313"
     },
@@ -2432,7 +2439,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R53312"
     },
@@ -2451,7 +2458,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R53311"
     },
@@ -2470,7 +2477,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R53310"
     },
@@ -2507,7 +2514,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R53282"
     },
@@ -2652,7 +2659,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R53155"
     },
@@ -2671,7 +2678,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R53154"
     },
@@ -2690,7 +2697,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R53151"
     },
@@ -2709,7 +2716,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R50984"
     },
@@ -2728,7 +2735,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R50983"
     },
@@ -2747,7 +2754,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R50981"
     },
@@ -2766,7 +2773,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R50961"
     },
@@ -2785,8 +2792,9 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R53158"
     },
     {
       "id": "regeneron-r53150",
@@ -2803,7 +2811,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R53150"
     },
@@ -2822,7 +2830,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R53093"
     },
@@ -2841,7 +2849,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R51821"
     },
@@ -2860,7 +2868,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R52018"
     },
@@ -2879,7 +2887,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R51831"
     },
@@ -2898,7 +2906,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R52600"
     },
@@ -2917,7 +2925,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R52575"
     },
@@ -2936,7 +2944,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R52576"
     },
@@ -2955,7 +2963,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R51830"
     },
@@ -2974,7 +2982,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R51828"
     },
@@ -2993,7 +3001,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R51827"
     },
@@ -3012,8 +3020,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R52568"
     },
     {
       "id": "regeneron-r52574",
@@ -3030,8 +3039,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R52574"
     },
     {
       "id": "regeneron-r51825",
@@ -3048,8 +3058,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51825"
     },
     {
       "id": "regeneron-r51822",
@@ -3066,8 +3077,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51822"
     },
     {
       "id": "regeneron-r52567",
@@ -3084,8 +3096,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R52567"
     },
     {
       "id": "regeneron-r52564",
@@ -3102,8 +3115,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R52564"
     },
     {
       "id": "regeneron-r52565",
@@ -3120,8 +3134,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R52565"
     },
     {
       "id": "regeneron-r52563",
@@ -3138,8 +3153,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R52563"
     },
     {
       "id": "regeneron-r52561",
@@ -3156,8 +3172,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R52561"
     },
     {
       "id": "regeneron-r51819",
@@ -3174,8 +3191,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51819"
     },
     {
       "id": "regeneron-r52560",
@@ -3192,8 +3210,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R52560"
     },
     {
       "id": "regeneron-r51817",
@@ -3210,8 +3229,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51817"
     },
     {
       "id": "regeneron-r52558",
@@ -3228,8 +3248,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R52558"
     },
     {
       "id": "regeneron-r52559",
@@ -3246,8 +3267,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R52559"
     },
     {
       "id": "regeneron-r51814",
@@ -3264,8 +3286,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51814"
     },
     {
       "id": "regeneron-r52557",
@@ -3282,8 +3305,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R52557"
     },
     {
       "id": "regeneron-r51813",
@@ -3300,8 +3324,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51813"
     },
     {
       "id": "regeneron-r52556",
@@ -3318,8 +3343,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R52556"
     },
     {
       "id": "regeneron-r52555",
@@ -3336,8 +3362,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R52555"
     },
     {
       "id": "regeneron-r51812",
@@ -3354,8 +3381,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51812"
     },
     {
       "id": "regeneron-r52554",
@@ -3750,8 +3778,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R572833"
     },
     {
       "id": "medtronic-r78501",
@@ -3768,7 +3797,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R78501"
     },
@@ -3863,7 +3892,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R82759"
     },
@@ -3958,7 +3987,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "31160750"
     },
@@ -3977,7 +4006,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "31159432"
     },
@@ -3996,8 +4025,9 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "31159714"
     },
     {
       "id": "abbott-31161558",
@@ -4014,8 +4044,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "31161558"
     },
     {
       "id": "abbott-31162235",
@@ -4032,8 +4063,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "31162235"
     },
     {
       "id": "abbott-31165574",
@@ -4050,8 +4082,9 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "31165574"
     },
     {
       "id": "abbott-31160729",
@@ -4086,7 +4119,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R1317692"
     },
@@ -4105,7 +4138,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R1322655"
     },
@@ -4124,7 +4157,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R1318977"
     },
@@ -4143,7 +4176,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R1319127"
     },
@@ -4162,7 +4195,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R1319197"
     },
@@ -4181,7 +4214,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R1317525"
     },
@@ -4200,7 +4233,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R1316413"
     },
@@ -4219,7 +4252,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "REQ24427"
     },
@@ -4238,7 +4271,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "Cambridge, Massachusetts"
     },
@@ -4258,7 +4291,7 @@
       "req_id": "REQ-31400",
       "undergrad": "stated",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0
     },
     {
@@ -4277,7 +4310,7 @@
       "req_id": "REQ-31402",
       "undergrad": "stated",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0
     },
     {
@@ -4524,7 +4557,7 @@
       "req_id": "R-265629",
       "undergrad": "unchecked",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0
     },
     {
@@ -4790,7 +4823,7 @@
       "req_id": "31169176",
       "undergrad": "stated",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0
     },
     {
@@ -4809,7 +4842,7 @@
       "req_id": "31169173",
       "undergrad": "not stated",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0
     },
     {
@@ -4828,7 +4861,349 @@
       "req_id": "31169163",
       "undergrad": "stated",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "vertex-req-31411",
+      "company": "Vertex",
+      "role": "Summer 2027 Intern, Statistical Programming",
+      "location": "Boston, MA",
+      "state": "MA",
+      "category": "boston",
+      "pay": "",
+      "notes": "",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "REQ-31411",
+      "undergrad": "not stated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "vertex-req-31414",
+      "company": "Vertex",
+      "role": "Summer 2027 Intern, Clinical Monitoring",
+      "location": "Boston, MA",
+      "state": "MA",
+      "category": "boston",
+      "pay": "",
+      "notes": "",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Summer-2027-Intern--Clinical-Monitoring_REQ-31414-1",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "REQ-31414",
+      "undergrad": "stated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "vertex-req-31412",
+      "company": "Vertex",
+      "role": "Summer 2027 Intern, Biometrics & Real World Evidence",
+      "location": "Boston, MA",
+      "state": "MA",
+      "category": "boston",
+      "pay": "",
+      "notes": "",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Summer-2027-Intern--Biometrics---Real-World-Evidence_REQ-31412",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "REQ-31412",
+      "undergrad": "not stated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "roche-202611-129417",
+      "company": "Roche",
+      "role": "2027 Summer Intern - Sequencing Workflows and Applications",
+      "location": "Pleasanton",
+      "state": "",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Pleasanton/XMLNAME-2027-Summer-Intern---Sequencing-Workflows-and-Applications_202611-129417",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202611-129417",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "roche-202611-129666",
+      "company": "Roche",
+      "role": "2027 Summer Intern - Roche Diagnostic Solution (RDS), Computational Science and Informatics (CSI),  Pathology Lab Solution",
+      "location": "Santa Clara",
+      "state": "CA",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-129666",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202611-129666",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "roche-202611-130671",
+      "company": "Roche",
+      "role": "AI Patient Simulation Internship (6 months as of March 2027 in Basel)",
+      "location": "Basel",
+      "state": "",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/AI-Patient-Simulation-Internship--6-months-as-of-March-2027-in-Basel-_202611-130671",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202611-130671",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "roche-202611-128398",
+      "company": "Roche",
+      "role": "2027 Summer Intern - Systems Engineer - Instrument Development",
+      "location": "Tucson",
+      "state": "AZ",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems-Engineer---Instrument-Development_202611-128398",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202611-128398",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "roche-202610-127280",
+      "company": "Roche",
+      "role": "2027 Summer Intern - Systems & Hardware Development",
+      "location": "Tucson",
+      "state": "AZ",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems---Hardware-Development_202610-127280-2",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202610-127280",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "roche-202611-129804",
+      "company": "Roche",
+      "role": "2027 Summer Intern - S&OE Digital Excellence",
+      "location": "Tucson",
+      "state": "AZ",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---S-OE-Digital-Excellence_202611-129804",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202611-129804",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "roche-202611-130687",
+      "company": "Roche",
+      "role": "2027 Summer Intern - Product Definition -  Roche Diagnostic Solution (RDS), Computational Science and Informatics (CSI),  Pathology Lab Solution",
+      "location": "Santa Clara",
+      "state": "CA",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Product-Definition----Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-130687",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202611-130687",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "roche-202611-130266",
+      "company": "Roche",
+      "role": "2027 Summer Intern - Computational Science",
+      "location": "Santa Clara",
+      "state": "CA",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Computational-Science_202611-130266",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202611-130266",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "roche-202611-129779",
+      "company": "Roche",
+      "role": "2027 Summer Intern - Personalized Healthcare Solutions (PHCS) International Business Team",
+      "location": "Tucson",
+      "state": "AZ",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Personalized-Healthcare-Solutions--PHCS--International-Business-Team_202611-129779",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202611-129779",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "stryker-r579107",
+      "company": "Stryker",
+      "role": "Project Engineering Intern (m/w/d)",
+      "location": "Selzach, Switzerland",
+      "state": "",
+      "category": "devices",
+      "pay": "",
+      "notes": "",
+      "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Selzach-Switzerland/Project-Engineering-Intern--m-w-d-_R579107",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R579107",
+      "undergrad": "not stated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "danaher-r1321351",
+      "company": "Danaher",
+      "role": "R&D Process Research Co-Op (Spring-Summer 2027)",
+      "location": "Pensacola, Florida, United States",
+      "state": "FL",
+      "category": "devices",
+      "pay": "",
+      "notes": "",
+      "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Pensacola-Florida-United-States/R-D-Process-Research-Co-Op--Spring-Summer-2027-_R1321351",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R1321351",
+      "undergrad": "stated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "astrazeneca-r-265858",
+      "company": "AstraZeneca",
+      "role": "Undergraduate Internships in Redwood City, CA",
+      "location": "US - Redwood City - CA",
+      "state": "CA",
+      "category": "devices",
+      "pay": "",
+      "notes": "",
+      "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Redwood-City---CA/Undergraduate-Internships-in-Redwood-City--CA_R-265858",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R-265858",
+      "undergrad": "stated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "astrazeneca-r-265854",
+      "company": "AstraZeneca",
+      "role": "Summer Internships in Newark, DE",
+      "location": "US - Newark - DE",
+      "state": "DE",
+      "category": "devices",
+      "pay": "",
+      "notes": "",
+      "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Newark---DE/Summer-Internships-in-Newark--DE_R-265854",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R-265854",
+      "undergrad": "stated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "astrazeneca-r-265852",
+      "company": "AstraZeneca",
+      "role": "Undergraduate Summer Internships in Coppell, TX",
+      "location": "US - Coppell-Texas - TX",
+      "state": "TX",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Coppell-Texas---TX/Undergraduate-Summer-Internships-in-Coppell--TX_R-265852",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R-265852",
+      "undergrad": "stated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "abbott-31169172",
+      "company": "Abbott",
+      "role": "Strategic Solutions and Marketing Internship (CRM)",
+      "location": "United Kingdom - Remote",
+      "state": "",
+      "category": "devices",
+      "pay": "",
+      "notes": "",
+      "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Remote/Strategic-Solutions-and-Marketing-Internship--CRM-_31169172",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "31169172",
+      "undergrad": "not stated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
       "missed_runs": 0
     }
   ]
