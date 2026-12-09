@@ -46,7 +46,7 @@
       "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Translational-Sciences-undergrad-intern--Summer-2027-_R-260532",
       "status": "open",
       "deadline": "",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "undergrad": "stated",
       "source": "manual",
@@ -394,7 +394,7 @@
       "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---South-San-Francisco/Undergraduate-Intern-R-D--Oncology-Research--Summer-2027-_R-260523",
       "status": "open",
       "deadline": "",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "undergrad": "stated",
       "source": "manual",
@@ -582,13 +582,14 @@
       "pay": "",
       "notes": "",
       "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--Data-Management_R20100",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-08"
     },
     {
       "id": "moderna-bethesda-maryl",
@@ -606,7 +607,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-08",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "req_id": "Bethesda, Maryland"
     },
     {
@@ -638,13 +639,14 @@
       "pay": "",
       "notes": "",
       "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Princeton-New-Jersey/Intern--Biospecimen-Logistics_R19854",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-08"
     },
     {
       "id": "moderna-laval-canada",
@@ -1607,14 +1609,15 @@
       "pay": "",
       "notes": "",
       "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/San-Diego---CA---US/Undergraduate-Summer-Intern---Protein-Engineering-and-Structural-Biology_R1608938",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-06",
-      "missed_runs": 1,
-      "req_id": "R1608938"
+      "missed_runs": 2,
+      "req_id": "R1608938",
+      "closed_on": "2026-12-08"
     },
     {
       "id": "bristol-myer-r1608941",
@@ -1726,7 +1729,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R427119"
     },
@@ -1746,7 +1749,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "merck-r424008",
@@ -1758,13 +1761,14 @@
       "pay": "",
       "notes": "",
       "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---California---San-Diego-Science-Park-Road/XMLNAME-2027-Future-Talent-Program---Translational-Genome-Analytics---Co-op_R424008",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-02",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-08"
     },
     {
       "id": "merck-r424526",
@@ -1776,13 +1780,14 @@
       "pay": "",
       "notes": "",
       "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/XMLNAME-2027-Future-Talent-Program---Patient-Data-Learning---Co-op_R424526",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-02",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-08"
     },
     {
       "id": "merck-r414395",
@@ -1800,7 +1805,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "merck-r416917",
@@ -1817,8 +1822,9 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R416917"
     },
     {
       "id": "merck-r421490",
@@ -1836,7 +1842,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "amgen-r-259640",
@@ -1853,7 +1859,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R-259640"
     },
@@ -1867,13 +1873,14 @@
       "pay": "",
       "notes": "",
       "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/US---Massachusetts---Cambridge/Undergrad-Intern---Operations---Cambridge--MA--Summer-2027-_R-254515",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-02",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-08"
     },
     {
       "id": "amgen-r-260144",
@@ -1890,7 +1897,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R-260144"
     },
@@ -1909,7 +1916,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R-259905"
     },
@@ -1928,8 +1935,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R-259964"
     },
     {
       "id": "amgen-r-261779",
@@ -1946,8 +1954,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R-261779"
     },
     {
       "id": "amgen-r-260924",
@@ -1964,8 +1973,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R-260924"
     },
     {
       "id": "amgen-r-261940",
@@ -1982,8 +1992,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R-261940"
     },
     {
       "id": "amgen-r-261663",
@@ -2000,8 +2011,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R-261663"
     },
     {
       "id": "amgen-r-259434",
@@ -2018,8 +2030,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-02",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R-259434"
     },
     {
       "id": "amgen-r-262184",
@@ -2031,13 +2044,14 @@
       "pay": "",
       "notes": "",
       "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/US---Rhode-Island---West-Greenwich/Undergrad-Co-op---Operations---Facilities---Engineering--Electrical---Jan--Mar-2027-_R-262184",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-02",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-08"
     },
     {
       "id": "genentech-202611-129678",
@@ -2491,13 +2505,14 @@
       "pay": "",
       "notes": "",
       "url": "https://regeneron.wd1.myworkdayjobs.com/Careers/job/Dublin/Intern--Clinical-Trial-Management_R53241",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-08"
     },
     {
       "id": "regeneron-r53282",
@@ -2528,13 +2543,14 @@
       "pay": "",
       "notes": "",
       "url": "https://regeneron.wd1.myworkdayjobs.com/Careers/job/Dublin/Intern--Global-Patient-Safety-Science_R53181",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-08"
     },
     {
       "id": "regeneron-r53079",
@@ -2546,13 +2562,14 @@
       "pay": "",
       "notes": "",
       "url": "https://regeneron.wd1.myworkdayjobs.com/Careers/job/Dublin/Intern--Regulatory-Affairs_R53079",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-08"
     },
     {
       "id": "regeneron-r53047",
@@ -2564,13 +2581,14 @@
       "pay": "",
       "notes": "",
       "url": "https://regeneron.wd1.myworkdayjobs.com/Careers/job/Dublin/Intern--Tax-Compliance-and-Reporting_R53047",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-08"
     },
     {
       "id": "regeneron-r53005",
@@ -2582,13 +2600,14 @@
       "pay": "",
       "notes": "",
       "url": "https://regeneron.wd1.myworkdayjobs.com/Careers/job/Dublin/Intern--Global-Development-Quality_R53005",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-08"
     },
     {
       "id": "regeneron-r53036",
@@ -2600,13 +2619,14 @@
       "pay": "",
       "notes": "",
       "url": "https://regeneron.wd1.myworkdayjobs.com/Careers/job/Dublin/Intern--Financial-Planning-and-Analysis_R53036",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-08"
     },
     {
       "id": "regeneron-r52961",
@@ -2618,13 +2638,14 @@
       "pay": "",
       "notes": "",
       "url": "https://regeneron.wd1.myworkdayjobs.com/Careers/job/Dublin/HR-and-People-Analytics-Tech-Intern_R52961",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-08"
     },
     {
       "id": "regeneron-r53016",
@@ -2636,13 +2657,14 @@
       "pay": "",
       "notes": "",
       "url": "https://regeneron.wd1.myworkdayjobs.com/Careers/job/Dublin/Intern--Marketing-Rare-Disease_R53016",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-08"
     },
     {
       "id": "regeneron-r53155",
@@ -3400,8 +3422,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R52554"
     },
     {
       "id": "regeneron-r52553",
@@ -3418,8 +3441,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R52553"
     },
     {
       "id": "regeneron-r52550",
@@ -3436,8 +3460,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R52550"
     },
     {
       "id": "regeneron-r51088",
@@ -3454,8 +3479,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51088"
     },
     {
       "id": "regeneron-r51086",
@@ -3472,8 +3498,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51086"
     },
     {
       "id": "regeneron-r51037",
@@ -3490,8 +3517,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51037"
     },
     {
       "id": "regeneron-r51076",
@@ -3508,8 +3536,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51076"
     },
     {
       "id": "regeneron-r51083",
@@ -3526,8 +3555,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51083"
     },
     {
       "id": "regeneron-r51082",
@@ -3544,8 +3574,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51082"
     },
     {
       "id": "regeneron-r51036",
@@ -3562,8 +3593,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51036"
     },
     {
       "id": "regeneron-r51035",
@@ -3580,8 +3612,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51035"
     },
     {
       "id": "regeneron-r51073",
@@ -3598,8 +3631,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51073"
     },
     {
       "id": "regeneron-r51034",
@@ -3616,8 +3650,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51034"
     },
     {
       "id": "regeneron-r51033",
@@ -3634,8 +3669,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51033"
     },
     {
       "id": "regeneron-r51032",
@@ -3652,8 +3688,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51032"
     },
     {
       "id": "regeneron-r51031",
@@ -3670,8 +3707,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51031"
     },
     {
       "id": "regeneron-r51030",
@@ -3688,8 +3726,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51030"
     },
     {
       "id": "regeneron-r51028",
@@ -3706,8 +3745,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51028"
     },
     {
       "id": "regeneron-r51023",
@@ -3724,8 +3764,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51023"
     },
     {
       "id": "regeneron-r51018",
@@ -3742,8 +3783,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R51018"
     },
     {
       "id": "regeneron-r50944",
@@ -3760,8 +3802,9 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "last_seen": "2026-12-08",
+      "missed_runs": 0,
+      "req_id": "R50944"
     },
     {
       "id": "stryker-r572833",
@@ -3816,7 +3859,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R77958"
     },
@@ -3835,7 +3878,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R80087"
     },
@@ -3854,7 +3897,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R82563"
     },
@@ -3873,7 +3916,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R82565"
     },
@@ -3911,7 +3954,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R82344"
     },
@@ -3930,7 +3973,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R70695"
     },
@@ -3949,7 +3992,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R82438"
     },
@@ -3968,7 +4011,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0,
       "req_id": "R71339"
     },
@@ -4045,7 +4088,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-08",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "req_id": "31161558"
     },
     {
@@ -4102,7 +4145,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "danaher-r1317692",
@@ -4311,7 +4354,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-08",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "sanofi-r2881300",
@@ -4764,9 +4807,9 @@
       "deadline": "",
       "source": "scraper",
       "req_id": "R429301",
-      "undergrad": "unchecked",
+      "undergrad": "stated",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0
     },
     {
@@ -4783,9 +4826,9 @@
       "deadline": "",
       "source": "scraper",
       "req_id": "R428918",
-      "undergrad": "unchecked",
+      "undergrad": "stated",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-08",
       "missed_runs": 0
     },
     {
@@ -4935,7 +4978,7 @@
       "deadline": "",
       "source": "scraper",
       "req_id": "202611-129417",
-      "undergrad": "unchecked",
+      "undergrad": "stated",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "missed_runs": 0
@@ -5202,6 +5245,196 @@
       "source": "scraper",
       "req_id": "31169172",
       "undergrad": "not stated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "abbott-31169174",
+      "company": "Abbott",
+      "role": "Commercial Excellence Internship (ANI)",
+      "location": "United Kingdom - Maidenhead",
+      "state": "",
+      "category": "devices",
+      "pay": "",
+      "notes": "",
+      "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Maidenhead/Commercial-Excellence-Internship--ANI-_31169174",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "31169174",
+      "undergrad": "not stated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "stryker-r572599",
+      "company": "Stryker",
+      "role": "Summer 2027 Internship - Mechanical Engineering - Arizona",
+      "location": "Tempe, Arizona",
+      "state": "AZ",
+      "category": "devices",
+      "pay": "",
+      "notes": "",
+      "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Tempe-Arizona/Summer-2027-Internship---Mechanical-Engineering---Arizona_R572599",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R572599",
+      "undergrad": "stated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "stryker-r579108",
+      "company": "Stryker",
+      "role": "Applications Engineering Intern",
+      "location": "Selzach, Switzerland",
+      "state": "",
+      "category": "devices",
+      "pay": "",
+      "notes": "",
+      "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Selzach-Switzerland/Applications-Engineering-Intern_R579108",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R579108",
+      "undergrad": "not stated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "amgen-r-263375",
+      "company": "Amgen",
+      "role": "Undergrad Intern - R&D Business Insights & Performance (Summer 2027)",
+      "location": "United States - Remote",
+      "state": "",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---R-D-Business-Insights---Performance--Summer-2027-_R-263375",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R-263375",
+      "undergrad": "stated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "amgen-r-261851",
+      "company": "Amgen",
+      "role": "Undergrad Intern – CPSO AI-Enabled Staff Allocation (Summer 2027)",
+      "location": "United States - Remote",
+      "state": "",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---CPSO-AI-Enabled-Staff-Allocation--Summer-2027-_R-261851",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R-261851",
+      "undergrad": "stated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "merck-r430912",
+      "company": "Merck",
+      "role": "Intern- Bachelors or Master Data Science/Chemometrics/ Biopharmaceutical Engineering/ Automation Engineering - Biotechnology Services",
+      "location": "NLD - North Brabant - Boxmeer",
+      "state": "",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/NLD---North-Brabant---Boxmeer/Intern--Bachelors-or-Master-Data-Science-Chemometrics--Biopharmaceutical-Engineering--Automation-Engineering---Biotechnology-Services_R430912-1",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R430912",
+      "undergrad": "stated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "merck-r430581",
+      "company": "Merck",
+      "role": "Intern - BSc or MSc Chemistry/ Chemical engineering/ Biomedical Sciences/ Life sciences- Pharmaceutical Technology Solutions",
+      "location": "NLD - North Brabant - Boxmeer",
+      "state": "",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/NLD---North-Brabant---Boxmeer/Intern---BSc-or-MSc-Chemistry--Chemical-engineering--Biomedical-Sciences--Life-sciences--Pharmaceutical-Technology-Solutions_R430581-2",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R430581",
+      "undergrad": "not stated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "merck-r428597",
+      "company": "Merck",
+      "role": "2027 Future Talent Program - Biochemistry and Biophysics Pharmacology - Intern",
+      "location": "USA - Massachusetts - Boston (MA Parcel B Laboratory)",
+      "state": "MA",
+      "category": "fit",
+      "pay": "",
+      "notes": "",
+      "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Massachusetts---Boston-MA-Parcel-B-Laboratory/XMLNAME-2027-Future-Talent-Program---Biochemistry-and-Biophysics-Pharmacology---Intern_R428597",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R428597",
+      "undergrad": "stated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "vertex-req-31415",
+      "company": "Vertex",
+      "role": "Summer 2027 Intern, Patient and Site Engagement",
+      "location": "Boston, MA",
+      "state": "MA",
+      "category": "boston",
+      "pay": "",
+      "notes": "",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Summer-2027-Intern--Patient-and-Site-Engagement_REQ-31415-1",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "REQ-31415",
+      "undergrad": "stated",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "missed_runs": 0
+    },
+    {
+      "id": "astrazeneca-r-266090",
+      "company": "AstraZeneca",
+      "role": "Summer 2027 In Vitro Oncology Intern – Antibody Drug Conjugates",
+      "location": "US - Cambridge Kendall SQ - MA",
+      "state": "MA",
+      "category": "fit",
+      "pay": "",
+      "notes": "",
+      "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-In-Vitro-Oncology-Intern---Antibody-Drug-Conjugates_R-266090",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R-266090",
+      "undergrad": "unchecked",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "missed_runs": 0
