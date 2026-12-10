@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-08",
+  "last_checked": "2026-12-10",
   "categories": {
     "fit": "Strongest fit (in vitro and microfluidics)",
     "boston": "Boston area wet lab and R&D",
@@ -246,7 +246,7 @@
       "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/Intern--CMC-Development--Summer-2027-_R19683",
       "status": "open",
       "deadline": "",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "undergrad": "stated",
       "source": "manual",
@@ -568,7 +568,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "REQ-30725"
     },
@@ -601,14 +601,15 @@
       "pay": "",
       "notes": "",
       "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Bethesda-Maryland/XMLNAME-2027-Co-Op--Safety-Epidemiology_R20143",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-08",
-      "missed_runs": 1,
-      "req_id": "Bethesda, Maryland"
+      "missed_runs": 2,
+      "req_id": "Bethesda, Maryland",
+      "closed_on": "2026-12-10"
     },
     {
       "id": "moderna-toronto-canada",
@@ -625,7 +626,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "Toronto - Canada"
     },
@@ -663,7 +664,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "Laval - Canada"
     },
@@ -1557,7 +1558,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R1608752"
     },
@@ -1595,7 +1596,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R1608948"
     },
@@ -1634,7 +1635,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R1608941"
     },
@@ -1653,7 +1654,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R1608939"
     },
@@ -1691,7 +1692,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R1608940"
     },
@@ -1710,7 +1711,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R1608935"
     },
@@ -2415,7 +2416,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R53314"
     },
@@ -2434,7 +2435,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R53313"
     },
@@ -2453,7 +2454,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R53312"
     },
@@ -2472,7 +2473,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R53311"
     },
@@ -2491,7 +2492,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R53310"
     },
@@ -2529,7 +2530,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R53282"
     },
@@ -2681,7 +2682,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R53155"
     },
@@ -2700,7 +2701,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R53154"
     },
@@ -2719,7 +2720,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R53151"
     },
@@ -2738,7 +2739,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R50984"
     },
@@ -2757,7 +2758,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R50983"
     },
@@ -2776,7 +2777,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R50981"
     },
@@ -2795,7 +2796,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R50961"
     },
@@ -3840,7 +3841,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R78501"
     },
@@ -3859,7 +3860,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R77958"
     },
@@ -3878,7 +3879,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R80087"
     },
@@ -3897,7 +3898,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R82563"
     },
@@ -3916,7 +3917,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R82565"
     },
@@ -3935,7 +3936,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R82759"
     },
@@ -3973,7 +3974,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R70695"
     },
@@ -3992,7 +3993,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R82438"
     },
@@ -4011,7 +4012,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R71339"
     },
@@ -4049,7 +4050,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "31159432"
     },
@@ -4068,7 +4069,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "31159714"
     },
@@ -4106,7 +4107,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "31162235"
     },
@@ -4125,7 +4126,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "31165574"
     },
@@ -4162,7 +4163,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R1317692"
     },
@@ -4181,7 +4182,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R1322655"
     },
@@ -4200,7 +4201,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R1318977"
     },
@@ -4219,7 +4220,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R1319127"
     },
@@ -4238,7 +4239,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R1319197"
     },
@@ -4257,7 +4258,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R1317525"
     },
@@ -4276,7 +4277,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "R1316413"
     },
@@ -4314,7 +4315,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0,
       "req_id": "Cambridge, Massachusetts"
     },
@@ -4334,7 +4335,7 @@
       "req_id": "REQ-31400",
       "undergrad": "stated",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0
     },
     {
@@ -4353,8 +4354,8 @@
       "req_id": "REQ-31402",
       "undergrad": "stated",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-08",
-      "missed_runs": 1
+      "last_seen": "2026-12-10",
+      "missed_runs": 0
     },
     {
       "id": "sanofi-r2881300",
@@ -4866,7 +4867,7 @@
       "req_id": "31169176",
       "undergrad": "stated",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0
     },
     {
@@ -4885,7 +4886,7 @@
       "req_id": "31169173",
       "undergrad": "not stated",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0
     },
     {
@@ -4904,7 +4905,7 @@
       "req_id": "31169163",
       "undergrad": "stated",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0
     },
     {
@@ -4923,7 +4924,7 @@
       "req_id": "REQ-31411",
       "undergrad": "not stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0
     },
     {
@@ -4942,7 +4943,7 @@
       "req_id": "REQ-31414",
       "undergrad": "stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0
     },
     {
@@ -4961,7 +4962,7 @@
       "req_id": "REQ-31412",
       "undergrad": "not stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0
     },
     {
@@ -5170,7 +5171,7 @@
       "req_id": "R1321351",
       "undergrad": "stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0
     },
     {
@@ -5189,7 +5190,7 @@
       "req_id": "R-265858",
       "undergrad": "stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0
     },
     {
@@ -5208,7 +5209,7 @@
       "req_id": "R-265854",
       "undergrad": "stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0
     },
     {
@@ -5227,7 +5228,7 @@
       "req_id": "R-265852",
       "undergrad": "stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0
     },
     {
@@ -5246,7 +5247,7 @@
       "req_id": "31169172",
       "undergrad": "not stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0
     },
     {
@@ -5265,7 +5266,7 @@
       "req_id": "31169174",
       "undergrad": "not stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0
     },
     {
@@ -5417,7 +5418,7 @@
       "req_id": "REQ-31415",
       "undergrad": "stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
       "missed_runs": 0
     },
     {
@@ -5436,7 +5437,159 @@
       "req_id": "R-266090",
       "undergrad": "unchecked",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
+      "missed_runs": 0
+    },
+    {
+      "id": "vertex-req-31404",
+      "company": "Vertex",
+      "role": "Summer 2027 Intern, Clinical Pharmacology/Pharmacometrics",
+      "location": "Boston, MA",
+      "state": "MA",
+      "category": "boston",
+      "pay": "",
+      "notes": "",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Summer-2027-Intern--Clinical-Pharmacology-Pharmacometrics_REQ-31404-1",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "REQ-31404",
+      "undergrad": "stated",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "missed_runs": 0
+    },
+    {
+      "id": "bristol-myer-r1608049",
+      "company": "Bristol Myers Squibb",
+      "role": "Summer 2027 – Undergraduate Precision Medicine, BioAnalytical and Translational Sciences Internship",
+      "location": "Princeton - NJ - US",
+      "state": "NJ",
+      "category": "fit",
+      "pay": "",
+      "notes": "",
+      "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Princeton---NJ---US/Clinical-Flow-Cytometry-Intern_R1608049",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R1608049",
+      "undergrad": "stated",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "missed_runs": 0
+    },
+    {
+      "id": "abbott-31163482",
+      "company": "Abbott",
+      "role": "2027 General Business Cancer Diagnostics Internship",
+      "location": "United States > Madison : 1 Exact Lane",
+      "state": "NJ",
+      "category": "devices",
+      "pay": "",
+      "notes": "",
+      "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States--Madison--1-Exact-Lane/XMLNAME-2027-General-Business-Cancer-Diagnostics-Internship_31163482",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "31163482",
+      "undergrad": "stated",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "missed_runs": 0
+    },
+    {
+      "id": "abbott-31168853",
+      "company": "Abbott",
+      "role": "Marketing Internship (ADC Commercial)",
+      "location": "United Kingdom - Maidenhead",
+      "state": "",
+      "category": "devices",
+      "pay": "",
+      "notes": "",
+      "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-Kingdom---Maidenhead/Marketing-Internship--ADC-Commercial-_31168853",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "31168853",
+      "undergrad": "not stated",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "missed_runs": 0
+    },
+    {
+      "id": "astrazeneca-r-266235",
+      "company": "AstraZeneca",
+      "role": "Summer 2027 Workplace Services Operations Intern",
+      "location": "US - Cambridge Kendall SQ - MA",
+      "state": "MA",
+      "category": "boston",
+      "pay": "",
+      "notes": "",
+      "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Workplace-Services-Operations-Intern_R-266235",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R-266235",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "missed_runs": 0
+    },
+    {
+      "id": "astrazeneca-r-266233",
+      "company": "AstraZeneca",
+      "role": "Summer 2027 Engineering & Facilities Operations Project Support Intern",
+      "location": "US - Cambridge Kendall SQ - MA",
+      "state": "MA",
+      "category": "boston",
+      "pay": "",
+      "notes": "",
+      "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Engineering---Facilities-Operations-Project-Support-Intern_R-266233",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R-266233",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "missed_runs": 0
+    },
+    {
+      "id": "astrazeneca-r-266232",
+      "company": "AstraZeneca",
+      "role": "Summer 2027 Research Assistant – AI Drug Discovery in Preclinical Hematology",
+      "location": "US - Cambridge Kendall SQ - MA",
+      "state": "MA",
+      "category": "boston",
+      "pay": "",
+      "notes": "",
+      "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R-266232",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "missed_runs": 0
+    },
+    {
+      "id": "astrazeneca-r-266229",
+      "company": "AstraZeneca",
+      "role": "Summer 2027 Research Assistant – Novel Hematological Cancer Drug Research",
+      "location": "US - Cambridge Kendall SQ - MA",
+      "state": "MA",
+      "category": "boston",
+      "pay": "",
+      "notes": "",
+      "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---Novel-Hematological-Cancer-Drug-Research_R-266229",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R-266229",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
       "missed_runs": 0
     }
   ]
