@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-21",
+  "last_checked": "2026-12-22",
   "categories": {
     "fit": "Strongest fit (in vitro and microfluidics)",
     "boston": "Boston area wet lab and R&D",
@@ -246,7 +246,7 @@
       "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/Intern--CMC-Development--Summer-2027-_R19683",
       "status": "open",
       "deadline": "",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "undergrad": "stated",
       "source": "manual",
@@ -511,7 +511,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "REQ-31305"
     },
@@ -568,7 +568,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "REQ-30725"
     },
@@ -626,7 +626,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "Toronto - Canada"
     },
@@ -664,7 +664,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "Laval - Canada"
     },
@@ -1562,7 +1562,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R1608752"
     },
@@ -1600,7 +1600,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R1608948"
     },
@@ -1639,7 +1639,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R1608941"
     },
@@ -1873,7 +1873,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-17",
-      "missed_runs": 0,
+      "missed_runs": 1,
       "req_id": "R-259640"
     },
     {
@@ -1891,7 +1891,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R-254515"
     },
@@ -1910,7 +1910,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R-260144"
     },
@@ -1924,14 +1924,15 @@
       "pay": "",
       "notes": "",
       "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---R-D-Knowledge-Management--Summer-2027-_R-259905",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-08",
-      "missed_runs": 1,
-      "req_id": "R-259905"
+      "missed_runs": 2,
+      "req_id": "R-259905",
+      "closed_on": "2026-12-22"
     },
     {
       "id": "amgen-r-259964",
@@ -1943,14 +1944,15 @@
       "pay": "",
       "notes": "",
       "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---R-D-Execution--Operations---Strategy--Summer-2027-_R-259964",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-15",
-      "missed_runs": 1,
-      "req_id": "R-259964"
+      "missed_runs": 2,
+      "req_id": "R-259964",
+      "closed_on": "2026-12-22"
     },
     {
       "id": "amgen-r-261779",
@@ -1967,7 +1969,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R-261779"
     },
@@ -1986,7 +1988,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R-260924"
     },
@@ -2005,7 +2007,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R-261940"
     },
@@ -2024,7 +2026,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R-261663"
     },
@@ -2043,8 +2045,8 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-08",
-      "missed_runs": 1,
+      "last_seen": "2026-12-22",
+      "missed_runs": 0,
       "req_id": "R-259434"
     },
     {
@@ -2081,7 +2083,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "202611-129678"
     },
@@ -2428,7 +2430,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R53314"
     },
@@ -2447,7 +2449,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R53313"
     },
@@ -2466,7 +2468,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R53312"
     },
@@ -2485,7 +2487,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R53311"
     },
@@ -2504,7 +2506,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R53310"
     },
@@ -2542,7 +2544,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R53282"
     },
@@ -2694,7 +2696,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R53155"
     },
@@ -2713,7 +2715,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R53154"
     },
@@ -2732,7 +2734,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R53151"
     },
@@ -2751,7 +2753,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R50984"
     },
@@ -2770,7 +2772,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R50983"
     },
@@ -2789,7 +2791,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R50981"
     },
@@ -2808,7 +2810,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R50961"
     },
@@ -2827,7 +2829,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R53158"
     },
@@ -2846,7 +2848,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R53150"
     },
@@ -2865,7 +2867,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R53093"
     },
@@ -2884,7 +2886,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51821"
     },
@@ -2903,7 +2905,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R52018"
     },
@@ -2922,7 +2924,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51831"
     },
@@ -2941,7 +2943,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R52600"
     },
@@ -2960,7 +2962,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R52575"
     },
@@ -2979,7 +2981,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R52576"
     },
@@ -2998,7 +3000,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51830"
     },
@@ -3017,7 +3019,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51828"
     },
@@ -3036,7 +3038,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51827"
     },
@@ -3055,7 +3057,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R52568"
     },
@@ -3074,7 +3076,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R52574"
     },
@@ -3093,7 +3095,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51825"
     },
@@ -3112,7 +3114,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51822"
     },
@@ -3131,7 +3133,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R52567"
     },
@@ -3150,7 +3152,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R52564"
     },
@@ -3169,7 +3171,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R52565"
     },
@@ -3188,7 +3190,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R52563"
     },
@@ -3207,7 +3209,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R52561"
     },
@@ -3226,7 +3228,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51819"
     },
@@ -3245,7 +3247,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R52560"
     },
@@ -3264,7 +3266,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51817"
     },
@@ -3283,7 +3285,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R52558"
     },
@@ -3302,7 +3304,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R52559"
     },
@@ -3321,7 +3323,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51814"
     },
@@ -3340,7 +3342,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R52557"
     },
@@ -3359,7 +3361,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51813"
     },
@@ -3378,7 +3380,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R52556"
     },
@@ -3397,7 +3399,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R52555"
     },
@@ -3416,7 +3418,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51812"
     },
@@ -3435,7 +3437,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R52554"
     },
@@ -3454,7 +3456,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R52553"
     },
@@ -3473,7 +3475,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R52550"
     },
@@ -3492,7 +3494,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51088"
     },
@@ -3511,7 +3513,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51086"
     },
@@ -3530,7 +3532,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51037"
     },
@@ -3549,7 +3551,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51076"
     },
@@ -3568,7 +3570,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51083"
     },
@@ -3587,7 +3589,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51082"
     },
@@ -3606,7 +3608,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51036"
     },
@@ -3625,7 +3627,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51035"
     },
@@ -3644,7 +3646,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51073"
     },
@@ -3663,7 +3665,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51034"
     },
@@ -3682,7 +3684,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51033"
     },
@@ -3701,7 +3703,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51032"
     },
@@ -3720,7 +3722,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51031"
     },
@@ -3739,7 +3741,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51030"
     },
@@ -3758,7 +3760,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51028"
     },
@@ -3777,7 +3779,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51023"
     },
@@ -3796,7 +3798,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R51018"
     },
@@ -3815,7 +3817,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R50944"
     },
@@ -3829,14 +3831,15 @@
       "pay": "",
       "notes": "",
       "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Portage-Michigan/Product-Interaction-Design-Intern---Portage--MI_R572833",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-15",
-      "missed_runs": 1,
-      "req_id": "R572833"
+      "missed_runs": 2,
+      "req_id": "R572833",
+      "closed_on": "2026-12-22"
     },
     {
       "id": "medtronic-r78501",
@@ -3853,8 +3856,8 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-18",
-      "missed_runs": 1,
+      "last_seen": "2026-12-22",
+      "missed_runs": 0,
       "req_id": "R78501"
     },
     {
@@ -3872,7 +3875,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R77958"
     },
@@ -3891,7 +3894,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R80087"
     },
@@ -3910,7 +3913,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R82563"
     },
@@ -3929,7 +3932,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R82565"
     },
@@ -3948,7 +3951,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R82759"
     },
@@ -3987,7 +3990,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R70695"
     },
@@ -4026,7 +4029,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R71339"
     },
@@ -4065,7 +4068,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "31159432"
     },
@@ -4084,7 +4087,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "31159714"
     },
@@ -4123,7 +4126,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "31162235"
     },
@@ -4142,7 +4145,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "31165574"
     },
@@ -4180,7 +4183,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R1317692"
     },
@@ -4199,7 +4202,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R1322655"
     },
@@ -4218,7 +4221,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R1318977"
     },
@@ -4237,7 +4240,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R1319127"
     },
@@ -4256,7 +4259,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R1319197"
     },
@@ -4295,7 +4298,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "R1316413"
     },
@@ -4333,7 +4336,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0,
       "req_id": "Cambridge, Massachusetts"
     },
@@ -4353,7 +4356,7 @@
       "req_id": "REQ-31400",
       "undergrad": "stated",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -4887,7 +4890,7 @@
       "req_id": "31169176",
       "undergrad": "stated",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -4906,7 +4909,7 @@
       "req_id": "31169173",
       "undergrad": "not stated",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -4925,7 +4928,7 @@
       "req_id": "31169163",
       "undergrad": "stated",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -4944,7 +4947,7 @@
       "req_id": "REQ-31411",
       "undergrad": "not stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -4963,7 +4966,7 @@
       "req_id": "REQ-31414",
       "undergrad": "stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -4982,7 +4985,7 @@
       "req_id": "REQ-31412",
       "undergrad": "not stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -5166,14 +5169,15 @@
       "pay": "",
       "notes": "",
       "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Selzach-Switzerland/Project-Engineering-Intern--m-w-d-_R579107",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R579107",
       "undergrad": "not stated",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-16",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-22"
     },
     {
       "id": "danaher-r1321351",
@@ -5191,7 +5195,7 @@
       "req_id": "R1321351",
       "undergrad": "stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -5267,7 +5271,7 @@
       "req_id": "31169172",
       "undergrad": "not stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -5286,7 +5290,7 @@
       "req_id": "31169174",
       "undergrad": "not stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -5319,14 +5323,15 @@
       "pay": "",
       "notes": "",
       "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Selzach-Switzerland/Applications-Engineering-Intern_R579108",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R579108",
       "undergrad": "not stated",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-16",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-22"
     },
     {
       "id": "amgen-r-263375",
@@ -5338,14 +5343,15 @@
       "pay": "",
       "notes": "",
       "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---R-D-Business-Insights---Performance--Summer-2027-_R-263375",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R-263375",
       "undergrad": "stated",
       "first_seen": "2026-12-08",
       "last_seen": "2026-12-15",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-22"
     },
     {
       "id": "amgen-r-261851",
@@ -5363,7 +5369,7 @@
       "req_id": "R-261851",
       "undergrad": "stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -5439,7 +5445,7 @@
       "req_id": "REQ-31415",
       "undergrad": "stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -5477,7 +5483,7 @@
       "req_id": "REQ-31404",
       "undergrad": "stated",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -5516,7 +5522,7 @@
       "req_id": "31163482",
       "undergrad": "stated",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -5535,7 +5541,7 @@
       "req_id": "31168853",
       "undergrad": "not stated",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -5630,7 +5636,7 @@
       "req_id": "REQ-30419",
       "undergrad": "not stated",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -5745,7 +5751,7 @@
       "req_id": "31168116",
       "undergrad": "not stated",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -5764,7 +5770,7 @@
       "req_id": "31169596",
       "undergrad": "not stated",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -5783,7 +5789,7 @@
       "req_id": "31168429",
       "undergrad": "not stated",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -5802,7 +5808,7 @@
       "req_id": "31169588",
       "undergrad": "not stated",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -5878,7 +5884,7 @@
       "req_id": "R53755",
       "undergrad": "stated",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -5917,7 +5923,7 @@
       "req_id": "31169678",
       "undergrad": "not stated",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -5936,7 +5942,7 @@
       "req_id": "R-254609",
       "undergrad": "stated",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -5956,7 +5962,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-20",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "amgen-r-263805",
@@ -5974,7 +5980,7 @@
       "req_id": "R-263805",
       "undergrad": "stated",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -6335,7 +6341,7 @@
       "req_id": "202612-131178",
       "undergrad": "unchecked",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -6354,7 +6360,7 @@
       "req_id": "202612-131156",
       "undergrad": "unchecked",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -6430,7 +6436,7 @@
       "req_id": "R430680",
       "undergrad": "stated",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -6526,7 +6532,7 @@
       "req_id": "R83202",
       "undergrad": "not stated",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -6539,14 +6545,15 @@
       "pay": "",
       "notes": "",
       "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Madrid-Madrid-Spain/Pasante--Graduado--no-tcn-_R83398-1",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R83398",
       "undergrad": "not stated",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-16",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-22"
     },
     {
       "id": "medtronic-r82878",
@@ -6564,7 +6571,7 @@
       "req_id": "R82878",
       "undergrad": "not stated",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -6614,14 +6621,14 @@
       "category": "industry",
       "pay": "",
       "notes": "",
-      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Translation---AI-for-Biology-Translation--AIBT-_202612-131456",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Biology---Translation--AIBT-_202612-130999",
       "status": "open",
       "deadline": "",
       "source": "scraper",
       "req_id": "202612-130835",
       "undergrad": "unchecked",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -6811,7 +6818,7 @@
       "req_id": "R1609598",
       "undergrad": "stated",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -6868,7 +6875,7 @@
       "req_id": "R83901",
       "undergrad": "stated",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -6906,7 +6913,7 @@
       "req_id": "202612-131322",
       "undergrad": "not stated",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -6944,7 +6951,7 @@
       "req_id": "202612-131520",
       "undergrad": "stated",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7001,7 +7008,7 @@
       "req_id": "202612-132323",
       "undergrad": "unchecked",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7039,7 +7046,7 @@
       "req_id": "202612-131183",
       "undergrad": "unchecked",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7058,7 +7065,7 @@
       "req_id": "202612-131970",
       "undergrad": "unchecked",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7077,7 +7084,7 @@
       "req_id": "202612-131852",
       "undergrad": "unchecked",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7191,7 +7198,7 @@
       "req_id": "R579021",
       "undergrad": "stated",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7248,7 +7255,7 @@
       "req_id": "REQ-32000",
       "undergrad": "not stated",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7267,7 +7274,7 @@
       "req_id": "REQ-32002",
       "undergrad": "not stated",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7438,7 +7445,7 @@
       "req_id": "202612-131531",
       "undergrad": "unchecked",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7457,7 +7464,7 @@
       "req_id": "202612-132043",
       "undergrad": "unchecked",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7476,7 +7483,7 @@
       "req_id": "202612-131328",
       "undergrad": "unchecked",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7495,7 +7502,7 @@
       "req_id": "R431524",
       "undergrad": "stated",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7514,7 +7521,7 @@
       "req_id": "R431528",
       "undergrad": "stated",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7533,7 +7540,7 @@
       "req_id": "REQ-31401",
       "undergrad": "stated",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7685,7 +7692,7 @@
       "req_id": "R84096",
       "undergrad": "stated",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7704,7 +7711,7 @@
       "req_id": "REQ-31410",
       "undergrad": "not stated",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7742,7 +7749,7 @@
       "req_id": "202612-132329",
       "undergrad": "unchecked",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7761,7 +7768,7 @@
       "req_id": "202612-132040",
       "undergrad": "unchecked",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7780,7 +7787,7 @@
       "req_id": "31168425",
       "undergrad": "not stated",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7799,7 +7806,7 @@
       "req_id": "R412941",
       "undergrad": "not stated",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7818,7 +7825,7 @@
       "req_id": "REQ-31417",
       "undergrad": "stated",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7837,7 +7844,7 @@
       "req_id": "R1609738",
       "undergrad": "stated",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7856,7 +7863,7 @@
       "req_id": "202612-132472",
       "undergrad": "stated",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7875,7 +7882,7 @@
       "req_id": "202612-131860",
       "undergrad": "unchecked",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7894,7 +7901,7 @@
       "req_id": "R1609713",
       "undergrad": "stated",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7913,7 +7920,7 @@
       "req_id": "REQ-31430",
       "undergrad": "stated",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7932,7 +7939,7 @@
       "req_id": "REQ-32003",
       "undergrad": "stated",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7951,7 +7958,7 @@
       "req_id": "R1609741",
       "undergrad": "stated",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7970,7 +7977,7 @@
       "req_id": "202611-130281",
       "undergrad": "unchecked",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -7989,7 +7996,7 @@
       "req_id": "202612-132013",
       "undergrad": "unchecked",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -8008,7 +8015,7 @@
       "req_id": "202612-131329",
       "undergrad": "unchecked",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -8027,7 +8034,7 @@
       "req_id": "202612-132330",
       "undergrad": "unchecked",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -8084,7 +8091,7 @@
       "req_id": "R-263617",
       "undergrad": "stated",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -8103,7 +8110,7 @@
       "req_id": "R-265223",
       "undergrad": "stated",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -8141,7 +8148,7 @@
       "req_id": "202612-132769",
       "undergrad": "unchecked",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -8160,7 +8167,7 @@
       "req_id": "202612-132642",
       "undergrad": "unchecked",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -8179,7 +8186,7 @@
       "req_id": "202612-132454",
       "undergrad": "unchecked",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -8198,7 +8205,7 @@
       "req_id": "202612-131333",
       "undergrad": "unchecked",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -8217,7 +8224,7 @@
       "req_id": "202611-130351",
       "undergrad": "unchecked",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -8236,7 +8243,7 @@
       "req_id": "202612-132649",
       "undergrad": "unchecked",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     },
     {
@@ -8332,6 +8339,101 @@
       "undergrad": "unchecked",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-21",
+      "missed_runs": 0
+    },
+    {
+      "id": "amgen-r-265061",
+      "company": "Amgen",
+      "role": "Undergrad Intern – Office of the Chief Medical Office (Summer 2027)",
+      "location": "United States - Remote",
+      "state": "",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---Office-of-the-Chief-Medical-Office--Summer-2027-_R-265061",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R-265061",
+      "undergrad": "stated",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "missed_runs": 0
+    },
+    {
+      "id": "genentech-202612-132140",
+      "company": "Genentech",
+      "role": "2027 Summer Intern - BioAnalytical Sciences / RBIO Project Management & AI Operations",
+      "location": "South San Francisco",
+      "state": "CA",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202612-132140",
+      "undergrad": "stated",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "missed_runs": 0
+    },
+    {
+      "id": "genentech-202612-132784",
+      "company": "Genentech",
+      "role": "2027 Summer Intern - Center for Advanced Light Microscopy, Research Pathology",
+      "location": "South San Francisco",
+      "state": "CA",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Center-for-Advanced-Light-Microscopy--Research-Pathology_202612-132784",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202612-132784",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "missed_runs": 0
+    },
+    {
+      "id": "genentech-202611-130737",
+      "company": "Genentech",
+      "role": "2027 Summer Intern - Synthesis Molecule Pharmaceutics",
+      "location": "South San Francisco",
+      "state": "CA",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Synthesis-Molecule-Pharmaceutics-Summer-Intern_202611-130737",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202611-130737",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "missed_runs": 0
+    },
+    {
+      "id": "genentech-202612-132489",
+      "company": "Genentech",
+      "role": "2027 Summer Intern – Genome Engineering and Functional Genomics, Animal Genetic Technologies",
+      "location": "South San Francisco",
+      "state": "CA",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Genome-Engineering-and-Functional-Genomics--Animal-Genetic-Technologies_202612-132489",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202612-132489",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
       "missed_runs": 0
     }
   ]
