@@ -4,7 +4,7 @@ A curated, filterable list of Summer 2027 internships and research programs open
 
 **[Open the interactive tracker](https://augustinevu.github.io/summer-2027-biotech-internships/)** — filter, search, and mark each role as saved, applied, interviewing, and so on. Your statuses are stored in your own browser, not in this repo.
 
-**413 open roles**, 75 in Massachusetts, **38 new this week**. Last checked 2026-12-26.
+**413 open roles**, 75 in Massachusetts, **35 new this week**. Last checked 2026-12-27.
 
 > Postings close quickly. Always confirm a role is still live on the company's own careers page before applying. Some links point to an aggregator or guide page where a direct posting link wasn't available.
 
@@ -238,10 +238,7 @@ A curated, filterable list of Summer 2027 internships and research programs open
 
 | Company | Role | Location | Pay | Status | Deadline | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Amgen** | 🆕 [Undergrad Intern – Regulatory Science Automation Associate (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---Regulatory-Science-Automation-Associate--Summer-2027-_R-263617) | United States - Remote |   | Open |   |   |
-| **Amgen** | 🆕 [Undergrad Intern - Operations - Global Supply Chain - Remote (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---Operations---Global-Supply-Chain---Remote--Summer-2027-_R-265223) | United States - Remote |   | Open |   |   |
 | **Amgen** | 🆕 [Undergrad Intern – Office of the Chief Medical Office (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---Office-of-the-Chief-Medical-Office--Summer-2027-_R-265061) | United States - Remote |   | Open |   |   |
-| **AstraZeneca** | 🆕 [Analytical Bioinformatic Intern](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Analytical-Bioinformatic-Intern_R-266969) | US - Gaithersburg - MD |   | Open |   |   |
 | **AstraZeneca** | 🆕 [Customer Engagement Intern](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Wilmington---DE/Customer-Engagement-Intern_R-266417) | US - Wilmington - DE |   | Open |   |   |
 | **Genentech** | 🆕 [2027 Summer Intern - Functional Genomics](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics_202612-132769) | South San Francisco |   | Open |   |   |
 | **Genentech** | 🆕 [2027 Summer Intern - AI Foundational Research (AIBT, DELTA)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Foundational-Research--AIBT--DELTA-_202612-132642-1) | South San Francisco |   | Open |   |   |
@@ -283,6 +280,8 @@ A curated, filterable list of Summer 2027 internships and research programs open
 | **Amgen** | [Undergrad Intern – CPSO AI-Enabled Staff Allocation (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---CPSO-AI-Enabled-Staff-Allocation--Summer-2027-_R-261851) | United States - Remote |   | Open |   |   |
 | **Amgen** | [Undergrad Intern - Operations - New Albany, OH (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---Ohio---New-Albany/Undergrad-Intern---Operations---New-Albany--OH--Summer-2027-_R-254609) | US - Ohio - New Albany |   | Open |   |   |
 | **Amgen** | [Undergrad Intern – Inclusive Global Health and Impact (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---Thousand-Oaks/Undergrad-Intern---Inclusive-Global-Health-and-Impact--Summer-2027-_R-263805) | US - California - Thousand Oaks |   | Open |   |   |
+| **Amgen** | [Undergrad Intern – Regulatory Science Automation Associate (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---Regulatory-Science-Automation-Associate--Summer-2027-_R-263617) | United States - Remote |   | Open |   |   |
+| **Amgen** | [Undergrad Intern - Operations - Global Supply Chain - Remote (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Undergrad-Intern---Operations---Global-Supply-Chain---Remote--Summer-2027-_R-265223) | United States - Remote |   | Open |   |   |
 | **AstraZeneca** | [Summer 2027 Protein Characterization Intern](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---New-Haven---CT/Summer-2027-Protein-Characterization-Intern_R-264774) | US - New Haven - CT |   | Open |   |   |
 | **AstraZeneca** | [Portfolio, Capacity & AI-Enabled Business Operations Intern](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Portfolio--Capacity---AI-Enabled-Business-Operations-Intern_R-264635) | US - Gaithersburg - MD |   | Open |   |   |
 | **AstraZeneca** | [U.S. Policy & Political Affairs Intern](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Washington---DC/US-Policy---Political-Affairs-Intern_R-264633) | US - Washington - DC |   | Open |   |   |
@@ -303,6 +302,7 @@ A curated, filterable list of Summer 2027 internships and research programs open
 | **AstraZeneca** | [Process Development AI & Data Science Engineering Intern](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US--Santa-Monica-Colorado-Avenue--CA/Process-Development-AI---Data-Science-Engineering-Intern_R-266331) | US – Santa Monica Colorado Avenue – CA |   | Open |   |   |
 | **AstraZeneca** | [Biologics Engineering Intern – Multispecific Antibody Design and Characterization](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biologics-Engineering-Intern---Multispecific-Antibody-Design-and-Characterization_R-266439) | US - Gaithersburg - MD |   | Open |   |   |
 | **AstraZeneca** | [Contract Operations Summer Intern](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Wilmington---DE/Contract-Operations-Summer-Intern_R-266226) | US - Wilmington - DE |   | Open |   |   |
+| **AstraZeneca** | [Analytical Bioinformatic Intern](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Analytical-Bioinformatic-Intern_R-266969) | US - Gaithersburg - MD |   | Open |   |   |
 | **Biogen** | [Intern, Real World Data Analytics](https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Intern--Real-World-Data-Analytics_REQ24750) | Remote, USA |   | Open |   |   |
 | **Bristol Myers Squibb** | [Undergraduate Summer Intern, Discovery Biotherapeutics (Phage Display)](https://www.internships.com/browse/biotech) | Brisbane, CA | $24 to $30/hr | Open | 2026-12-31 |   |
 | **Bristol Myers Squibb** | [Technology Rotational Development Program Intern-Summer 2027](https://bristolmyerssquibb.wd5.myworkdayjobs.com/BMS/job/Princeton---NJ---US/Technology-Rotational-Development-Program-Intern-Summer-2027_R1608752) | Princeton - NJ - US |   | Open |   |   |
