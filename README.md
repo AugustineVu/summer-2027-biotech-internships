@@ -4,7 +4,7 @@ A curated, filterable list of Summer 2027 internships and research programs open
 
 **[Open the interactive tracker](https://augustinevu.github.io/summer-2027-biotech-internships/)** — filter, search, and mark each role as saved, applied, interviewing, and so on. Your statuses are stored in your own browser, not in this repo.
 
-**382 open roles**, 63 in Massachusetts, **22 new this week**. Last checked 2026-12-28.
+**384 open roles**, 63 in Massachusetts, **24 new this week**. Last checked 2026-12-29.
 
 > Postings close quickly. Always confirm a role is still live on the company's own careers page before applying. Some links point to an aggregator or guide page where a direct posting link wasn't available.
 
@@ -144,7 +144,9 @@ A curated, filterable list of Summer 2027 internships and research programs open
 
 | Company | Role | Location | Pay | Status | Deadline | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
+| **Abbott** | 🆕 [Finance Internship](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Ireland---Dublin/Finance-Internship_31170782) | Ireland - Dublin |   | Open |   |   |
 | **AstraZeneca** | 🆕 [Summer 2027 Device / Packaging Lab Intern](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Durham---NC/Summer-2027-Device---Packaging-Lab-Intern_R-267255) | US - Durham - NC |   | Open |   |   |
+| **Stryker** | 🆕 [Stryker Singapore Internship Program 2027](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Singapore-Singapore/Stryker-Singapore-Internship-Program-2027_R580920-1) | Singapore, Singapore |   | Open |   |   |
 | **Abbott** | [2027 IT Intern](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Illinois---Waukegan/XMLNAME-2027-IT-Intern_31159432) | United States - Illinois - Waukegan |   | Open |   |   |
 | **Abbott** | [INTERNS 2027-I](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Colombia---Bogota/INTERNS-2027-I_31159714) | Colombia - Bogota |   | Open |   |   |
 | **Abbott** | [2027 IT Cancer Diagnostics Intern](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States--Madison--1-Exact-Lane/XMLNAME-2027-IT-Cancer-Diagnostics-Intern_31162235) | United States > Madison : 1 Exact Lane |   | Open |   |   |
