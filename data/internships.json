@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-27",
+  "last_checked": "2026-12-28",
   "categories": {
     "fit": "Strongest fit (in vitro and microfluidics)",
     "boston": "Boston area wet lab and R&D",
@@ -246,7 +246,7 @@
       "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Norwood-Massachusetts/Intern--CMC-Development--Summer-2027-_R19683",
       "status": "open",
       "deadline": "",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "undergrad": "stated",
       "source": "manual",
@@ -511,7 +511,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "REQ-31305"
     },
@@ -568,7 +568,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "REQ-30725"
     },
@@ -626,7 +626,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "Toronto - Canada"
     },
@@ -664,7 +664,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "Laval - Canada"
     },
@@ -678,14 +678,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/sterbro/Medical-Affairs-Intern---Neurology_R2876443",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-05",
-      "missed_runs": 1,
-      "req_id": "R2876443"
+      "missed_runs": 2,
+      "req_id": "R2876443",
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2880892",
@@ -697,14 +698,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Brussels/Pension-Advisory-Intern---Investment-Controlling-and-Risk-Management_R2880892",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-05",
-      "missed_runs": 1,
-      "req_id": "R2880892"
+      "missed_runs": 2,
+      "req_id": "R2880892",
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2880080",
@@ -716,14 +718,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gentilly/internship-6-months-integrated-facility-management_R2880080",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-15",
-      "missed_runs": 1,
-      "req_id": "R2880080"
+      "missed_runs": 2,
+      "req_id": "R2880080",
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2880823",
@@ -735,14 +738,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Amsterdam/Business-Transformation-Intern_R2880823-1",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-05",
-      "missed_runs": 1,
-      "req_id": "R2880823"
+      "missed_runs": 2,
+      "req_id": "R2880823",
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2874752",
@@ -759,7 +763,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R2874752"
     },
@@ -773,13 +777,14 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Intern-Analytical-Development-Framingham-MA_R2866388",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2873094",
@@ -791,13 +796,14 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern---FFIP-Business-Systems-Swiftwater--PA--Frozen-_R2873094",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2865668",
@@ -809,13 +815,14 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Intern-NCES-statistician-expert-in-AI-Cambridge-MA_R2865668",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2880422",
@@ -827,13 +834,14 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gent/Data-Visualization---Process-Tooling-Intern_R2880422",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2866056",
@@ -845,13 +853,14 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Purification-Process-Development--Framingham--MA_R2866054",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2879927",
@@ -863,13 +872,14 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Amsterdam/Market-Access-Intern---Health-Economics---Policy-Research_R2879927",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2880245",
@@ -881,13 +891,14 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/sterbro/Neurology-Marketing-Intern_R2880245",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2879926",
@@ -904,7 +915,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R2879926"
     },
@@ -918,13 +929,14 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Morristown-NJ/XMLNAME-2027-Summer-Intern-EGDS-Morristown-NJ_R2870002",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2871000",
@@ -941,7 +953,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R2871000"
     },
@@ -955,13 +967,14 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-Op-HSE-Process-Excellence-Framingham-MA_R2865360",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2866225",
@@ -973,13 +986,14 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Co-op-HSE-Health-Safety-Environment-Swiftwater-PA_R2866225",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2871180",
@@ -991,13 +1005,14 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Waltham-MA/XMLNAME-2027-Summer-Internship-Opportunities--Waltham--MA_R2871180",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2871001",
@@ -1014,7 +1029,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R2871001"
     },
@@ -1033,7 +1048,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R2871175"
     },
@@ -1052,7 +1067,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R2871171"
     },
@@ -1066,13 +1081,14 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Waltham-MA/XMLNAME-2027-Summer-Co-Op-Opportunities--Waltham--MA_R2871176",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
       "last_seen": "2026-12-01",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2871172",
@@ -1089,7 +1105,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R2871172"
     },
@@ -1108,7 +1124,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R2871306"
     },
@@ -1127,7 +1143,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R2871289"
     },
@@ -1164,7 +1180,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R-264650"
     },
@@ -1892,7 +1908,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R-254515"
     },
@@ -1911,7 +1927,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R-260144"
     },
@@ -1970,7 +1986,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R-261779"
     },
@@ -1989,7 +2005,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R-260924"
     },
@@ -2008,7 +2024,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R-261940"
     },
@@ -2027,7 +2043,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R-261663"
     },
@@ -2046,7 +2062,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R-259434"
     },
@@ -2084,7 +2100,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "202611-129678"
     },
@@ -2433,7 +2449,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R53314"
     },
@@ -2452,7 +2468,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R53313"
     },
@@ -2471,7 +2487,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R53312"
     },
@@ -2490,7 +2506,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R53311"
     },
@@ -2509,7 +2525,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R53310"
     },
@@ -2547,7 +2563,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R53282"
     },
@@ -2699,7 +2715,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R53155"
     },
@@ -2718,7 +2734,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R53154"
     },
@@ -2737,7 +2753,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R53151"
     },
@@ -2851,7 +2867,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R53150"
     },
@@ -2870,7 +2886,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R53093"
     },
@@ -2889,7 +2905,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R51821"
     },
@@ -2908,7 +2924,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R52018"
     },
@@ -2927,7 +2943,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R51831"
     },
@@ -2946,7 +2962,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R52600"
     },
@@ -2965,7 +2981,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R52575"
     },
@@ -2984,7 +3000,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R52576"
     },
@@ -3003,7 +3019,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R51830"
     },
@@ -3022,7 +3038,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R51828"
     },
@@ -3041,7 +3057,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R51827"
     },
@@ -3060,7 +3076,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R52568"
     },
@@ -3079,7 +3095,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R52574"
     },
@@ -3098,7 +3114,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R51825"
     },
@@ -3117,7 +3133,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R51822"
     },
@@ -3136,7 +3152,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R52567"
     },
@@ -3155,7 +3171,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R52564"
     },
@@ -3174,7 +3190,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R52565"
     },
@@ -3193,7 +3209,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R52563"
     },
@@ -3212,7 +3228,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R52561"
     },
@@ -3231,7 +3247,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R51819"
     },
@@ -3250,7 +3266,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R52560"
     },
@@ -3269,7 +3285,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R51817"
     },
@@ -3288,7 +3304,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R52558"
     },
@@ -3307,7 +3323,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R52559"
     },
@@ -3326,7 +3342,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R51814"
     },
@@ -3345,7 +3361,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R52557"
     },
@@ -3364,7 +3380,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R51813"
     },
@@ -3383,7 +3399,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R52556"
     },
@@ -3859,7 +3875,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R78501"
     },
@@ -3954,7 +3970,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R82759"
     },
@@ -4071,7 +4087,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "31159432"
     },
@@ -4090,7 +4106,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "31159714"
     },
@@ -4129,7 +4145,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "31162235"
     },
@@ -4148,7 +4164,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "31165574"
     },
@@ -4186,7 +4202,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R1317692"
     },
@@ -4205,7 +4221,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R1322655"
     },
@@ -4224,7 +4240,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R1318977"
     },
@@ -4243,7 +4259,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R1319127"
     },
@@ -4262,7 +4278,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R1319197"
     },
@@ -4301,7 +4317,7 @@
       "source": "scraper",
       "undergrad": "not stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "R1316413"
     },
@@ -4320,7 +4336,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "REQ24427"
     },
@@ -4339,7 +4355,7 @@
       "source": "scraper",
       "undergrad": "stated",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0,
       "req_id": "Cambridge, Massachusetts"
     },
@@ -4359,7 +4375,7 @@
       "req_id": "REQ-31400",
       "undergrad": "stated",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -4398,7 +4414,7 @@
       "req_id": "R2881300",
       "undergrad": "not stated",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -4411,14 +4427,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gentilly/internship-2-months-economic-and-geopolitical-analysis_R2881450",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R2881450",
       "undergrad": "not stated",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2881474",
@@ -4430,14 +4447,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gentilly/internship-6-months-economic-and-geopolitical-analysis_R2881474",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R2881474",
       "undergrad": "not stated",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2865057",
@@ -4449,14 +4467,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Analytical-Sciences-Swiftwater-PA_R2865056",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R2865057",
       "undergrad": "stated",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2879529",
@@ -4468,14 +4487,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Amsterdam/Medical-Affairs-Intern---Immunology_R2879529",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R2879529",
       "undergrad": "not stated",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-15",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2866256",
@@ -4487,14 +4507,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Co-op-IVB-Structural-Biology-Cambridge-MA_R2866256",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R2866256",
       "undergrad": "unchecked",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2865055",
@@ -4513,7 +4534,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-17",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "sanofi-r2866242",
@@ -4525,14 +4546,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Smart-Factory-Swiftwater-PA_R2866242",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R2866242",
       "undergrad": "unchecked",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2865689",
@@ -4544,14 +4566,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Summer-Co-op-Analytical-Chemistry-XRF-Cambridge_R2865689",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R2865689",
       "undergrad": "unchecked",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2861865",
@@ -4563,14 +4586,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R2861865",
       "undergrad": "unchecked",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2865537",
@@ -4582,14 +4606,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-DS-Manufacturing-Swiftwater-PA_R2865200",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R2865537",
       "undergrad": "unchecked",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2871183",
@@ -4608,7 +4633,7 @@
       "undergrad": "unchecked",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-27",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "astrazeneca-r-265629",
@@ -4894,7 +4919,7 @@
       "req_id": "31169176",
       "undergrad": "stated",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -4913,7 +4938,7 @@
       "req_id": "31169173",
       "undergrad": "not stated",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -4932,7 +4957,7 @@
       "req_id": "31169163",
       "undergrad": "stated",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -4951,7 +4976,7 @@
       "req_id": "REQ-31411",
       "undergrad": "not stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -4970,7 +4995,7 @@
       "req_id": "REQ-31414",
       "undergrad": "stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -4989,7 +5014,7 @@
       "req_id": "REQ-31412",
       "undergrad": "not stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -5199,7 +5224,7 @@
       "req_id": "R1321351",
       "undergrad": "stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -5237,7 +5262,7 @@
       "req_id": "R-265854",
       "undergrad": "stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -5256,7 +5281,7 @@
       "req_id": "R-265852",
       "undergrad": "stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -5275,7 +5300,7 @@
       "req_id": "31169172",
       "undergrad": "not stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -5294,7 +5319,7 @@
       "req_id": "31169174",
       "undergrad": "not stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -5373,7 +5398,7 @@
       "req_id": "R-261851",
       "undergrad": "stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -5452,7 +5477,7 @@
       "req_id": "REQ-31415",
       "undergrad": "stated",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -5490,7 +5515,7 @@
       "req_id": "REQ-31404",
       "undergrad": "stated",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -5529,7 +5554,7 @@
       "req_id": "31163482",
       "undergrad": "stated",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -5548,7 +5573,7 @@
       "req_id": "31168853",
       "undergrad": "not stated",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -5643,7 +5668,7 @@
       "req_id": "REQ-30419",
       "undergrad": "not stated",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -5759,7 +5784,7 @@
       "req_id": "31168116",
       "undergrad": "not stated",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -5778,7 +5803,7 @@
       "req_id": "31169596",
       "undergrad": "not stated",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -5797,7 +5822,7 @@
       "req_id": "31168429",
       "undergrad": "not stated",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -5816,7 +5841,7 @@
       "req_id": "31169588",
       "undergrad": "not stated",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -5892,7 +5917,7 @@
       "req_id": "R53755",
       "undergrad": "stated",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -5931,7 +5956,7 @@
       "req_id": "31169678",
       "undergrad": "not stated",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -5950,7 +5975,7 @@
       "req_id": "R-254609",
       "undergrad": "stated",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -5989,7 +6014,7 @@
       "req_id": "R-263805",
       "undergrad": "stated",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -6008,7 +6033,7 @@
       "req_id": "R2864640",
       "undergrad": "not stated",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -6028,7 +6053,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-18",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "sanofi-r2863438",
@@ -6040,14 +6065,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Waltham-MA/XMLNAME-2027-Summer-Intern-Virology-Platform-Waltham-MA_R2863438",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R2863438",
       "undergrad": "unchecked",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-13",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2865142",
@@ -6059,14 +6085,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Co-op-Analytical-Sciences-Swiftwater-PA_R2865140",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R2865142",
       "undergrad": "stated",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-15",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2851646",
@@ -6078,14 +6105,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Co-op-Operational-Excellence-Digital-Analytics--Framingham--MA_R2851646-1",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R2851646",
       "undergrad": "unchecked",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-15",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2865474",
@@ -6097,14 +6125,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Vaccines-Supply-Chain-Swiftwater-PA_R2865474",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R2865474",
       "undergrad": "stated",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-13",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2866252",
@@ -6116,14 +6145,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Intern-Analytical-Development-Bioassay-and-Impurities-Framingham-MA_R2866252",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R2866252",
       "undergrad": "unchecked",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-13",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2865706",
@@ -6135,14 +6165,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-US-Coop-Analytical-Chemistry-AI-in-NMR-Cambridge_R2865706",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R2865706",
       "undergrad": "unchecked",
       "first_seen": "2026-12-12",
       "last_seen": "2026-12-13",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "genentech-202612-131185",
@@ -6541,7 +6572,7 @@
       "req_id": "R83202",
       "undergrad": "not stated",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -6600,7 +6631,7 @@
       "undergrad": "unchecked",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-24",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "sanofi-r2865357",
@@ -6619,7 +6650,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-19",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "genentech-202612-130835",
@@ -6630,14 +6661,14 @@
       "category": "industry",
       "pay": "",
       "notes": "",
-      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Clinical-Translation---AI-for-Biology-Translation--AIBT-_202612-131456",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---AI-Biology---Translation--AIBT-_202612-130835-1",
       "status": "open",
       "deadline": "",
       "source": "scraper",
       "req_id": "202612-130835",
       "undergrad": "unchecked",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -6771,7 +6802,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-18",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "sanofi-r2882681",
@@ -6783,14 +6814,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Marcy-lEtoile/internship-6-months-process-development-mRNA_R2882681",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R2882681",
       "undergrad": "not stated",
       "first_seen": "2026-12-15",
       "last_seen": "2026-12-15",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2872831",
@@ -6808,7 +6840,7 @@
       "req_id": "R2872831",
       "undergrad": "not stated",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -6886,7 +6918,7 @@
       "req_id": "R83901",
       "undergrad": "stated",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -6905,7 +6937,7 @@
       "req_id": "R-266653",
       "undergrad": "stated",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -6924,7 +6956,7 @@
       "req_id": "202612-131322",
       "undergrad": "not stated",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -6962,7 +6994,7 @@
       "req_id": "202612-131520",
       "undergrad": "stated",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -6981,7 +7013,7 @@
       "req_id": "202612-131359",
       "undergrad": "unchecked",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -7076,7 +7108,7 @@
       "req_id": "202612-131970",
       "undergrad": "unchecked",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -7268,7 +7300,7 @@
       "req_id": "REQ-32000",
       "undergrad": "not stated",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -7287,7 +7319,7 @@
       "req_id": "REQ-32002",
       "undergrad": "not stated",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -7326,7 +7358,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-18",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "sanofi-r2865199",
@@ -7345,7 +7377,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-21",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "sanofi-r2882944",
@@ -7363,7 +7395,7 @@
       "req_id": "R2882944",
       "undergrad": "stated",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -7382,7 +7414,7 @@
       "req_id": "R2882426",
       "undergrad": "not stated",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -7402,7 +7434,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-17",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "sanofi-r2873938",
@@ -7414,14 +7446,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Lyon/internship-6-months-data-and-ia-engineer_R2873938",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R2873938",
       "undergrad": "not stated",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "sanofi-r2881600",
@@ -7433,14 +7466,15 @@
       "pay": "",
       "notes": "",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Lyon/internship-6-months-data-science-and-AI-content_R2881600",
-      "status": "open",
+      "status": "closed",
       "deadline": "",
       "source": "scraper",
       "req_id": "R2881600",
       "undergrad": "not stated",
       "first_seen": "2026-12-16",
       "last_seen": "2026-12-16",
-      "missed_runs": 1
+      "missed_runs": 2,
+      "closed_on": "2026-12-28"
     },
     {
       "id": "genentech-202612-131531",
@@ -7553,7 +7587,7 @@
       "req_id": "REQ-31401",
       "undergrad": "stated",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -7705,7 +7739,7 @@
       "req_id": "R84096",
       "undergrad": "stated",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -7724,7 +7758,7 @@
       "req_id": "REQ-31410",
       "undergrad": "not stated",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -7743,7 +7777,7 @@
       "req_id": "R2883550",
       "undergrad": "not stated",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -7800,7 +7834,7 @@
       "req_id": "31168425",
       "undergrad": "not stated",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -7838,7 +7872,7 @@
       "req_id": "REQ-31417",
       "undergrad": "stated",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -7876,7 +7910,7 @@
       "req_id": "202612-132472",
       "undergrad": "stated",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -7895,7 +7929,7 @@
       "req_id": "202612-131860",
       "undergrad": "unchecked",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -7933,7 +7967,7 @@
       "req_id": "REQ-31430",
       "undergrad": "stated",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -7952,7 +7986,7 @@
       "req_id": "REQ-32003",
       "undergrad": "stated",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8009,7 +8043,7 @@
       "req_id": "202612-132013",
       "undergrad": "unchecked",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8028,7 +8062,7 @@
       "req_id": "202612-131329",
       "undergrad": "unchecked",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8047,7 +8081,7 @@
       "req_id": "202612-132330",
       "undergrad": "unchecked",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8066,7 +8100,7 @@
       "req_id": "REQ24750",
       "undergrad": "stated",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8086,7 +8120,7 @@
       "undergrad": "stated",
       "first_seen": "2026-12-19",
       "last_seen": "2026-12-21",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "amgen-r-263617",
@@ -8104,7 +8138,7 @@
       "req_id": "R-263617",
       "undergrad": "stated",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8123,7 +8157,7 @@
       "req_id": "R-265223",
       "undergrad": "stated",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8161,7 +8195,7 @@
       "req_id": "202612-132769",
       "undergrad": "unchecked",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8180,7 +8214,7 @@
       "req_id": "202612-132642",
       "undergrad": "unchecked",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8199,7 +8233,7 @@
       "req_id": "202612-132454",
       "undergrad": "unchecked",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8218,7 +8252,7 @@
       "req_id": "202612-131333",
       "undergrad": "unchecked",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8237,7 +8271,7 @@
       "req_id": "202611-130351",
       "undergrad": "unchecked",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8256,7 +8290,7 @@
       "req_id": "202612-132649",
       "undergrad": "unchecked",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8276,7 +8310,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-24",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "sanofi-r2867899",
@@ -8295,7 +8329,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-24",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "sanofi-r2867996",
@@ -8314,7 +8348,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-24",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "sanofi-r2867993",
@@ -8333,7 +8367,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-24",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "sanofi-r2867991",
@@ -8352,7 +8386,7 @@
       "undergrad": "not stated",
       "first_seen": "2026-12-21",
       "last_seen": "2026-12-24",
-      "missed_runs": 0
+      "missed_runs": 1
     },
     {
       "id": "amgen-r-265061",
@@ -8370,7 +8404,7 @@
       "req_id": "R-265061",
       "undergrad": "stated",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-26",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8389,7 +8423,7 @@
       "req_id": "202612-132140",
       "undergrad": "stated",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8408,7 +8442,7 @@
       "req_id": "202612-132784",
       "undergrad": "unchecked",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8427,7 +8461,7 @@
       "req_id": "202611-130737",
       "undergrad": "unchecked",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8446,7 +8480,7 @@
       "req_id": "202612-132489",
       "undergrad": "unchecked",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8523,7 +8557,7 @@
       "req_id": "R-267255",
       "undergrad": "stated",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8542,7 +8576,7 @@
       "req_id": "R-267194",
       "undergrad": "not stated",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8656,7 +8690,7 @@
       "req_id": "R54056",
       "undergrad": "not stated",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8675,7 +8709,7 @@
       "req_id": "202612-133071",
       "undergrad": "unchecked",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8694,7 +8728,7 @@
       "req_id": "202612-132321",
       "undergrad": "unchecked",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8713,7 +8747,7 @@
       "req_id": "202612-133057",
       "undergrad": "unchecked",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8732,7 +8766,7 @@
       "req_id": "202612-133040",
       "undergrad": "stated",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8751,7 +8785,7 @@
       "req_id": "202612-132617",
       "undergrad": "unchecked",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8789,7 +8823,7 @@
       "req_id": "202612-132938",
       "undergrad": "stated",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8808,7 +8842,7 @@
       "req_id": "202612-133068",
       "undergrad": "stated",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     },
     {
@@ -8828,6 +8862,63 @@
       "undergrad": "stated",
       "first_seen": "2026-12-24",
       "last_seen": "2026-12-24",
+      "missed_runs": 0
+    },
+    {
+      "id": "genentech-202612-132936",
+      "company": "Genentech",
+      "role": "2027 Summer Intern - Drug Metabolism and Pharmacokinetics",
+      "location": "South San Francisco",
+      "state": "CA",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Drug-Metabolism-and-Pharmacokinetics_202612-132936",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202612-132936",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "missed_runs": 0
+    },
+    {
+      "id": "genentech-202612-133248",
+      "company": "Genentech",
+      "role": "2027 Summer Intern - Applied AI for In Vivo Scientific Workflows",
+      "location": "South San Francisco",
+      "state": "CA",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "202612-133248",
+      "undergrad": "unchecked",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "missed_runs": 0
+    },
+    {
+      "id": "sanofi-r2884439",
+      "company": "Sanofi",
+      "role": "internship 6 months health economics analyst",
+      "location": "Gentilly",
+      "state": "",
+      "category": "industry",
+      "pay": "",
+      "notes": "",
+      "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gentilly/internship-6-months-health-economics-analyst_R2884439",
+      "status": "open",
+      "deadline": "",
+      "source": "scraper",
+      "req_id": "R2884439",
+      "undergrad": "not stated",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
       "missed_runs": 0
     }
   ]
