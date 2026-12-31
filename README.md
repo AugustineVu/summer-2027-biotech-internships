@@ -4,7 +4,7 @@ A curated, filterable list of Summer 2027 internships and research programs open
 
 **[Open the interactive tracker](https://augustinevu.github.io/summer-2027-biotech-internships/)** — filter, search, and mark each role as saved, applied, interviewing, and so on. Your statuses are stored in your own browser, not in this repo.
 
-**387 open roles**, 63 in Massachusetts, **8 new this week**. Last checked 2026-12-30.
+**389 open roles**, 63 in Massachusetts, **10 new this week**. Last checked 2026-12-31.
 
 > Postings close quickly. Always confirm a role is still live on the company's own careers page before applying. Some links point to an aggregator or guide page where a direct posting link wasn't available.
 
@@ -146,6 +146,7 @@ A curated, filterable list of Summer 2027 internships and research programs open
 | Company | Role | Location | Pay | Status | Deadline | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Abbott** | 🆕 [Finance Internship](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Ireland---Dublin/Finance-Internship_31170782) | Ireland - Dublin |   | Open |   |   |
+| **Roche** | 🆕 [Internship in BGE Sensor Development (Rotkreuz, 6-12 months)](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Rotkreuz/Internship-in-BGE-Sensor-Development--Rotkreuz--6-12-months-_202612-132238) | Rotkreuz |   | Open |   |   |
 | **Stryker** | 🆕 [Stryker Singapore Internship Program 2027](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Singapore-Singapore/Stryker-Singapore-Internship-Program-2027_R580920-1) | Singapore, Singapore |   | Open |   |   |
 | **Abbott** | [2027 IT Intern](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Illinois---Waukegan/XMLNAME-2027-IT-Intern_31159432) | United States - Illinois - Waukegan |   | Open |   |   |
 | **Abbott** | [INTERNS 2027-I](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Colombia---Bogota/INTERNS-2027-I_31159714) | Colombia - Bogota |   | Open |   |   |
@@ -245,6 +246,7 @@ A curated, filterable list of Summer 2027 internships and research programs open
 | **Genentech** | 🆕 [2027 Summer Intern - Applied AI for In Vivo Scientific Workflows](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248) | South San Francisco |   | Open |   |   |
 | **Roche** | 🆕 [2027 Summer Intern - Pathology Lab Research & Early Development Scientist](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Pathology-Lab-Research---Early-Development-Scientist_202612-131020) | Tucson |   | Open |   |   |
 | **Roche** | 🆕 [2027 Summer Intern - Reagent Technologies Chemistry](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Reagent-Technologies-Chemistry_202612-132880) | Santa Clara |   | Open |   |   |
+| **Roche** | 🆕 [Intern - FMI Digital Customer Success](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Singapore/Intern---FMI-Digital-Customer-Success_202610-127012) | Singapore |   | Open |   |   |
 | **Sanofi** | 🆕 [internship 6 months health economics analyst](https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gentilly/internship-6-months-health-economics-analyst_R2884439) | Gentilly |   | Open |   |   |
 | **AbbVie** | [2027 Product Development, Science, and Technology Intern (Undergraduate)](https://careers.abbvie.com/en/job/2027-product-development-science-and-technology-intern-undergraduate-in-north-chicago-il-jid-34909) | North Chicago, IL |   | Open |   |   |
 | **Abbott** | [2027 R&D Cancer Diagnostics Intern](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---La-Jolla/XMLNAME-2027-R-D-Cancer-Diagnostic-Intern_31162891) | La Jolla, CA |   | Open |   | Work-authorization restriction listed |
